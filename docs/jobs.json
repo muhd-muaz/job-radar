@@ -1218,67 +1218,6 @@
   "posts": 1
  },
  {
-  "id": "wd:nttlimited:R-153208",
-  "company": "NTT",
-  "title": "Senior Specialist, Data Engineer",
-  "location": "Petaling Jaya, Selangor",
-  "url": "https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/Petaling-Jaya-Malaysia/Senior-Specialist--Data-Engineer_R-153208",
-  "source": "workday",
-  "score": 71,
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
-  "matched": [
-   "automation",
-   "erp",
-   "etl",
-   "excel",
-   "python",
-   "sql"
-  ],
-  "missing": [
-   "azure",
-   "data modeling",
-   "linux",
-   "stakeholder management"
-  ],
-  "learning": [
-   "azure"
-  ],
-  "projects": [
-   "Lift breakdown analytics",
-   "ERP automation (Exact Synergy REST)",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 100,
-   "Skills": 70,
-   "Level": 60,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 45,
-   "skills": 38,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Senior title or 5+ years",
-     -20
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data engineering",
-  "reach_out": true,
-  "posts": 1
- },
- {
   "id": "wd:aia:JR-68675",
   "company": "AIA",
   "title": "Data Science, Analyst",
@@ -1616,7 +1555,7 @@
   },
   "track": "Data engineering",
   "reach_out": true,
-  "posts": 2
+  "posts": 3
  },
  {
   "id": "gh:encora10:5193052007",
@@ -3033,6 +2972,55 @@
   "posts": 1
  },
  {
+  "id": "wd:electrolux:JR78229",
+  "company": "Electrolux Group",
+  "title": "Senior Business Analyst",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite/job/Petaling-Jaya/Senior-Business-Analyst_JR78229",
+  "source": "workday",
+  "score": 60,
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-01",
+  "matched": [
+   "data visualization",
+   "excel",
+   "power bi"
+  ],
+  "missing": [],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 76,
+   "Level": 60,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 42,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -20
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Business and systems",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
   "id": "wd:freseniusmedicalcare:R0255408",
   "company": "Freseniusmedicalcare",
   "title": "Commercial Excellence & Data Analytics Specialist – Asia Pacific",
@@ -3353,6 +3341,71 @@
   "track": "Data engineering",
   "reach_out": true,
   "posts": 1
+ },
+ {
+  "id": "sr:DeliveryHero:744000164505144",
+  "company": "Delivery Hero / foodpanda",
+  "title": "(Senior) Product Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164505144--senior-product-analyst",
+  "source": "smartrecruiters",
+  "score": 56,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "matched": [
+   "automation",
+   "dashboard",
+   "data pipeline",
+   "etl",
+   "kpi",
+   "machine learning",
+   "power bi",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "a/b testing",
+   "bigquery",
+   "looker",
+   "stakeholder management",
+   "tableau"
+  ],
+  "learning": [
+   "tableau"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 69,
+   "Level": 60,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 38,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -20
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": true,
+  "posts": 2
  },
  {
   "id": "wd:intel:JR0287108",
@@ -3934,7 +3987,7 @@
   "company": "Experian Information Services Malaysia Sdn Bhd",
   "title": "Data Engineer",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhQUqNNehr2NVwrCgXhSB6A0IvDJlYluopwIu7UOMBBpqd7gLvuhij3agWM6XgdmogVXzDIPfgWchXtIb3iJFrPjMjC6f9e-U4PxMGupsHyqrWVxqE3_0wuWCvDuWs8WoCYg5gC4VUk-6saR-rCSpPk/4w6/-gBid-rhQZm8KQA-oNPqdg/h61/h001.O08TUvLhzPVVf8J6TuYqBq7MiZB3PeVoBmS1S9m-PTk",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhQUqNNehr2NVwrCgXhSB6AXLeaFqvpI63rjkUv_4-YCjyrhsqzp0VF00eUj4kZeT7avStNWWSHDceytIayAovZxh3F7ffYpjdqDxLfmOSN4wTFHdITGape-YzGuOHYrBTU97F_4qCewkWnu1kLz-G-/4w6/kgsMBgxxThS0Un1Ex03DBA/h85/h001.oveU_RSBzXtfkzGCwQ7sZ3xTX44pfquOde4PJLS9368",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-12-01",
@@ -6240,7 +6293,7 @@
  {
   "id": "wd:bdx:R-552085",
   "company": "BD",
-  "title": "Financial Reporting Senior Accountant",
+  "title": "Senior General Accounting & Reporting Accountant",
   "location": "Kuala Lumpur",
   "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_MALAYSIA/job/MYS-Kuala-Lumpur---Jalan-Kerinchi/Financial-Reporting-Senior-Accountant_R-552085",
   "source": "workday",
@@ -6295,7 +6348,7 @@
  {
   "id": "wd:bdx:R-552087",
   "company": "BD",
-  "title": "Financial Reporting Accountant",
+  "title": "General Accounting & Reporting Accountant",
   "location": "Kuala Lumpur",
   "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_MALAYSIA/job/MYS-Kuala-Lumpur---Jalan-Kerinchi/Financial-Reporting-Accountant_R-552087",
   "source": "workday",
@@ -6322,7 +6375,7 @@
   "parts": {
    "Job title": 67,
    "Skills": 86,
-   "Level": 100,
+   "Level": 70,
    "Entry-friendly": 50,
    "Full-time": 100,
    "Language": 100,
@@ -6335,6 +6388,10 @@
     [
      "In KL or Selangor",
      8
+    ],
+    [
+     "Senior title or 5+ years",
+     -15
     ]
    ],
    "cap": 50
@@ -7349,7 +7406,7 @@
   "company": "Core Fusion Sdn Bhd",
   "title": "Junior Data Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgM--3Dvv2iUofqPY0TqbY5R-B5v2ep7qOrDGgGUey8WqDXF6NZV_nnNdNfxH-kk-alKB3a30BxHEpZ-dfqQ5pUYidB0Qg255mq-pLhxAENd3cDUm-qtum_fCYpJDqon7r5EOTVvCqRRBmsANpNzwSQ/4w6/bFgbPAtRRMi17-syQx5dDQ/h65/h001.J4swmHoLqvnEhId9MnLJJD-wzVhpTF3vjqNHx3jUfQI",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgM--3Dvv2iUofqPY0TqbY5IugKxS4v8llnGa-FGnRb5zLzcR1DDQE7JqNTbGEy3MzrJzTZW01trXo3Fdsx6a-OmJHcI-qlq-A2Yh98eY-PyscBnYu4E6By5-JrYOv9-JTzD-42f2a9PsV5hv3XUKCe/4w6/kgsMBgxxThS0Un1Ex03DBA/h61/h001.6S8ZnZ8e91DBEbG5Cno3FALiwYW8_wH9zDNlALknpSk",
   "source": "jobstreet alert",
   "score": 46,
   "first_seen": "2026-12-01",
@@ -7795,6 +7852,79 @@
   },
   "track": "Data science",
   "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "wd:citi:26994522",
+  "company": "Citi",
+  "title": "Business Analytics Senior Analyst - Assistant Vice President",
+  "location": "Kuala Lumpur",
+  "url": "https://citi.wd5.myworkdayjobs.com/2/job/Kuala-Lumpur-Selangor-Malaysia/Business-Analytics-Senior-Analyst---Assistant-Vice-President_26994522",
+  "source": "workday",
+  "score": 45,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "matched": [
+   "automation",
+   "dashboard",
+   "data pipeline",
+   "data visualization",
+   "etl",
+   "git",
+   "power bi",
+   "python",
+   "requirements gathering",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "agile",
+   "data quality",
+   "jira",
+   "spark",
+   "stakeholder management",
+   "tableau"
+  ],
+  "learning": [
+   "spark",
+   "tableau"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 71,
+   "Level": 30,
+   "Entry-friendly": 65,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 39,
+   "adjust": [
+    [
+     "Junior-friendly",
+     3
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -35
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": true,
   "posts": 1
  },
  {
@@ -8904,6 +9034,122 @@
   },
   "track": "Business and systems",
   "reach_out": true,
+  "posts": 1
+ },
+ {
+  "id": "wd:nttlimited:R-153208",
+  "company": "NTT",
+  "title": "Senior Specialist, Data Engineer",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://nttlimited.wd3.myworkdayjobs.com/NTT_Careers/job/Petaling-Jaya-Malaysia/Senior-Specialist--Data-Engineer_R-153208",
+  "source": "workday",
+  "score": 40,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "matched": [
+   "data pipeline",
+   "etl",
+   "git",
+   "python",
+   "sql"
+  ],
+  "missing": [
+   "aws",
+   "bigquery",
+   "ci/cd",
+   "data quality",
+   "data warehouse",
+   "databricks",
+   "dbt",
+   "qlik",
+   "redshift",
+   "snowflake",
+   "stakeholder management",
+   "uat"
+  ],
+  "learning": [
+   "aws",
+   "databricks",
+   "dbt",
+   "snowflake"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 39,
+   "Level": 30,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 22,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -35
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
+  "id": "sr:JACOBSDOUWEEGBERTS:744000164492260",
+  "company": "Jacobs Douwe Egberts",
+  "title": "Plant Assistant & Master Data Specialist",
+  "location": "Ipoh, Perak",
+  "url": "https://jobs.smartrecruiters.com/JACOBSDOUWEEGBERTS/744000164492260-plant-assistant-master-data-specialist",
+  "source": "smartrecruiters",
+  "score": 40,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "matched": [
+   "kpi",
+   "requirements gathering"
+  ],
+  "missing": [],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 64,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 15,
+   "skills": 35,
+   "adjust": [
+    [
+     "Outside KL and Selangor",
+     -10
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
   "posts": 1
  },
  {
@@ -10855,7 +11101,7 @@
   "company": "West Malayan Group Sdn Bhd",
   "title": "Data Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjiqf3X4aDkRsrfmTc1jCMFTzpK_c1rv_DOY20N_t7aiT2-JDH4K4LsEEX_j_q80stJ4j0I9oLRD4_Ik53F-JiukyM1pmOsfGnCPFIvpzhfYnxhzYh197xQJNehvMaZZqzuqcYK-GB3UHqKGzcyKEM0/4w5/COCUbNHnTBGk2vf7YMczWw/h100/h001.Ha9jeFZtO4XXfTuWiGMvCzAGnc7dn5VWF-x1GDqMJa0",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjiqf3X4aDkRsrfmTc1jCMFTzpK_c1rv_DOY20N_t7aiT2-JDH4K4LsEEX_j_q80stJ4j0I9oLRD4_Ik53F-JiukyM1pmOsfGnCPFIvpzhfYnxhzYh197xQJNehvMaZZqzuqcYK-GB3UHqKGzcyKEM0/4w6/kgsMBgxxThS0Un1Ex03DBA/h106/h001.3LmEXrXDmtezBZog32J1yIoyhXbOJ919f5rPPkpQNiY",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-23",
@@ -10894,7 +11140,7 @@
   "company": "Bellcurve Advisory Sdn Bhd",
   "title": "Business Intelligence Analyst",
   "location": "Petaling Jaya, Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiYnuTNq0cHQ5-WuNt8K-UvqkI1ZDYj2nAjetVIN3vSYbP4FGJ8MzRdV8SpcvQbhgEKWkx3CL7qISN0mjCt8a_a3GtEPv7u8Z4x27ZPbUxeSSFElLTjbzuQ8Zy3X56Fa1TCQZPa8Ig_SYND8lwCR4pv/4w5/COCUbNHnTBGk2vf7YMczWw/h102/h001.mg2VzvaYbH0C8-GvyBaxbZr-BcYhndrjtpIy1vPEF7I",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiYnuTNq0cHQ5-WuNt8K-UvqkI1ZDYj2nAjetVIN3vSYbP4FGJ8MzRdV8SpcvQbhgEKWkx3CL7qISN0mjCt8a_a3GtEPv7u8Z4x27ZPbUxeSSFElLTjbzuQ8Zy3X56Fa1TCQZPa8Ig_SYND8lwCR4pv/4w6/kgsMBgxxThS0Un1Ex03DBA/h104/h001.Uofqng4kZmWOjHDja75gVs2FF_2s77bZWSYUIU27hKE",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-23",
@@ -11403,7 +11649,7 @@
   "company": "Baba Products (M) Sdn Bhd",
   "title": "Data Analyst",
   "location": "Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhJKwPZHEOil74YCXuA7R87SKrOimfeUfREDo0TsKIsyjjXWss8Gj19Rh7BRaQBK4L552lEv_ZosnKp34agtQszj_grri8wjRyq8Yzd7IglSLuIWW_7t02Db0FYrxw5znGfsmP5bOCUbCtePeXoEL_s/4w0/Bo2DtDiTSSqdkUYf9m-H2g/h106/h001.hmqCooKCRPI6oFhHbOALKmUvPLyLMMDisqs3rISS0Sc",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhJKwPZHEOil74YCXuA7R87SKrOimfeUfREDo0TsKIsyjjXWss8Gj19Rh7BRaQBK4L552lEv_ZosnKp34agtQszj_grri8wjRyq8Yzd7IglSLuIWW_7t02Db0FYrxw5znGfsmP5bOCUbCtePeXoEL_s/4w6/kgsMBgxxThS0Un1Ex03DBA/h102/h001.I5Ttn6Wt-0e-bneNUkkEGTSoP89jkKnHBpoVvqjGXXA",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-21",
@@ -12847,49 +13093,6 @@
   "posts": 1
  },
  {
-  "id": "wd:cw:R332460",
-  "company": "Cushman & Wakefield",
-  "title": "Project Planner/Scheduler (Data Centre)",
-  "location": "Kuala Lumpur",
-  "url": "https://cw.wd1.myworkdayjobs.com/External/job/CW-Site---MYS---Kuala-Lumpur---32-11-Q-Sentral-2A-Jalan-Stesen-Sentral-2-Kuala-Lumpur-Sentral/Project-Planner-Scheduler--Data-Centre-_R332460-1",
-  "source": "workday",
-  "score": 38,
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
-  "matched": [],
-  "missing": [
-   "critical facilities",
-   "data centre",
-   "stakeholder management"
-  ],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data centre",
-  "reach_out": false,
-  "posts": 1
- },
- {
   "id": "lv:rws:1e4e743c-9de0-49af-8c3f-cd74ac54ff64",
   "company": "RWS TrainAI",
   "title": "AI Data Specialist - Chinese",
@@ -13035,6 +13238,69 @@
    "cap": 50
   },
   "track": "Business and systems",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "sr:BoschGroup:744000164468639",
+  "company": "Bosch",
+  "title": "IT Solution Developer – Full Stack Applications & Data Solutions",
+  "location": "Batu Kawan, Penang",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164468639-it-solution-developer-full-stack-applications-data-solutions",
+  "source": "smartrecruiters",
+  "score": 37,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "matched": [
+   "automation",
+   "erp",
+   "etl",
+   "git",
+   "power bi",
+   "python",
+   "rest api",
+   "sql"
+  ],
+  "missing": [
+   "agile",
+   "aws",
+   "azure",
+   "jira",
+   "spark",
+   "stakeholder management"
+  ],
+  "learning": [
+   "aws",
+   "azure",
+   "spark"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 68,
+   "Level": 70,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 50
+  },
+  "math": {
+   "title": 15,
+   "skills": 37,
+   "adjust": [
+    [
+     "Senior title or 5+ years",
+     -15
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
   "reach_out": false,
   "posts": 1
  },
@@ -17417,7 +17683,7 @@
   "company": "Servauto Sdn Bhd",
   "title": "Operations Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAj8PtoOdBvzZuU1BmaeFvE4Sxy9rg5KGQPGb8m7fjuY0Ak-ntPeky_X_cQQ-DfyTl2wXJlsF_-r-IRGQ08NTzyjlbAQuJSKSOpxuBV1jLb9WSQIGNafSHG7LamkmZFQ1jDwefo9PQL3Rn_9n6DSsJ-d/4w6/-gBid-rhQZm8KQA-oNPqdg/h67/h001.bTR4XqRx5Z2YC1yLBvwNdiFjhbxRHx9Z3fyK4_d-xHc",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAj8PtoOdBvzZuU1BmaeFvE4jZylY9aQdtGsCGnNkFuXA73m37TXOYNTJkA9lW0T5CUzgQW_PzKJ46xTr-FpkuCS95q3aIQCpcReYiwi7xqMpfljfZc9_P4obxdH1z-xmERv-dVMXDtgMJ5zitbGXIcg/4w6/kgsMBgxxThS0Un1Ex03DBA/h67/h001.qtKKpMaE3QNdGAo4ytJiqFiNJJATdaAZUZiW6oQeez8",
   "source": "jobstreet alert",
   "score": 23,
   "first_seen": "2026-12-01",
@@ -17487,6 +17753,45 @@
    "cap": 100
   },
   "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:linkedin:operations analyst:tech mahindra · federal territory of kuala lumpur, malaysia (on-site)",
+  "company": "Tech Mahindra",
+  "title": "Operations Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://www.linkedin.com/comm/jobs/view/4495694358/?trackingId=yK6Sh3pc5Xq0twcEx0g5KA%3D%3D&refId=BXfAaf54XWQzzWLug%2Fc2jA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BgMTWjZFtSMaB1JYn%2FdAYrQ%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2FJlnEW7hWNsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4495694358_ssid_16262187148_fmid_ju8vz3~mx46i4zc~pg_crv_1&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4495694358_ssid_16262187148_fmid_ju8vz3~mx46i4zc~pg_crv_1-null-ju8vz3~mx46i4zc~pg-null-null&eid=ju8vz3-mx46i4zc-pg&otpToken=Y2VkMzJjNGZjMzU4ZTMyYjU2YmE0MTJhZjM5ZmMxMzhmNTIxZTJjZDQwMzYxNTM1Y2MwZGU5Nzc1NzkyNGY0ZDQ1MGEzYjA2NzhhMTg0YWQyMmM5YjNkNDAyNDBhYzY4NGYzYTRiNTJjNTVkOTgzMTU1MzhjMWQ4YWM2ZjljZDIxMWIyOTIxZGU3ODIwZDVhYWUsMiwx",
+  "source": "linkedin alert",
+  "score": 23,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Business and systems",
   "reach_out": false,
   "posts": 1
  },
@@ -19822,6 +20127,49 @@
   "posts": 1
  },
  {
+  "id": "wd:cw:R332460",
+  "company": "Cushman & Wakefield",
+  "title": "Project Planner/Scheduler (Data Centre)",
+  "location": "Kulai, Johor",
+  "url": "https://cw.wd1.myworkdayjobs.com/External/job/Client-Site---MYS---Johor---Kulai---Jalan-Tanjung-Indahpura-Industrial-Park/Project-Planner-Scheduler--Data-Centre-_R332460-1",
+  "source": "workday",
+  "score": 20,
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-01",
+  "matched": [],
+  "missing": [
+   "critical facilities",
+   "data centre",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "Outside KL and Selangor",
+     -10
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data centre",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "sr:MUFGInvestorServices:744000161988259",
   "company": "MUFG Investor Services",
   "title": "Associate Director, Nexus, Regulatory Reporting (Shift: 2PM - 11PM)",
@@ -20956,7 +21304,7 @@
   "company": "FootfallCam Cheras, Kuala Lumpur",
   "title": "Business Analyst (Graduate / Senior)",
   "location": "",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjRHdgDoipu-Z99XwqeLUgPndnE45XOSnuj6R2niZjWOIo7SFoVcX1pWnlFmvh4g5Pp538HEdEPa2ckA-ADYFmu2izxRaBsiv5HoeTDGvp7mQD1dlnldgVz5cPYBagDCn_14X0CV5Xxgl1ERP6rTmk_/4w6/bFgbPAtRRMi17-syQx5dDQ/h69/h001.z8dmenZZPBiugil99PgDG1CGnsBcl3NjK7K33uooKyw",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjRHdgDoipu-Z99XwqeLUgP3zwq_UHDU2gTW9TKpyLNE-53kQ8XN9rlkQi8zmNYXzdsycEWN3V2xC3MpXTJA7_1fWKXpIku9VjyOKXAor3ng2m2O8HgxfaOw4HeL1Kh0-l7TxYTKbiKhONOE04A_vCV/4w6/kgsMBgxxThS0Un1Ex03DBA/h77/h001.0FPqhE9qLJVc45rmQOW08XsnZaefJPSKp9b50DoIwTk",
   "source": "jobstreet alert",
   "score": 16,
   "first_seen": "2026-12-01",
@@ -22637,7 +22985,7 @@
   "company": "Huawei Technologies (Malaysia) Sdn Bhd",
   "title": "Data Analyst (Fresh Graduate Opportunity/Internship placement)",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAi6gGLN9GxxbffMNO271j140pcu9SJVYuIsNl4oipRSe63BN7IbNzSXf4vmR1RLQnluDPc7zFlyRuPMp5eFsU69JV6IBD81YyWT0dvKUu6MrKgSea72HqoOU30-r2EtszQil5es9s5zXi7xNmhcVz20/4w6/bFgbPAtRRMi17-syQx5dDQ/h77/h001.WlzWrck0nzeK-wXW74ipJWG7xZvuYUfTp1QBD5QXnKs",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAi6gGLN9GxxbffMNO271j14i4n7X9wMlfoWdPLHvc76K6ZG6PTQSxW4amWli9p9l6A5y4Rcokb4_5jMbDzemElKJpnqvckv1I7o750v4RSF9NqxA6Lw_o8w4gSplnQwVMMTtp1PQN8hynDgriNLeds6/4w6/kgsMBgxxThS0Un1Ex03DBA/h65/h001.pQmn6OKi5wPmWMGVABvB7YrdeK5dm4q61-P3ek0Mn2s",
   "source": "jobstreet alert",
   "score": 8,
   "first_seen": "2026-12-01",
@@ -22684,7 +23032,7 @@
   "company": "Pos Malaysia Berhad",
   "title": "Manager, FP&A & Analytics",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAih8U9mzXOL541jJ92OCexZC_vXHH9H0JC2aSIFx2nNqUEqkXxpxLEY8tjL8ITZly0Z1U7djETHG-4K1S8yTtzAG9-yD-lnNslOqTiZkHZr1RXJAFgmU3GV4uD-cdefkCDUYHRUtNG5wz1b3vT0IBYl/4w6/bFgbPAtRRMi17-syQx5dDQ/h83/h001.DNvs2VBBCvOcRb9jDZdU3Bl98XLb09HkIIWS2RpgiDk",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAih8U9mzXOL541jJ92OCexZ-hnNQ97r7tzztFc1UIg1lbHV5xbXIMGlSybeGkNN_kkVllGQuDIjvL7mTnKzbvmraZDiWwo6Z78sM76DIrvNS8UeGyPqjioUfLDINwI6EO54xWW5pE1QEw7vKKxdWY0m/4w6/kgsMBgxxThS0Un1Ex03DBA/h71/h001.UKmPV6BW5NgVCcJuaX0qYwHtTg8X2R5WdXr-7jJO7mU",
   "source": "jobstreet alert",
   "score": 8,
   "first_seen": "2026-12-01",
@@ -23811,6 +24159,66 @@
   },
   "track": "Data analysis",
   "reach_out": true,
+  "posts": 1
+ },
+ {
+  "id": "sr:nielseniq:744000164529579",
+  "company": "NielsenIQ",
+  "title": "Lead, Data Scientist",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164529579-lead-data-scientist",
+  "source": "smartrecruiters",
+  "score": 6,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
+  "matched": [
+   "automation",
+   "python",
+   "statistics"
+  ],
+  "missing": [
+   "azure",
+   "databricks",
+   "snowflake",
+   "stakeholder management"
+  ],
+  "learning": [
+   "azure",
+   "databricks",
+   "snowflake"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 41,
+   "Level": 20,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 23,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -40
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data science",
+  "reach_out": false,
   "posts": 1
  },
  {
@@ -26977,6 +27385,66 @@
   },
   "track": "Data centre",
   "reach_out": true,
+  "posts": 1
+ },
+ {
+  "id": "wd:electrolux:JR81662",
+  "company": "Electrolux Group",
+  "title": "PS&S Manager, People data & Payroll",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite/job/Petaling-Jaya/PS-S-Manager--People-data---Payroll_JR81662",
+  "source": "workday",
+  "score": 0,
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-01",
+  "matched": [
+   "automation",
+   "data pipeline",
+   "sla"
+  ],
+  "missing": [
+   "data quality",
+   "process mapping",
+   "stakeholder management",
+   "uat"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 33,
+   "Level": 10,
+   "Entry-friendly": 65,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 18,
+   "adjust": [
+    [
+     "Junior-friendly",
+     3
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -45
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
   "posts": 1
  },
  {
