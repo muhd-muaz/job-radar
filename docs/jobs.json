@@ -69,6 +69,60 @@
   "posts": 1
  },
  {
+  "id": "sr:Growthdesk:744000152699031",
+  "company": "Growthdesk",
+  "title": "Data Analytics & AI Product Analyst",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://jobs.smartrecruiters.com/Growthdesk/744000152699031-data-analytics-ai-product-analyst",
+  "source": "smartrecruiters",
+  "score": 92,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [
+   "dashboard",
+   "data visualization",
+   "excel",
+   "kpi",
+   "statistics"
+  ],
+  "missing": [
+   "a/b testing"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 83,
+   "Level": 100,
+   "Entry-friendly": 90,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 46,
+   "adjust": [
+    [
+     "Junior-friendly",
+     8
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:jobstreet:python & data pipeline deployment engineer:htc global services msc sdn bhd kuala lumpur rm 12,000 – rm 14,000 per month",
   "company": "HTC Global Services MSC Sdn Bhd",
   "title": "Python & Data Pipeline Deployment Engineer",
@@ -77,7 +131,7 @@
   "source": "jobstreet alert",
   "score": 88,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data pipeline",
    "python"
@@ -293,7 +347,7 @@
   "source": "smartrecruiters",
   "score": 84,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "dashboard",
    "data visualization",
@@ -333,50 +387,6 @@
    "cap": 100
   },
   "track": "Business and systems",
-  "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "mail:linkedin:etl / iics developer:trinity consulting services (“trinity”) · federal territory of kuala lumpur, malaysia (on-site)",
-  "company": "Trinity Consulting Services",
-  "title": "ETL / IICS Developer",
-  "location": "Kuala Lumpur",
-  "url": "https://www.linkedin.com/comm/jobs/view/4491111063/?trackingId=84WnZRM5n%2BA8uY9FZcrsZg%3D%3D&refId=uk3S4M6c5VHck2XqAcQs6Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BUKDtYBGkTi6yzzfHZeEwIA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3PQiMCL5jivcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4491111063_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4491111063_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6-null-ju8vz3~mwlq2dtq~i5-null-null&eid=ju8vz3-mwlq2dtq-i5&otpToken=ZDI1MGNlMGRjMGY0Njg2NWMxY2I3ZWE4MzM2MmFkZmY3MGRmYzAyODdhZTZiMzQzMjY2OWZjY2FjMjFkM2I0NzYyNjc5MWMxZWJlNWI0YmI0YmNhNDQ3MGJjOWIyMjhmMTliOTM0ZjRkMDk2NGUyYTViZGZhMTY4M2YwMmI4NDM4YjlhMDUzMWEzODU0Y2MwMjUsMiwx",
-  "source": "linkedin alert",
-  "score": 82,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [
-   "etl"
-  ],
-  "missing": [],
-  "learning": [],
-  "projects": [
-   "Lift breakdown analytics",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 100,
-   "Skills": 52,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 45,
-   "skills": 29,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data engineering",
   "reach_out": false,
   "posts": 1
  },
@@ -449,7 +459,7 @@
   "source": "smartrecruiters",
   "score": 80,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "etl",
    "excel",
@@ -499,7 +509,7 @@
   "source": "smartrecruiters",
   "score": 79,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "dashboard",
@@ -718,7 +728,7 @@
   "source": "smartrecruiters",
   "score": 76,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "data pipeline",
@@ -776,6 +786,73 @@
    "cap": 100
   },
   "track": "Data engineering",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "sr:DeliveryHero:744000164742726",
+  "company": "Delivery Hero / foodpanda",
+  "title": "Data Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000164742726-data-analyst",
+  "source": "smartrecruiters",
+  "score": 75,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [
+   "automation",
+   "dashboard",
+   "data visualization",
+   "python",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "a/b testing",
+   "airflow",
+   "bigquery",
+   "data modeling",
+   "dbt",
+   "looker",
+   "stakeholder management",
+   "tableau"
+  ],
+  "learning": [
+   "airflow",
+   "dbt",
+   "tableau"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 52,
+   "Level": 100,
+   "Entry-friendly": 90,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 29,
+   "adjust": [
+    [
+     "Junior-friendly",
+     8
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
   "reach_out": false,
   "posts": 1
  },
@@ -853,7 +930,7 @@
   "source": "smartrecruiters",
   "score": 73,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "erp",
    "incident management"
@@ -1105,7 +1182,7 @@
   "source": "pasted",
   "score": 72,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "data pipeline",
@@ -1503,7 +1580,7 @@
   "source": "smartrecruiters",
   "score": 70,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "dashboard",
    "data pipeline",
@@ -1623,6 +1700,47 @@
   "posts": 1
  },
  {
+  "id": "sr:DentsuAegisNetwork3:91750375",
+  "company": "Dentsu Aegis Network",
+  "title": "Business Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/DentsuAegisNetwork3/91750375-business-analyst",
+  "source": "smartrecruiters",
+  "score": 67,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [
+   "excel"
+  ],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 52,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 29,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Business and systems",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "wd:cnx:R1769406",
   "company": "CNX",
   "title": "Associate, Operations Reporting",
@@ -1714,51 +1832,6 @@
   "posts": 1
  },
  {
-  "id": "mail:jobstreet:business intelligence & automation analyst:bizadvisor digital sdn. bhd. kuala lumpur city centre, kuala lumpur",
-  "company": "Bizadvisor Digital Sdn Bhd",
-  "title": "Business Intelligence & Automation Analyst",
-  "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAipTCBno5w76FIj5dOWMLSr4wYuBddmR2pa6EjGdbJNETJryPUfneab3bObAZmiQqm1lUOT4q6dMY4lVmcCsw-8J2EqR4fnRp2fDDG4ZDFiNgNZZj70JTz2uK4ZbquRCfs7qVXO86LLC6mzekgBDmXM/4vt/AEQ2k5CWR-aeyecM4Mt0KQ/h81/h001.dp0WPKqjzmQY6otGCZpiZqG9LIoFwuA7Sub-jjg95fY",
-  "source": "jobstreet alert",
-  "score": 67,
-  "first_seen": "2026-11-17",
-  "last_seen": "2026-11-28",
-  "matched": [
-   "automation"
-  ],
-  "missing": [],
-  "learning": [],
-  "projects": [
-   "Lift breakdown analytics",
-   "ERP automation (Exact Synergy REST)",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 52,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 29,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "BI and reporting",
-  "reach_out": false,
-  "posts": 1
- },
- {
   "id": "wd:nttlimited:R-145234",
   "company": "NTT",
   "title": "Data & AI Pre-sales",
@@ -1829,7 +1902,7 @@
   "source": "linkedin alert",
   "score": 65,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "dashboard",
    "excel"
@@ -1869,7 +1942,7 @@
   "source": "workday",
   "score": 65,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "dashboard",
@@ -2064,7 +2137,7 @@
   "source": "greenhouse",
   "score": 64,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "requirements gathering"
@@ -2115,7 +2188,7 @@
   "source": "greenhouse",
   "score": 64,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "requirements gathering"
@@ -2166,7 +2239,7 @@
   "source": "linkedin alert",
   "score": 63,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -2439,7 +2512,7 @@
   "source": "smartrecruiters",
   "score": 62,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "sql"
   ],
@@ -2490,7 +2563,7 @@
   "source": "smartrecruiters",
   "score": 62,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data pipeline",
    "etl",
@@ -2666,6 +2739,72 @@
   "posts": 1
  },
  {
+  "id": "sr:PulseConsultingSdnBhd:743999877223097",
+  "company": "Pulse Consulting Sdn Bhd",
+  "title": "Senior Data Engineer (Malaysian only)",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/PulseConsultingSdnBhd/743999877223097-senior-data-engineer-malaysian-only-",
+  "source": "smartrecruiters",
+  "score": 61,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [
+   "data pipeline",
+   "erp",
+   "git",
+   "kpi",
+   "machine learning",
+   "python",
+   "sql"
+  ],
+  "missing": [
+   "a/b testing",
+   "agile",
+   "ci/cd",
+   "data quality",
+   "docker",
+   "gcp",
+   "kubernetes",
+   "stakeholder management"
+  ],
+  "learning": [
+   "docker"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 52,
+   "Level": 60,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 28,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -20
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
   "id": "mail:linkedin:junior data engineer (immediate start):fdm group · federal territory of kuala lumpur, malaysia (hybrid)",
   "company": "FDM Group",
   "title": "Junior Data Engineer (Immediate Start)",
@@ -2717,7 +2856,7 @@
   "source": "smartrecruiters",
   "score": 60,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "dashboard",
    "data visualization",
@@ -2876,7 +3015,7 @@
   "source": "greenhouse",
   "score": 60,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "requirements gathering"
@@ -3086,7 +3225,7 @@
   "source": "jobstreet alert",
   "score": 59,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -3298,7 +3437,7 @@
   "source": "smartrecruiters",
   "score": 58,
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data pipeline",
    "data visualization",
@@ -3343,6 +3482,53 @@
   "posts": 1
  },
  {
+  "id": "mail:linkedin:lead data engineer, metrics platform:grab · petaling jaya (on-site)",
+  "company": "Grab",
+  "title": "Lead Data Engineer, Metrics Platform",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://www.linkedin.com/comm/jobs/view/4479989178/?trackingId=QUZTp5MQuPJ9nMtKHrezVA%3D%3D&refId=NEHKEILAdfK5OmeWal1llQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B2Ns40Px6RPm%2BuHDOYXzPJA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2EgIcDLwAqOYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4479989178_ssid_16262187164_fmid_ju8vz3~mx5lxz7b~m1_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4479989178_ssid_16262187164_fmid_ju8vz3~mx5lxz7b~m1_crv_5-null-ju8vz3~mx5lxz7b~m1-null-null&eid=ju8vz3-mx5lxz7b-m1&otpToken=MGY3MjkyZjE2MDIyNTIzNjI0MmE5ODI4MmI3MmE0YThjYzA1YjA5NjZmNDFjM2NhOWRkNGE0ZWVkNzk2OTliNGFmNTA5YTViZmQ4ZGJlMGNjNTlmZmFjNDg4MjYzODUzMmRkODEwODk4NTBmOTU2ZmFlODhmMDc2ZTM4OWRlNzNhMWEzM2NiOGRiNmQ3Y2EyZWIsMiwx",
+  "source": "linkedin alert",
+  "score": 57,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [
+   "kpi"
+  ],
+  "missing": [],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 52,
+   "Level": 50,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 29,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": true,
+  "posts": 2
+ },
+ {
   "id": "sr:DeliveryHero:744000164505144",
   "company": "Delivery Hero / foodpanda",
   "title": "(Senior) Product Analyst",
@@ -3351,7 +3537,7 @@
   "source": "smartrecruiters",
   "score": 56,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "dashboard",
@@ -3474,7 +3660,7 @@
   "source": "smartrecruiters",
   "score": 56,
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "machine learning",
@@ -3583,7 +3769,7 @@
   "source": "smartrecruiters",
   "score": 56,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "python",
@@ -3636,7 +3822,7 @@
   "source": "smartrecruiters",
   "score": 56,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "data pipeline",
@@ -3983,15 +4169,93 @@
   "posts": 1
  },
  {
+  "id": "mail:jobstreet:data engineer:yayasan peneraju pendidikan bumiputera kuala lumpur",
+  "company": "Yayasan Peneraju Pendidikan Bumiputera",
+  "title": "Data Engineer",
+  "location": "Kuala Lumpur",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhGD6Grr_HbHpI2emTgAapGbDZvoq_QxJ8cbeZnqpALntdx87wIPE6VYuIF6Zzi-t6f7rQt5h6TXfv4Gtji3EKhZcPVg_0IO5IT5jXZdGBdTQqyRfpWYhF9QlOTOx1_8DOkrpSsy7-3nvfhVLySyV0n/4w7/wkJHx36jTOCyaQVJC66SBw/h96/h001._44afLvtbjSa2bqE9w3wBSlw-jK0wc4-qPKImYhwYPs",
+  "source": "jobstreet alert",
+  "score": 53,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:jobstreet:data analytics engineer ( risk analytics):snsoft sdn. bhd. kuala lumpur rm 6,000 – rm 8,000 per month",
+  "company": "Snsoft Sdn Bhd",
+  "title": "Data Analytics Engineer ( Risk Analytics)",
+  "location": "Kuala Lumpur",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgHP6-vmNi-k7A-rKu-mtcbBN2UVKlrSu9nu-Z0LEjDARicY0xUnDWt6Sb8ZvjbaMHbMOH0lQ6YjOeYamqAy8lWa_6NyW32a48TNcbsc7U1gQd1YeIZeskRqiJCACS8XOs5-ETSM2nFzh4wmflDEcWp/4w7/wkJHx36jTOCyaQVJC66SBw/h72/h001.N8jM7bRxGD7Im9asEM2v2CZbQf6aCEtantdYU7URi7I",
+  "source": "jobstreet alert",
+  "score": 53,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "RM 6,000 – 8,000",
+  "parts": {
+   "Job title": 100,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:jobstreet:data engineer:experian information services malaysia sdn bhd mid valley city, kuala lumpur",
   "company": "Experian Information Services Malaysia Sdn Bhd",
   "title": "Data Engineer",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhQUqNNehr2NVwrCgXhSB6AXLeaFqvpI63rjkUv_4-YCjyrhsqzp0VF00eUj4kZeT7avStNWWSHDceytIayAovZxh3F7ffYpjdqDxLfmOSN4wTFHdITGape-YzGuOHYrBTU97F_4qCewkWnu1kLz-G-/4w6/kgsMBgxxThS0Un1Ex03DBA/h85/h001.oveU_RSBzXtfkzGCwQ7sZ3xTX44pfquOde4PJLS9368",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhQUqNNehr2NVwrCgXhSB6A0IvDJlYluopwIu7UOMBBpqd7gLvuhij3agWM6XgdmogVXzDIPfgWchXtIb3iJFrPjMjC6f9e-U4PxMGupsHyqrWVxqE3_0wuWCvDuWs8WoCYg5gC4VUk-6saR-rCSpPk/4w7/ZXySwpchRqWpaO-f6wIdgQ/h62/h001.q1aoXAcQL0UDGEfF4VHVqjhuLmAERfOsPpbtLeE-su4",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4026,11 +4290,11 @@
   "company": "Accenture Solutions Sdn Bhd",
   "title": "Data and AI Consultant",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjgsJxJVI5cEl1uOzRUqITlczjrcqdEVpFPc-HWickEJ5RdkrUXy-DjmWpyqXLifYHpIbxdw4_-IdbWE3zWtJiiLgWwa5UwkHTawrrbpcEQBSa3CpgLm43PL46ezzf1-TeQ7LvHnwd4E6oIPqJaWZUB/4w6/-gBid-rhQZm8KQA-oNPqdg/h106/h001.KfFrdykkLSze4P4aB-23F1vznilPXT_dN8iIFnl8WDs",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjgsJxJVI5cEl1uOzRUqITlczjrcqdEVpFPc-HWickEJ5RdkrUXy-DjmWpyqXLifYHpIbxdw4_-IdbWE3zWtJiiLgWwa5UwkHTawrrbpcEQBSa3CpgLm43PL46ezzf1-TeQ7LvHnwd4E6oIPqJaWZUB/4w7/ZXySwpchRqWpaO-f6wIdgQ/h103/h001.JuavnU_OhfKUJt0zGX7bgUs49tsS2S7Vo42ymdlQWqU",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4065,11 +4329,11 @@
   "company": "Cavater Sdn Bhd",
   "title": "Data Warehouse Engineer",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAinJtpAE427ApE8kQaVtmj7rTEkQbsfIKxFjogPLQVoh9xOiYtzxYj87DBRb0q6akL0w-DRPkVUrg-j_gRIdC7g_vnCJKDL-W6-5d18kKfDHQ9TThHglWgAvFEU9hGvKDAScqcOs8DQ1w_OEGKYAKd_/4w6/-gBid-rhQZm8KQA-oNPqdg/h104/h001.VAbZ32_61-QkTM_VeB5N2aNqhdohpTHrxYEJMIuodWI",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAinJtpAE427ApE8kQaVtmj7rTEkQbsfIKxFjogPLQVoh9xOiYtzxYj87DBRb0q6akL0w-DRPkVUrg-j_gRIdC7g_vnCJKDL-W6-5d18kKfDHQ9TThHglWgAvFEU9hGvKDAScqcOs8DQ1w_OEGKYAKd_/4w7/ZXySwpchRqWpaO-f6wIdgQ/h101/h001.mE7s9cFt-7rn63bETvYMgar_QgGEHCZbqmjGzcNm40o",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data warehouse"
@@ -4110,7 +4374,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4149,7 +4413,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4188,7 +4452,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4227,7 +4491,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4266,7 +4530,7 @@
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4305,7 +4569,7 @@
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4344,7 +4608,7 @@
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4383,7 +4647,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4422,7 +4686,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4461,7 +4725,7 @@
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4500,7 +4764,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4539,7 +4803,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4578,7 +4842,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4617,7 +4881,7 @@
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4656,7 +4920,7 @@
   "source": "workday",
   "score": 53,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "kpi",
    "requirements gathering",
@@ -4703,7 +4967,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4738,11 +5002,11 @@
   "company": "Mettler-Toledo Services Asia-Pac Sdn Bhd",
   "title": "Data Engineer",
   "location": "Petaling Jaya, Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgzBTYaRL74dk6dIOZlXNZzmtMn9yeHIDUB-1o7lVX8GP3iDqrOJdlJOe8iErG7MEjZCWzYnfzaGF0Dp-UrAhM3aN0n0uQEBimH4MfRGIohd7HJR0PBJoPVtaKNSzbe3pZTh476bFrJ97qWcLAKBSSN/4w6/-gBid-rhQZm8KQA-oNPqdg/h102/h001.Co1hyKGMhJ0EiPix43aCU9IY2nLJJBEqRYXRtyqULfs",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgzBTYaRL74dk6dIOZlXNZzmtMn9yeHIDUB-1o7lVX8GP3iDqrOJdlJOe8iErG7MEjZCWzYnfzaGF0Dp-UrAhM3aN0n0uQEBimH4MfRGIohd7HJR0PBJoPVtaKNSzbe3pZTh476bFrJ97qWcLAKBSSN/4w7/ZXySwpchRqWpaO-f6wIdgQ/h99/h001.vp6D5JXGHq0yfvUFDAD4Cga7pnl4sl_STyu6PzTlYrU",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4820,7 +5084,7 @@
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -4859,7 +5123,7 @@
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "snowflake"
@@ -5050,45 +5314,6 @@
   "posts": 1
  },
  {
-  "id": "mail:linkedin:data engineering:mettler-toledo international, inc · petaling jaya",
-  "company": "Mettler-Toledo International, Inc",
-  "title": "Data Engineering",
-  "location": "Petaling Jaya, Selangor",
-  "url": "https://www.linkedin.com/comm/jobs/view/4490975801/?trackingId=yb74EkPu%2B5ebUinL3XLQfQ%3D%3D&refId=uk3S4M6c5VHck2XqAcQs6Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BUKDtYBGkTi6yzzfHZeEwIA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3PQiMCL5jivcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4490975801_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4490975801_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6-null-ju8vz3~mwlq2dtq~i5-null-null&eid=ju8vz3-mwlq2dtq-i5&otpToken=ZDI1MGNlMGRjMGY0Njg2NWMxY2I3ZWE4MzM2MmFkZmY3MGRmYzAyODdhZTZiMzQzMjY2OWZjY2FjMjFkM2I0NzYyNjc5MWMxZWJlNWI0YmI0YmNhNDQ3MGJjOWIyMjhmMTliOTM0ZjRkMDk2NGUyYTViZGZhMTY4M2YwMmI4NDM4YjlhMDUzMWEzODU0Y2MwMjUsMiwx",
-  "source": "linkedin alert",
-  "score": 53,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 100,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 45,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data engineering",
-  "reach_out": false,
-  "posts": 1
- },
- {
   "id": "mail:jobstreet:data engineer:averis sdn bhd posted on 12 nov 2026 kuala lumpur",
   "company": "Averis Sdn Bhd",
   "title": "Data Engineer",
@@ -5097,7 +5322,7 @@
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -5136,7 +5361,7 @@
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -5175,7 +5400,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -5214,7 +5439,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -5253,7 +5478,7 @@
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -5342,7 +5567,7 @@
   "source": "smartrecruiters",
   "score": 52,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "dashboard",
    "data visualization",
@@ -5523,7 +5748,7 @@
   "source": "smartrecruiters",
   "score": 52,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "requirements gathering"
   ],
@@ -5733,7 +5958,7 @@
   "source": "workday",
   "score": 50,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "dashboard",
    "data pipeline",
@@ -5788,7 +6013,7 @@
   "source": "workday",
   "score": 50,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "requirements gathering",
@@ -5982,7 +6207,7 @@
   "source": "workday",
   "score": 50,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "power bi",
@@ -6030,7 +6255,7 @@
   "source": "workday",
   "score": 50,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "dashboard",
@@ -6463,7 +6688,7 @@
   "source": "smartrecruiters",
   "score": 50,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "erp"
   ],
@@ -6613,7 +6838,7 @@
   "source": "smartrecruiters",
   "score": 50,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "dashboard",
@@ -6671,63 +6896,6 @@
   },
   "track": "Data science",
   "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "sr:grab:744000156249489",
-  "company": "Grab",
-  "title": "Lead Data Engineer, Metrics Platform",
-  "location": "Petaling Jaya, Selangor",
-  "url": "https://jobs.smartrecruiters.com/Grab/744000156249489-lead-data-engineer-metrics-platform",
-  "source": "smartrecruiters",
-  "score": 50,
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
-  "matched": [
-   "automation",
-   "etl",
-   "kpi",
-   "python",
-   "rest api"
-  ],
-  "missing": [
-   "a/b testing",
-   "data quality",
-   "stakeholder management"
-  ],
-  "learning": [],
-  "projects": [
-   "Lift breakdown analytics",
-   "ERP automation (Exact Synergy REST)",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 100,
-   "Skills": 67,
-   "Level": 20,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 45,
-   "skills": 37,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Senior title or 5+ years",
-     -40
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data engineering",
-  "reach_out": true,
   "posts": 1
  },
  {
@@ -7000,7 +7168,7 @@
   "source": "smartrecruiters",
   "score": 48,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "dashboard",
@@ -7406,11 +7574,11 @@
   "company": "Core Fusion Sdn Bhd",
   "title": "Junior Data Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgM--3Dvv2iUofqPY0TqbY5IugKxS4v8llnGa-FGnRb5zLzcR1DDQE7JqNTbGEy3MzrJzTZW01trXo3Fdsx6a-OmJHcI-qlq-A2Yh98eY-PyscBnYu4E6By5-JrYOv9-JTzD-42f2a9PsV5hv3XUKCe/4w6/kgsMBgxxThS0Un1Ex03DBA/h61/h001.6S8ZnZ8e91DBEbG5Cno3FALiwYW8_wH9zDNlALknpSk",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgM--3Dvv2iUofqPY0TqbY5IugKxS4v8llnGa-FGnRb5zLzcR1DDQE7JqNTbGEy3MzrJzTZW01trXo3Fdsx6a-OmJHcI-qlq-A2Yh98eY-PyscBnYu4E6By5-JrYOv9-JTzD-42f2a9PsV5hv3XUKCe/4w7/wkJHx36jTOCyaQVJC66SBw/h60/h001.daIcrAKCHSmwK7qiEVvAx98jcVpRn9_cgVva3HAmcCs",
   "source": "jobstreet alert",
   "score": 46,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -7511,7 +7679,7 @@
   "source": "smartrecruiters",
   "score": 46,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data visualization",
    "excel",
@@ -7569,7 +7737,7 @@
   "source": "jobstreet alert",
   "score": 46,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -7612,7 +7780,7 @@
   "source": "jobstreet alert",
   "score": 46,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -7698,7 +7866,7 @@
   "source": "greenhouse",
   "score": 46,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "requirements gathering"
@@ -7749,7 +7917,7 @@
   "source": "greenhouse",
   "score": 46,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "requirements gathering"
@@ -7852,6 +8020,78 @@
   },
   "track": "Data science",
   "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "sr:SEEK:744000161420179",
+  "company": "SEEK",
+  "title": "Senior Data Engineer",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/SEEK/744000161420179-senior-data-engineer-",
+  "source": "smartrecruiters",
+  "score": 45,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [
+   "data visualization",
+   "etl",
+   "incident management",
+   "requirements gathering",
+   "sql"
+  ],
+  "missing": [
+   "agile",
+   "aws",
+   "ci/cd",
+   "data modeling",
+   "data quality",
+   "data warehouse",
+   "databricks",
+   "jira",
+   "spark",
+   "stakeholder management"
+  ],
+  "learning": [
+   "aws",
+   "databricks",
+   "spark"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 39,
+   "Level": 30,
+   "Entry-friendly": 75,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 22,
+   "adjust": [
+    [
+     "Junior-friendly",
+     5
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -35
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": true,
   "posts": 1
  },
  {
@@ -7988,40 +8228,6 @@
   "posts": 1
  },
  {
-  "id": "mail:linkedin:data engineer:stmicroelectronics · muar",
-  "company": "STMicroelectronics",
-  "title": "Data Engineer",
-  "location": "Muar",
-  "url": "https://www.linkedin.com/comm/jobs/view/4490136134/?trackingId=DrASk%2FPSXlI5G8tx4c04kA%3D%3D&refId=uk3S4M6c5VHck2XqAcQs6Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BUKDtYBGkTi6yzzfHZeEwIA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3PQiMCL5jivcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4490136134_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4490136134_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6-null-ju8vz3~mwlq2dtq~i5-null-null&eid=ju8vz3-mwlq2dtq-i5&otpToken=ZDI1MGNlMGRjMGY0Njg2NWMxY2I3ZWE4MzM2MmFkZmY3MGRmYzAyODdhZTZiMzQzMjY2OWZjY2FjMjFkM2I0NzYyNjc5MWMxZWJlNWI0YmI0YmNhNDQ3MGJjOWIyMjhmMTliOTM0ZjRkMDk2NGUyYTViZGZhMTY4M2YwMmI4NDM4YjlhMDUzMWEzODU0Y2MwMjUsMiwx",
-  "source": "linkedin alert",
-  "score": 45,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 100,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 50
-  },
-  "math": {
-   "title": 45,
-   "skills": 0,
-   "adjust": [],
-   "cap": 100
-  },
-  "track": "Data engineering",
-  "reach_out": false,
-  "posts": 1
- },
- {
   "id": "mail:linkedin:muhammad ariff izzham burhanuddin software engineer | data & ai:i built a malaysian life simulator that runs entirely in the browser. hidup malaysia starts right after spm.…",
   "company": "I built a Malaysian life simulator that runs entirely in the browser. Hidup Malaysia starts right after SPM.…",
   "title": "Muhammad Ariff Izzham Burhanuddin Software Engineer | Data & AI",
@@ -8064,7 +8270,7 @@
   "source": "smartrecruiters",
   "score": 45,
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "dashboard",
@@ -8496,6 +8702,65 @@
   "posts": 1
  },
  {
+  "id": "sr:SEEK:744000158217499",
+  "company": "SEEK",
+  "title": "Senior Business Analyst, APAC Business Intelligence",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/SEEK/744000158217499-senior-business-analyst-apac-business-intelligence",
+  "source": "smartrecruiters",
+  "score": 43,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [
+   "dashboard",
+   "excel",
+   "kpi",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "databricks",
+   "stakeholder management",
+   "tableau"
+  ],
+  "learning": [
+   "databricks",
+   "tableau"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 73,
+   "Level": 30,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 40,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -35
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "BI and reporting",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
   "id": "wd:aia:JR-66785",
   "company": "AIA",
   "title": "Associate-Data Process Operation (Mandarin Speaking)",
@@ -8557,7 +8822,7 @@
   "source": "smartrecruiters",
   "score": 43,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "requirements gathering",
    "sql"
@@ -8610,7 +8875,7 @@
   "source": "smartrecruiters",
   "score": 43,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data pipeline",
    "git",
@@ -8674,7 +8939,7 @@
   "source": "workday",
   "score": 42,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "dashboard",
@@ -8884,7 +9149,7 @@
   "source": "jobstreet alert",
   "score": 41,
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -8931,7 +9196,7 @@
   "source": "smartrecruiters",
   "score": 41,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "erp",
    "requirements gathering",
@@ -9116,7 +9381,7 @@
   "source": "smartrecruiters",
   "score": 40,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "kpi",
    "requirements gathering"
@@ -9406,7 +9671,7 @@
   "source": "smartrecruiters",
   "score": 40,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data pipeline"
   ],
@@ -9506,6 +9771,67 @@
   "posts": 1
  },
  {
+  "id": "sr:BoschGroup:744000164774968",
+  "company": "Bosch",
+  "title": "IT Solution Developer – Full Stack Applications & Data Solutions",
+  "location": "Batu Kawan, Penang",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164774968-it-solution-developer-full-stack-applications-data-solutions",
+  "source": "smartrecruiters",
+  "score": 39,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [
+   "automation",
+   "erp",
+   "etl",
+   "git",
+   "power bi",
+   "python",
+   "rest api",
+   "sql"
+  ],
+  "missing": [
+   "agile",
+   "aws",
+   "azure",
+   "jira",
+   "stakeholder management"
+  ],
+  "learning": [
+   "aws",
+   "azure"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 70,
+   "Level": 70,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 50
+  },
+  "math": {
+   "title": 15,
+   "skills": 39,
+   "adjust": [
+    [
+     "Senior title or 5+ years",
+     -15
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 2
+ },
+ {
   "id": "sr:carousellgroup:744000164234072",
   "company": "Carousell Group",
   "title": "Data Scientist II (Open to Relocation to Singapore)",
@@ -9514,7 +9840,7 @@
   "source": "smartrecruiters",
   "score": 39,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "data pipeline",
@@ -9726,15 +10052,249 @@
   "posts": 1
  },
  {
+  "id": "mail:jobstreet:credit data analyst:helicap pte ltd kuala lumpur rm 4,000 – rm 6,000 per month",
+  "company": "Helicap Pte Ltd",
+  "title": "Credit Data Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgOQ8zpEsi79HMXA90KIFrxGFLwfxT-GlWcIagLSEh4w_nhbu9v0t51xvJFBgP19LxNATEg_hFvCa4I_VyUsLaBNGjeO7fU6SYDq2-IIa0zN9PTfmWXOKkgUsDdNaQ729VvevgTPhRDNWHRGiZJ7tJ5/4w7/wkJHx36jTOCyaQVJC66SBw/h62/h001.O-8_3zoh6waTY_K-ecdFJuv_3qmWD7z4U2Tapzigq2M",
+  "source": "jobstreet alert",
+  "score": 38,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "RM 4,000 – 6,000",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:jobstreet:systems analyst (715038):persol malaysia petaling jaya, selangor rm 3,700 – rm 5,500 per month",
+  "company": "PERSOL Malaysia",
+  "title": "Systems Analyst (715038)",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAj3oSl_3z91F7v7O1kJtjgrcVB_KcotAVSyoeewgvri2lrY5kdUXEsNFM2cCNTDhWa04KiqH8fj9s3FK3ReMKkP6ePvjPhtoaoKI8ziDh3we30J_Ry58VJAOCgKkdq7kkrY_BLBBLTBhknzqlCEi1Ba/4w7/jDUg3eI1TbWRSdRvjCgCcw/h98/h001.yt3mKOkcZVcqWZQ1OfuEg-_ekcvtPcTDEi-al2Okl6Q",
+  "source": "jobstreet alert",
+  "score": 38,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "RM 3,700 – 5,500",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Business and systems",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:linkedin:data analyst:sg support · wp. kuala lumpur (hybrid)",
+  "company": "SG Support",
+  "title": "Data Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://www.linkedin.com/comm/jobs/view/4496282338/?trackingId=WV4MvQf4Gmea4OtXOWcEgQ%3D%3D&refId=YXOWXDHZhj09va7K4kVypA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BmK6HU5arQeWLfrttWBupHA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=06Py7fq46iOYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4496282338_ssid_16262187156_fmid_ju8vz3~mx5q8al1~ht_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4496282338_ssid_16262187156_fmid_ju8vz3~mx5q8al1~ht_crv_6-null-ju8vz3~mx5q8al1~ht-null-null&eid=ju8vz3-mx5q8al1-ht&otpToken=MDRlM2I4YmFiZjJlZTcwNTIzNjdjYzY2MGI3NTU0MGMwNWU2ODE5ZGJjMWVjMzBiZWJlYWFjYmIxOGExNTNlODMwZTgyNDlhZGM4Yjc5MDIzYjg4NDcxMGQ3OTQ2ZmZiMTU4ZTBhYjJhOGUyMWJkZjRlNjA2NDAwNGQ2NGMwYjc1YWY3NjM2N2RjYTE2MDdhZTEsMiwx",
+  "source": "linkedin alert",
+  "score": 38,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:linkedin:business reporting analyst (enterprise):time dotcom berhad · selangor, malaysia (hybrid)",
+  "company": "TIME dotCom Berhad",
+  "title": "Business Reporting Analyst (Enterprise)",
+  "location": "Selangor",
+  "url": "https://www.linkedin.com/comm/jobs/view/4496295569/?trackingId=Us%2F2ELu%2BP2QDraNbV%2BGEoA%3D%3D&refId=0CrhdlxXLppK1GDPRJyVWQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3Br5lS9rggSyKHxHJk%2FPLnsg%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3AYD0WrzSyOIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4496295569_ssid_16262187148_fmid_ju8vz3~mx5hnnt5~r3_crv_4&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4496295569_ssid_16262187148_fmid_ju8vz3~mx5hnnt5~r3_crv_4-null-ju8vz3~mx5hnnt5~r3-null-null&eid=ju8vz3-mx5hnnt5-r3&otpToken=OTNkMGIzMWY2MDk1MmEwN2QzYjA4OTQ1ODNhZTBjYmZiZjZkMDI3MmZiZjNkN2MxZjVlYzI5YzgxNzdkOWE4ODEyOTNiOTYzYWY5N2U2YjRhZmNjY2Y5M2FhYjM3NjI3OWM1MDNlNmM1ODA2YzcwMmYxYmIyNDY4OTJjZDNmMjNmYjI4NTk5YWM0NTNhM2QwNDgsMiwx",
+  "source": "linkedin alert",
+  "score": 38,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "BI and reporting",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:jobstreet:global supply chain data analytics - (digitalization | apac):michael page international (malaysia) sdn bhd kuala lumpur $70k - $120k p.a.",
+  "company": "Michael Page International (Malaysia) Sdn Bhd",
+  "title": "Global Supply Chain Data Analytics - (Digitalization | APAC)",
+  "location": "Kuala Lumpur",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgEwhrJxuf0Ir2-hVpm62jL0KFD2-M6MNpUcq-ul4eOlz1Gd3ypc1C9A0eeKy1nVrwxvJedcjHi0LUQQLIQby0YuHo-W5T8kN_-9Rsv0s6KfNpcCyTALv7AnwMaq-bb3jX04QjH6tGDGERyaIysq9YY/4w7/wkJHx36jTOCyaQVJC66SBw/h90/h001.btexlYfsnQfwD00eqRjC_7rb1KqqWHR3tSKqS8ONrkA",
+  "source": "jobstreet alert",
+  "score": 38,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:linkedin:analytics architect:perbadanan insurans deposit malaysia · greater kuala lumpur (hybrid)",
+  "company": "Perbadanan Insurans Deposit Malaysia",
+  "title": "Analytics Architect",
+  "location": "Kuala Lumpur",
+  "url": "https://www.linkedin.com/comm/jobs/view/4496295133/?trackingId=9yn0vlSmENrmctW%2BXij%2FVg%3D%3D&refId=NEHKEILAdfK5OmeWal1llQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B2Ns40Px6RPm%2BuHDOYXzPJA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2EgIcDLwAqOYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4496295133_ssid_16262187164_fmid_ju8vz3~mx5lxz7b~m1_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4496295133_ssid_16262187164_fmid_ju8vz3~mx5lxz7b~m1_crv_5-null-ju8vz3~mx5lxz7b~m1-null-null&eid=ju8vz3-mx5lxz7b-m1&otpToken=MGY3MjkyZjE2MDIyNTIzNjI0MmE5ODI4MmI3MmE0YThjYzA1YjA5NjZmNDFjM2NhOWRkNGE0ZWVkNzk2OTliNGFmNTA5YTViZmQ4ZGJlMGNjNTlmZmFjNDg4MjYzODUzMmRkODEwODk4NTBmOTU2ZmFlODhmMDc2ZTM4OWRlNzNhMWEzM2NiOGRiNmQ3Y2EyZWIsMiwx",
+  "source": "linkedin alert",
+  "score": 38,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:jobstreet:executive - business control reporting:bumi armada berhad kuala lumpur",
   "company": "Bumi Armada Berhad",
   "title": "Executive - Business Control Reporting",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgOhYkBOUcA4uq4Qwqb5qlWht5UmP0Su6-ks1rNLnJBwjvLPTB3Q4AG63uwd1vmkZr0L6D53-UOfKFcwAAaqEl01BKVcTYAI6uqjXdzeYg6Nf4WzM0vbMHteI1Xk_eFJ76qTm95wxfO-KCCoKeMDQIp/4w6/bFgbPAtRRMi17-syQx5dDQ/h81/h001.E3ref7hPyrcLxVQ-0zDYPVpjUSD8k5o0T1aPaARILrM",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgOhYkBOUcA4uq4Qwqb5qlWht5UmP0Su6-ks1rNLnJBwjvLPTB3Q4AG63uwd1vmkZr0L6D53-UOfKFcwAAaqEl01BKVcTYAI6uqjXdzeYg6Nf4WzM0vbMHteI1Xk_eFJ76qTm95wxfO-KCCoKeMDQIp/4w7/jDUg3eI1TbWRSdRvjCgCcw/h94/h001.b25PFztmHrqAZ7Jm5VeVI78j6oQ2i_AbGE-EvTq93PI",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -9769,11 +10329,11 @@
   "company": "Deloitte & Touche LLP",
   "title": "SR&T, R&FR - Business Analyst (FI)",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhLoN5KY-cpiGOz6QRBv4I-XeMo3r9Z2yIFJlel-Xt78_OZ4_oo6JGoqM987_DHtThUCGWHbvG5u3j2-CLOZoEDfb6VGSt_a_uOqkOq58024WKc4oVP0zxoJVsQBLwiEB_ki5mxPdrxk32zacsyp4Nx/4w6/bFgbPAtRRMi17-syQx5dDQ/h85/h001.yuUUC9lzZ29HWfl2pBIYnNnz424B0gMykrlzKzN1AM8",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhLoN5KY-cpiGOz6QRBv4I-XeMo3r9Z2yIFJlel-Xt78_OZ4_oo6JGoqM987_DHtThUCGWHbvG5u3j2-CLOZoEDfb6VGSt_a_uOqkOq58024WKc4oVP0zxoJVsQBLwiEB_ki5mxPdrxk32zacsyp4Nx/4w7/jDUg3eI1TbWRSdRvjCgCcw/h92/h001.djIuo0NyQoqfvN4I-Xilus-CoaRk-k_XkPlslmscNc4",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -9812,7 +10372,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -9851,7 +10411,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -9890,7 +10450,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -9929,7 +10489,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -9968,7 +10528,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10007,7 +10567,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10046,7 +10606,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10085,7 +10645,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -10126,7 +10686,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10165,7 +10725,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10204,7 +10764,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10243,7 +10803,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10282,7 +10842,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10321,7 +10881,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10360,7 +10920,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10399,7 +10959,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10438,7 +10998,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10477,7 +11037,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10516,7 +11076,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10555,7 +11115,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -10596,7 +11156,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10635,7 +11195,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10674,7 +11234,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10713,7 +11273,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10752,7 +11312,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10791,7 +11351,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10830,7 +11390,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10869,7 +11429,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10908,7 +11468,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -10947,7 +11507,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -10988,7 +11548,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11027,7 +11587,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11066,7 +11626,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11101,11 +11661,11 @@
   "company": "West Malayan Group Sdn Bhd",
   "title": "Data Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjiqf3X4aDkRsrfmTc1jCMFTzpK_c1rv_DOY20N_t7aiT2-JDH4K4LsEEX_j_q80stJ4j0I9oLRD4_Ik53F-JiukyM1pmOsfGnCPFIvpzhfYnxhzYh197xQJNehvMaZZqzuqcYK-GB3UHqKGzcyKEM0/4w6/kgsMBgxxThS0Un1Ex03DBA/h106/h001.3LmEXrXDmtezBZog32J1yIoyhXbOJ919f5rPPkpQNiY",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjiqf3X4aDkRsrfmTc1jCMFTzpK_c1rv_DOY20N_t7aiT2-JDH4K4LsEEX_j_q80stJ4j0I9oLRD4_Ik53F-JiukyM1pmOsfGnCPFIvpzhfYnxhzYh197xQJNehvMaZZqzuqcYK-GB3UHqKGzcyKEM0/4w7/wkJHx36jTOCyaQVJC66SBw/h101/h001.YQKN3HHvTixKGyaHUhS0Ac-7IVSGdoZsv0NbPEAB5G0",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11140,11 +11700,11 @@
   "company": "Bellcurve Advisory Sdn Bhd",
   "title": "Business Intelligence Analyst",
   "location": "Petaling Jaya, Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiYnuTNq0cHQ5-WuNt8K-UvqkI1ZDYj2nAjetVIN3vSYbP4FGJ8MzRdV8SpcvQbhgEKWkx3CL7qISN0mjCt8a_a3GtEPv7u8Z4x27ZPbUxeSSFElLTjbzuQ8Zy3X56Fa1TCQZPa8Ig_SYND8lwCR4pv/4w6/kgsMBgxxThS0Un1Ex03DBA/h104/h001.Uofqng4kZmWOjHDja75gVs2FF_2s77bZWSYUIU27hKE",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiYnuTNq0cHQ5-WuNt8K-UvqkI1ZDYj2nAjetVIN3vSYbP4FGJ8MzRdV8SpcvQbhgEKWkx3CL7qISN0mjCt8a_a3GtEPv7u8Z4x27ZPbUxeSSFElLTjbzuQ8Zy3X56Fa1TCQZPa8Ig_SYND8lwCR4pv/4w7/wkJHx36jTOCyaQVJC66SBw/h103/h001.-GLXzb83-DQzJkB8l15itmy5CR4U7jmQv-N8NWu7Vjc",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11183,7 +11743,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11222,7 +11782,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11261,7 +11821,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11300,7 +11860,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11339,7 +11899,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11378,7 +11938,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -11419,7 +11979,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11536,7 +12096,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11614,7 +12174,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11649,11 +12209,11 @@
   "company": "Baba Products (M) Sdn Bhd",
   "title": "Data Analyst",
   "location": "Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhJKwPZHEOil74YCXuA7R87SKrOimfeUfREDo0TsKIsyjjXWss8Gj19Rh7BRaQBK4L552lEv_ZosnKp34agtQszj_grri8wjRyq8Yzd7IglSLuIWW_7t02Db0FYrxw5znGfsmP5bOCUbCtePeXoEL_s/4w6/kgsMBgxxThS0Un1Ex03DBA/h102/h001.I5Ttn6Wt-0e-bneNUkkEGTSoP89jkKnHBpoVvqjGXXA",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhJKwPZHEOil74YCXuA7R87SKrOimfeUfREDo0TsKIsyjjXWss8Gj19Rh7BRaQBK4L552lEv_ZosnKp34agtQszj_grri8wjRyq8Yzd7IglSLuIWW_7t02Db0FYrxw5znGfsmP5bOCUbCtePeXoEL_s/4w7/wkJHx36jTOCyaQVJC66SBw/h105/h001.8s21m-4cJg7bZ496t6vLeo9nLEFzYbABqQFG2x8aUDc",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -11770,7 +12330,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12113,240 +12673,6 @@
   "posts": 1
  },
  {
-  "id": "mail:jobstreet:business analyst:gentle supreme sdn bhd uep subang jaya, selangor",
-  "company": "Gentle Supreme Sdn Bhd",
-  "title": "Business Analyst",
-  "location": "Subang Jaya, Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiXrSyC8X_1oWmvuu6pA5THxlu2ugT1HtbLuMdHnAbHFGG_QC5poobNzje6jyw2MiN73pgfs1hnGTCLgaZyB_OpCd71U2GfaHP8PcZFaM2UiYm2nVIHQvTp8Dei7nO48_5oCkqdDnuPtXvIJEGzWVgS/4vt/4bXd8Hu2Q1CM4vw8mFAQmg/h98/h001.EZ1Afq_MA7c77hxNPONQDwrgA0AV9ai9Kzx70thkbUQ",
-  "source": "jobstreet alert",
-  "score": 38,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Business and systems",
-  "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "mail:linkedin:data analyst:nmq digital · federal territory of kuala lumpur, malaysia (hybrid)",
-  "company": "NMQ Digital",
-  "title": "Data Analyst",
-  "location": "Kuala Lumpur",
-  "url": "https://www.linkedin.com/comm/jobs/view/4490191908/?trackingId=yZb0H3v59ZnbuiJEsUc55w%3D%3D&refId=DQc4ySpOgusBJj5nL0J7Ow%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BqtM0o8NRReqZz5rHt3V24g%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2dOPSTvfdqvcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4490191908_ssid_16262187156_fmid_ju8vz3~mwlls26p~i4_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4490191908_ssid_16262187156_fmid_ju8vz3~mwlls26p~i4_crv_8-null-ju8vz3~mwlls26p~i4-null-null&eid=ju8vz3-mwlls26p-i4&otpToken=M2ViYjZkZDIyNWQ3ZWRmNGFhN2YwY2JiZWU0YzkxZWNmMDBlYTVhNWNjMmU4YzFiOTMzMDJhNzMwY2EzM2ExY2UxMDFlZGVhZmJlN2NjYzY5ZWIzMWJhZmYxYTU2NzIzYmJjZmE2YTEwMzZmNmVkYjA0NDY2MDlmY2JhMTk1Njg4ZGE3Y2MwNWFhZWIyNDcyYTksMiwx",
-  "source": "linkedin alert",
-  "score": 38,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data analysis",
-  "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "mail:linkedin:data & digital business analyst:bp · kuala lumpur (hybrid)",
-  "company": "bp",
-  "title": "Data & Digital Business Analyst",
-  "location": "Kuala Lumpur",
-  "url": "https://www.linkedin.com/comm/jobs/view/4490436906/?trackingId=xKLL8uT3Xp04tgzH%2FqZfjQ%3D%3D&refId=J99oHStLzrqvD9SN127IlQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BTy1b0sAyTL2RQTu3dzYXXw%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=1SI3HSTGbyuYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4490436906_ssid_16262187148_fmid_ju8vz3~mwlhhqjv~iw_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4490436906_ssid_16262187148_fmid_ju8vz3~mwlhhqjv~iw_crv_6-null-ju8vz3~mwlhhqjv~iw-null-null&eid=ju8vz3-mwlhhqjv-iw&otpToken=YmRhMDlhNTAzNTg5ZDM4NWM1YmVjNGZmMGY5Yzg4ZDk2Njg3NjAzOWVjYmYyZjk1MjM2ZWE3Njk1ZTNiZTkxMjg5MzFlZWMyMTI1OTExZDk0MGQxZWM1NWE3YjkzYjJmZGY5YzlkYjA2YTJkZGE4YzAwNjc0NWRjYjk2ZGIwNjZmZTQwYjc0MjQ3MGIzOTc5ZjUsMiwx",
-  "source": "linkedin alert",
-  "score": 38,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data analysis",
-  "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "mail:linkedin:data analyst - consumer devices:idc · kuala lumpur",
-  "company": "IDC",
-  "title": "Data Analyst - Consumer Devices",
-  "location": "Kuala Lumpur",
-  "url": "https://www.linkedin.com/comm/jobs/view/4490410974/?trackingId=RkqHKE7I8jcC%2FAmZoFhOug%3D%3D&refId=DQc4ySpOgusBJj5nL0J7Ow%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BqtM0o8NRReqZz5rHt3V24g%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2dOPSTvfdqvcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4490410974_ssid_16262187156_fmid_ju8vz3~mwlls26p~i4_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4490410974_ssid_16262187156_fmid_ju8vz3~mwlls26p~i4_crv_8-null-ju8vz3~mwlls26p~i4-null-null&eid=ju8vz3-mwlls26p-i4&otpToken=M2ViYjZkZDIyNWQ3ZWRmNGFhN2YwY2JiZWU0YzkxZWNmMDBlYTVhNWNjMmU4YzFiOTMzMDJhNzMwY2EzM2ExY2UxMDFlZGVhZmJlN2NjYzY5ZWIzMWJhZmYxYTU2NzIzYmJjZmE2YTEwMzZmNmVkYjA0NDY2MDlmY2JhMTk1Njg4ZGE3Y2MwNWFhZWIyNDcyYTksMiwx",
-  "source": "linkedin alert",
-  "score": 38,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data analysis",
-  "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "mail:jobstreet:section head, advance analytics:private advertiser kuala lumpur",
-  "company": "Private Advertiser",
-  "title": "Section Head, Advance Analytics",
-  "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAg97xqkMkiaz_GyhVBZsY9mN3E2F8fEKYJY4aXJRgpkaeXq-mggXYqWgEvadYchfmGCbgIM_wMTljmxhwbx3qKrJ5mVmKuAMkNVMqyCkZA61yIxRDKwv3Z5Jxzey2e5FcX1qCWaT999BpbOEVe0P8G6/4vt/AEQ2k5CWR-aeyecM4Mt0KQ/h91/h001.AxLPSIJtdEW9qgRLy8Z0pxkvAbnOMStORmGWs1af38Q",
-  "source": "jobstreet alert",
-  "score": 38,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data analysis",
-  "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "mail:linkedin:business intelligence analyst:epos · federal territory of kuala lumpur, malaysia (on-site)",
-  "company": "EPOS",
-  "title": "Business Intelligence Analyst",
-  "location": "Kuala Lumpur",
-  "url": "https://www.linkedin.com/comm/jobs/view/4491129454/?trackingId=upvM%2F2NopB01UYb4mVnEjA%3D%3D&refId=DQc4ySpOgusBJj5nL0J7Ow%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BqtM0o8NRReqZz5rHt3V24g%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2dOPSTvfdqvcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4491129454_ssid_16262187156_fmid_ju8vz3~mwlls26p~i4_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4491129454_ssid_16262187156_fmid_ju8vz3~mwlls26p~i4_crv_8-null-ju8vz3~mwlls26p~i4-null-null&eid=ju8vz3-mwlls26p-i4&otpToken=M2ViYjZkZDIyNWQ3ZWRmNGFhN2YwY2JiZWU0YzkxZWNmMDBlYTVhNWNjMmU4YzFiOTMzMDJhNzMwY2EzM2ExY2UxMDFlZGVhZmJlN2NjYzY5ZWIzMWJhZmYxYTU2NzIzYmJjZmE2YTEwMzZmNmVkYjA0NDY2MDlmY2JhMTk1Njg4ZGE3Y2MwNWFhZWIyNDcyYTksMiwx",
-  "source": "linkedin alert",
-  "score": 38,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "BI and reporting",
-  "reach_out": false,
-  "posts": 1
- },
- {
   "id": "mail:jobstreet:data analyst:monee kuala lumpur city centre, kuala lumpur",
   "company": "Monee Kuala Lumpur",
   "title": "Data Analyst",
@@ -12394,7 +12720,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12472,7 +12798,7 @@
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12511,7 +12837,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12542,6 +12868,45 @@
   "posts": 1
  },
  {
+  "id": "mail:linkedin:data analyst:modec offshore production systems (singapore) / offshore frontier solutions · federal territory of kuala lumpur, malaysia",
+  "company": "MODEC Offshore Production Systems (Singapore) / Offshore Frontier Solutions",
+  "title": "Data Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://www.linkedin.com/comm/jobs/view/4480453788/?trackingId=K3KNK%2F1YnbJha%2FnoIt6KKg%3D%3D&refId=YXOWXDHZhj09va7K4kVypA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BmK6HU5arQeWLfrttWBupHA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=06Py7fq46iOYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4480453788_ssid_16262187156_fmid_ju8vz3~mx5q8al1~ht_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4480453788_ssid_16262187156_fmid_ju8vz3~mx5q8al1~ht_crv_6-null-ju8vz3~mx5q8al1~ht-null-null&eid=ju8vz3-mx5q8al1-ht&otpToken=MDRlM2I4YmFiZjJlZTcwNTIzNjdjYzY2MGI3NTU0MGMwNWU2ODE5ZGJjMWVjMzBiZWJlYWFjYmIxOGExNTNlODMwZTgyNDlhZGM4Yjc5MDIzYjg4NDcxMGQ3OTQ2ZmZiMTU4ZTBhYjJhOGUyMWJkZjRlNjA2NDAwNGQ2NGMwYjc1YWY3NjM2N2RjYTE2MDdhZTEsMiwx",
+  "source": "linkedin alert",
+  "score": 38,
+  "first_seen": "2026-11-11",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:linkedin:consultant, data analytics & reporting - ag & trading:cargill · kuala lumpur",
   "company": "Cargill",
   "title": "Consultant, Data Analytics & Reporting - Ag & Trading",
@@ -12550,7 +12915,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12589,7 +12954,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12628,7 +12993,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12667,7 +13032,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12706,7 +13071,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12745,7 +13110,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12784,7 +13149,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12823,7 +13188,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12862,7 +13227,7 @@
   "source": "linkedin alert",
   "score": 38,
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -12901,7 +13266,7 @@
   "source": "lever",
   "score": 38,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "machine learning"
   ],
@@ -13101,7 +13466,7 @@
   "source": "lever",
   "score": 38,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "machine learning"
   ],
@@ -13242,69 +13607,6 @@
   "posts": 1
  },
  {
-  "id": "sr:BoschGroup:744000164468639",
-  "company": "Bosch",
-  "title": "IT Solution Developer – Full Stack Applications & Data Solutions",
-  "location": "Batu Kawan, Penang",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164468639-it-solution-developer-full-stack-applications-data-solutions",
-  "source": "smartrecruiters",
-  "score": 37,
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
-  "matched": [
-   "automation",
-   "erp",
-   "etl",
-   "git",
-   "power bi",
-   "python",
-   "rest api",
-   "sql"
-  ],
-  "missing": [
-   "agile",
-   "aws",
-   "azure",
-   "jira",
-   "spark",
-   "stakeholder management"
-  ],
-  "learning": [
-   "aws",
-   "azure",
-   "spark"
-  ],
-  "projects": [
-   "Lift breakdown analytics",
-   "ERP automation (Exact Synergy REST)",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 33,
-   "Skills": 68,
-   "Level": 70,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 50
-  },
-  "math": {
-   "title": 15,
-   "skills": 37,
-   "adjust": [
-    [
-     "Senior title or 5+ years",
-     -15
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data analysis",
-  "reach_out": false,
-  "posts": 1
- },
- {
   "id": "wd:aia:JR-72013",
   "company": "AIA",
   "title": "Senior Manager - Financial Reporting",
@@ -13369,7 +13671,7 @@
   "source": "smartrecruiters",
   "score": 37,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "dashboard",
@@ -13705,7 +14007,7 @@
   "source": "smartrecruiters",
   "score": 36,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "sla",
@@ -13758,7 +14060,7 @@
   "source": "smartrecruiters",
   "score": 36,
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "kpi",
@@ -13974,6 +14276,45 @@
   "posts": 1
  },
  {
+  "id": "mail:jobstreet:data engineer:vat manufacturing malaysia sdn bhd batu kawan, penang",
+  "company": "VAT Manufacturing Malaysia Sdn Bhd",
+  "title": "Data Engineer",
+  "location": "Batu Kawan, Penang",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgJRAKBPRS4S31SkYGCTut0Px1L0FLF705RmMAMaDZsdPZMwSFHy6eTlDc4BkPkrlRMN1o3gncSZXTCUsaoXDa_G6YyGbeI9o57FrVht8florxSJjRkIFA_aPVogTUmtPP3gCF80ItdGT7TuRDTN2DX/4w7/wkJHx36jTOCyaQVJC66SBw/h98/h001.ELX-AbEActMBYL67eDXjkBs_oLsOMQ6Bd4IgGlMFEWY",
+  "source": "jobstreet alert",
+  "score": 35,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 45,
+   "skills": 0,
+   "adjust": [
+    [
+     "Outside KL and Selangor",
+     -10
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:linkedin:specialist data engineer & ai:infineon technologies · melaka",
   "company": "Infineon Technologies",
   "title": "Specialist Data Engineer & AI",
@@ -14184,7 +14525,7 @@
   "source": "jobstreet alert",
   "score": 34,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation"
   ],
@@ -14231,7 +14572,7 @@
   "source": "jobstreet alert",
   "score": 34,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation"
   ],
@@ -14525,6 +14866,49 @@
   "posts": 1
  },
  {
+  "id": "mail:linkedin:senior data engineer:powtech solution · petaling jaya (on-site)",
+  "company": "PowTech Solution",
+  "title": "Senior Data Engineer",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://www.linkedin.com/comm/jobs/view/4496244970/?trackingId=iidZVxOl55AJeauL1WG%2Fdg%3D%3D&refId=NEHKEILAdfK5OmeWal1llQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B2Ns40Px6RPm%2BuHDOYXzPJA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2EgIcDLwAqOYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4496244970_ssid_16262187164_fmid_ju8vz3~mx5lxz7b~m1_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4496244970_ssid_16262187164_fmid_ju8vz3~mx5lxz7b~m1_crv_5-null-ju8vz3~mx5lxz7b~m1-null-null&eid=ju8vz3-mx5lxz7b-m1&otpToken=MGY3MjkyZjE2MDIyNTIzNjI0MmE5ODI4MmI3MmE0YThjYzA1YjA5NjZmNDFjM2NhOWRkNGE0ZWVkNzk2OTliNGFmNTA5YTViZmQ4ZGJlMGNjNTlmZmFjNDg4MjYzODUzMmRkODEwODk4NTBmOTU2ZmFlODhmMDc2ZTM4OWRlNzNhMWEzM2NiOGRiNmQ3Y2EyZWIsMiwx",
+  "source": "linkedin alert",
+  "score": 33,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 0,
+   "Level": 60,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -20
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
   "id": "mail:linkedin:senior teradata data engineer:accenture · greater kuala lumpur (hybrid)",
   "company": "Accenture",
   "title": "Senior Teradata Data Engineer",
@@ -14533,7 +14917,7 @@
   "source": "linkedin alert",
   "score": 33,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -14576,7 +14960,7 @@
   "source": "smartrecruiters",
   "score": 33,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data pipeline",
    "requirements gathering"
@@ -14636,7 +15020,7 @@
   "source": "linkedin alert",
   "score": 33,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "databricks"
@@ -14683,7 +15067,7 @@
   "source": "workday",
   "score": 33,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "kpi",
    "requirements gathering",
@@ -14730,7 +15114,7 @@
   "source": "jobstreet alert",
   "score": 33,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -14817,49 +15201,6 @@
   "score": 33,
   "first_seen": "2026-11-19",
   "last_seen": "2026-11-29",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 100,
-   "Skills": 0,
-   "Level": 60,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 45,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Senior title or 5+ years",
-     -20
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data engineering",
-  "reach_out": true,
-  "posts": 1
- },
- {
-  "id": "mail:linkedin:senior data engineer:cfi financial group · petaling jaya (hybrid)",
-  "company": "CFI Financial Group",
-  "title": "Senior Data Engineer",
-  "location": "Petaling Jaya, Selangor",
-  "url": "https://www.linkedin.com/comm/jobs/view/4491137211/?trackingId=0PMdyId8%2FQfMWkWg%2Bzu4Kw%3D%3D&refId=uk3S4M6c5VHck2XqAcQs6Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BUKDtYBGkTi6yzzfHZeEwIA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3PQiMCL5jivcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4491137211_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4491137211_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6-null-ju8vz3~mwlq2dtq~i5-null-null&eid=ju8vz3-mwlq2dtq-i5&otpToken=ZDI1MGNlMGRjMGY0Njg2NWMxY2I3ZWE4MzM2MmFkZmY3MGRmYzAyODdhZTZiMzQzMjY2OWZjY2FjMjFkM2I0NzYyNjc5MWMxZWJlNWI0YmI0YmNhNDQ3MGJjOWIyMjhmMTliOTM0ZjRkMDk2NGUyYTViZGZhMTY4M2YwMmI4NDM4YjlhMDUzMWEzODU0Y2MwMjUsMiwx",
-  "source": "linkedin alert",
-  "score": 33,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -14986,66 +15327,6 @@
   "track": "Data centre",
   "reach_out": false,
   "posts": 2
- },
- {
-  "id": "wd:alcon:R-2026-47738",
-  "company": "Alcon",
-  "title": "Associate, Customer Service Support (Customer, Pricing Master Data Administrator - Mandarin Speaker)",
-  "location": "Selangor",
-  "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Selangor--AGS/Associate--Customer-Service-Support--Customer--Pricing-Master-Data-Administrator---Mandarin-Speaker-_R-2026-47738-1",
-  "source": "workday",
-  "score": 33,
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-11-28",
-  "matched": [
-   "dashboard",
-   "data visualization",
-   "erp",
-   "excel",
-   "power bi"
-  ],
-  "missing": [
-   "data quality",
-   "process mapping",
-   "stakeholder management",
-   "tableau"
-  ],
-  "learning": [
-   "tableau"
-  ],
-  "projects": [
-   "Lift breakdown analytics",
-   "ERP automation (Exact Synergy REST)",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 33,
-   "Skills": 63,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 0,
-   "Location": 100
-  },
-  "math": {
-   "title": 15,
-   "skills": 35,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Needs another language",
-     -25
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data analysis",
-  "reach_out": false,
-  "posts": 1
  },
  {
   "id": "gh:capco:8241864",
@@ -15360,7 +15641,7 @@
   "source": "smartrecruiters",
   "score": 32,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "sql"
   ],
@@ -15411,7 +15692,7 @@
   "source": "smartrecruiters",
   "score": 32,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "git",
@@ -15790,7 +16071,7 @@
   "source": "jobstreet alert",
   "score": 30,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -15824,7 +16105,7 @@
   "source": "linkedin alert",
   "score": 30,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -15858,7 +16139,7 @@
   "source": "linkedin alert",
   "score": 30,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -15926,7 +16207,7 @@
   "source": "jobstreet alert",
   "score": 30,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -15963,40 +16244,6 @@
   "posts": 1
  },
  {
-  "id": "mail:linkedin:associate business systems analyst:sandisk · simpang ampat (on-site)",
-  "company": "Sandisk",
-  "title": "Associate Business Systems Analyst",
-  "location": "Simpang Ampat (On-site)",
-  "url": "https://www.linkedin.com/comm/jobs/view/4481585856/?trackingId=sRWL0F0cEVe1ZPA5bHCTWA%3D%3D&refId=J99oHStLzrqvD9SN127IlQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BTy1b0sAyTL2RQTu3dzYXXw%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=1SI3HSTGbyuYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4481585856_ssid_16262187148_fmid_ju8vz3~mwlhhqjv~iw_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4481585856_ssid_16262187148_fmid_ju8vz3~mwlhhqjv~iw_crv_6-null-ju8vz3~mwlhhqjv~iw-null-null&eid=ju8vz3-mwlhhqjv-iw&otpToken=YmRhMDlhNTAzNTg5ZDM4NWM1YmVjNGZmMGY5Yzg4ZDk2Njg3NjAzOWVjYmYyZjk1MjM2ZWE3Njk1ZTNiZTkxMjg5MzFlZWMyMTI1OTExZDk0MGQxZWM1NWE3YjkzYjJmZGY5YzlkYjA2YTJkZGE4YzAwNjc0NWRjYjk2ZGIwNjZmZTQwYjc0MjQ3MGIzOTc5ZjUsMiwx",
-  "source": "linkedin alert",
-  "score": 30,
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 50
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [],
-   "cap": 100
-  },
-  "track": "Business and systems",
-  "reach_out": false,
-  "posts": 1
- },
- {
   "id": "sr:grab:744000159050479",
   "company": "Grab",
   "title": "Assistant Manager, Growth Analytics",
@@ -16005,7 +16252,7 @@
   "source": "smartrecruiters",
   "score": 30,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data visualization",
    "sql"
@@ -16221,7 +16468,7 @@
   "source": "smartrecruiters",
   "score": 29,
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "kpi",
    "requirements gathering"
@@ -16422,6 +16669,49 @@
   "posts": 1
  },
  {
+  "id": "mail:linkedin:lead data engineer [up to rm 20k]:randstad malaysia · kuala lumpur",
+  "company": "Randstad Malaysia",
+  "title": "Lead Data Engineer [up to RM 20k]",
+  "location": "Kuala Lumpur",
+  "url": "https://www.linkedin.com/comm/jobs/view/4494859361/?trackingId=dyvZErhCm2WzRxgTw4AL4g%3D%3D&refId=NEHKEILAdfK5OmeWal1llQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B2Ns40Px6RPm%2BuHDOYXzPJA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2EgIcDLwAqOYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4494859361_ssid_16262187164_fmid_ju8vz3~mx5lxz7b~m1_crv_5&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4494859361_ssid_16262187164_fmid_ju8vz3~mx5lxz7b~m1_crv_5-null-ju8vz3~mx5lxz7b~m1-null-null&eid=ju8vz3-mx5lxz7b-m1&otpToken=MGY3MjkyZjE2MDIyNTIzNjI0MmE5ODI4MmI3MmE0YThjYzA1YjA5NjZmNDFjM2NhOWRkNGE0ZWVkNzk2OTliNGFmNTA5YTViZmQ4ZGJlMGNjNTlmZmFjNDg4MjYzODUzMmRkODEwODk4NTBmOTU2ZmFlODhmMDc2ZTM4OWRlNzNhMWEzM2NiOGRiNmQ3Y2EyZWIsMiwx",
+  "source": "linkedin alert",
+  "score": 28,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "RM 18,000 – 20,000",
+  "parts": {
+   "Job title": 100,
+   "Skills": 0,
+   "Level": 50,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
   "id": "sr:informagroupplc:744000164458599",
   "company": "Informa Group Plc.",
   "title": "Data Architect",
@@ -16430,7 +16720,7 @@
   "source": "smartrecruiters",
   "score": 28,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data pipeline",
    "etl",
@@ -16554,7 +16844,7 @@
   "source": "linkedin alert",
   "score": 28,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -16597,7 +16887,7 @@
   "source": "jobstreet alert",
   "score": 28,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -16762,7 +17052,7 @@
   "source": "linkedin alert",
   "score": 27,
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation"
   ],
@@ -16811,7 +17101,7 @@
   "source": "smartrecruiters",
   "score": 27,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "machine learning",
    "pandas",
@@ -16872,7 +17162,7 @@
   "source": "smartrecruiters",
   "score": 27,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "erp"
   ],
@@ -16923,7 +17213,7 @@
   "source": "smartrecruiters",
   "score": 27,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "statistics"
   ],
@@ -17242,7 +17532,7 @@
   "source": "workday",
   "score": 26,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "power bi",
@@ -17290,7 +17580,7 @@
   "source": "jobstreet alert",
   "score": 25,
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -17329,7 +17619,7 @@
   "source": "linkedin alert",
   "score": 25,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -17369,45 +17659,6 @@
   "score": 25,
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-30",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 100,
-   "Skills": 0,
-   "Level": 60,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 50
-  },
-  "math": {
-   "title": 45,
-   "skills": 0,
-   "adjust": [
-    [
-     "Senior title or 5+ years",
-     -20
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data engineering",
-  "reach_out": true,
-  "posts": 1
- },
- {
-  "id": "mail:linkedin:senior data engineer:renesas electronics · george town (hybrid)",
-  "company": "Renesas Electronics",
-  "title": "Senior Data Engineer",
-  "location": "George Town (Hybrid)",
-  "url": "https://www.linkedin.com/comm/jobs/view/4455745909/?trackingId=gGxxncyObvm7EP%2FrpiLRXg%3D%3D&refId=uk3S4M6c5VHck2XqAcQs6Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BUKDtYBGkTi6yzzfHZeEwIA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3PQiMCL5jivcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4455745909_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4455745909_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6-null-ju8vz3~mwlq2dtq~i5-null-null&eid=ju8vz3-mwlq2dtq-i5&otpToken=ZDI1MGNlMGRjMGY0Njg2NWMxY2I3ZWE4MzM2MmFkZmY3MGRmYzAyODdhZTZiMzQzMjY2OWZjY2FjMjFkM2I0NzYyNjc5MWMxZWJlNWI0YmI0YmNhNDQ3MGJjOWIyMjhmMTliOTM0ZjRkMDk2NGUyYTViZGZhMTY4M2YwMmI4NDM4YjlhMDUzMWEzODU0Y2MwMjUsMiwx",
-  "source": "linkedin alert",
-  "score": 25,
-  "first_seen": "2026-11-13",
-  "last_seen": "2026-11-28",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -17628,7 +17879,7 @@
   "source": "smartrecruiters",
   "score": 24,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "python",
@@ -17679,15 +17930,54 @@
   "posts": 1
  },
  {
+  "id": "mail:jobstreet:data management assistant:private advertiser bangsar, kuala lumpur rm 3,500 – rm 4,500 per month",
+  "company": "Private",
+  "title": "Data Management Assistant",
+  "location": "Bangsar, Kuala Lumpur",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgiWb_xe0vTQsXajAy8-Ep50rHnMEFw4cX_DD85_-a5TQ3_Ha5MAXTYU3aRWNypZJmc6ASuq1337y-72AegzKoXSclElXHXq7h5GkI7TwqlIIVf8T3C5oIhUU44ErukMGziAT1ZHrOTj33nenS3qb7G/4w7/wkJHx36jTOCyaQVJC66SBw/h70/h001.PmHiqBAJ-PFx0R6K-HKt1JPU-Q0ZGBzGG4vCZOCKGJc",
+  "source": "jobstreet alert",
+  "score": 23,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "RM 3,500 – 4,500",
+  "parts": {
+   "Job title": 33,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:jobstreet:operations analyst:servauto sdn. bhd. taman tun dr ismail, kuala lumpur rm 3,500 – rm 5,000 per month",
   "company": "Servauto Sdn Bhd",
   "title": "Operations Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAj8PtoOdBvzZuU1BmaeFvE4jZylY9aQdtGsCGnNkFuXA73m37TXOYNTJkA9lW0T5CUzgQW_PzKJ46xTr-FpkuCS95q3aIQCpcReYiwi7xqMpfljfZc9_P4obxdH1z-xmERv-dVMXDtgMJ5zitbGXIcg/4w6/kgsMBgxxThS0Un1Ex03DBA/h67/h001.qtKKpMaE3QNdGAo4ytJiqFiNJJATdaAZUZiW6oQeez8",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAj8PtoOdBvzZuU1BmaeFvE4jZylY9aQdtGsCGnNkFuXA73m37TXOYNTJkA9lW0T5CUzgQW_PzKJ46xTr-FpkuCS95q3aIQCpcReYiwi7xqMpfljfZc9_P4obxdH1z-xmERv-dVMXDtgMJ5zitbGXIcg/4w7/wkJHx36jTOCyaQVJC66SBw/h74/h001.wiHQiG-e3rpDi9GRpJgScviOHpI6rhAGmnlMEZblVvc",
   "source": "jobstreet alert",
   "score": 23,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -17726,7 +18016,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -17765,7 +18055,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -17804,7 +18094,7 @@
   "source": "smartrecruiters",
   "score": 23,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -17851,7 +18141,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -17890,7 +18180,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -17929,7 +18219,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -17968,7 +18258,7 @@
   "source": "jobstreet alert",
   "score": 23,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18007,7 +18297,7 @@
   "source": "jobstreet alert",
   "score": 23,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18046,7 +18336,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18085,7 +18375,7 @@
   "source": "jobstreet alert",
   "score": 23,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "azure"
@@ -18132,7 +18422,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18171,7 +18461,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18210,7 +18500,7 @@
   "source": "smartrecruiters",
   "score": 23,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "sql"
@@ -18261,7 +18551,7 @@
   "source": "jobstreet alert",
   "score": 23,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18339,7 +18629,7 @@
   "source": "jobstreet alert",
   "score": 23,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18417,7 +18707,7 @@
   "source": "jobstreet alert",
   "score": 23,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18655,7 +18945,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18694,7 +18984,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18733,7 +19023,7 @@
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -18824,7 +19114,7 @@
   "source": "smartrecruiters",
   "score": 23,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "erp",
@@ -18958,7 +19248,7 @@
   "source": "smartrecruiters",
   "score": 22,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation"
   ],
@@ -19009,7 +19299,7 @@
   "source": "smartrecruiters",
   "score": 22,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel"
   ],
@@ -19260,7 +19550,7 @@
   "source": "smartrecruiters",
   "score": 21,
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "erp"
   ],
@@ -19416,6 +19706,45 @@
   "posts": 1
  },
  {
+  "id": "mail:jobstreet:manufacturing data analyst:agilent technologies lda malaysia sdn. bhd. bayan lepas, penang",
+  "company": "Agilent Technologies LDA Malaysia Sdn Bhd",
+  "title": "Manufacturing Data Analyst",
+  "location": "Bayan Lepas, Penang",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjzFn3tDTXvhihZ5fHBuSI7PMkMTkr_KvbnXDgcb501Cb8ZaoIQCwTuTASiFTqHggCRT9J4IuwbnoMc8pQDrygCYgQkZ51wettR-YRXGojGjoLkqcuuJzukNjxFUNkwOi5dEEhBXPYFvQDos0I7vinB/4w7/wkJHx36jTOCyaQVJC66SBw/h68/h001.8LZtcL3QyWOuOx6P23hWmebNK7po56Gyk9QX60RMycU",
+  "source": "jobstreet alert",
+  "score": 20,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "Outside KL and Selangor",
+     -10
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:jobstreet:business systems analyst:sanmina-sci systems (malaysia) sdn. bhd. (technoplex penang) bayan lepas, penang",
   "company": "Sanmina-SCI Systems (Malaysia) Sdn Bhd",
   "title": "Business Systems Analyst",
@@ -19424,7 +19753,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -19463,7 +19792,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -19502,7 +19831,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -19541,7 +19870,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data quality"
@@ -19582,7 +19911,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -19623,7 +19952,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -19662,7 +19991,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -19701,7 +20030,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -19742,7 +20071,7 @@
   "source": "linkedin alert",
   "score": 20,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "azure"
@@ -19843,7 +20172,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -19882,7 +20211,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
@@ -19924,7 +20253,7 @@
   "source": "jobstreet alert",
   "score": 20,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -20178,7 +20507,7 @@
   "source": "smartrecruiters",
   "score": 19,
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "excel",
    "vendor management"
@@ -20226,7 +20555,7 @@
   "source": "jobstreet alert",
   "score": 18,
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -20317,7 +20646,7 @@
   "source": "jobstreet alert",
   "score": 18,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -20360,7 +20689,7 @@
   "source": "jobstreet alert",
   "score": 18,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -20403,7 +20732,7 @@
   "source": "jobstreet alert",
   "score": 18,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -20446,7 +20775,7 @@
   "source": "jobstreet alert",
   "score": 18,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -20489,7 +20818,7 @@
   "source": "linkedin alert",
   "score": 18,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -20532,7 +20861,7 @@
   "source": "jobstreet alert",
   "score": 18,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -20577,7 +20906,7 @@
   "source": "jobstreet alert",
   "score": 18,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -20653,51 +20982,6 @@
   "track": "Data analysis",
   "reach_out": true,
   "posts": 2
- },
- {
-  "id": "mail:linkedin:data quality engineer (senior):cfi financial group · petaling jaya (hybrid)",
-  "company": "CFI Financial Group",
-  "title": "Data Quality Engineer (Senior)",
-  "location": "Petaling Jaya, Selangor",
-  "url": "https://www.linkedin.com/comm/jobs/view/4491128590/?trackingId=ujrGIKFnYMmEuwUGYfem8w%3D%3D&refId=uk3S4M6c5VHck2XqAcQs6Q%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BUKDtYBGkTi6yzzfHZeEwIA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3PQiMCL5jivcw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4491128590_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4491128590_ssid_16262187164_fmid_ju8vz3~mwlq2dtq~i5_crv_6-null-ju8vz3~mwlq2dtq~i5-null-null&eid=ju8vz3-mwlq2dtq-i5&otpToken=ZDI1MGNlMGRjMGY0Njg2NWMxY2I3ZWE4MzM2MmFkZmY3MGRmYzAyODdhZTZiMzQzMjY2OWZjY2FjMjFkM2I0NzYyNjc5MWMxZWJlNWI0YmI0YmNhNDQ3MGJjOWIyMjhmMTliOTM0ZjRkMDk2NGUyYTViZGZhMTY4M2YwMmI4NDM4YjlhMDUzMWEzODU0Y2MwMjUsMiwx",
-  "source": "linkedin alert",
-  "score": 18,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-28",
-  "matched": [],
-  "missing": [
-   "data quality"
-  ],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 60,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Senior title or 5+ years",
-     -20
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data analysis",
-  "reach_out": true,
-  "posts": 1
  },
  {
   "id": "mail:jobstreet:business intelligence & planning executive / senior executive:toyo tyre sales and marketing malaysia sdn bhd posted on 5 nov 2026 glenmarie, selangor rm 4,000 – rm 5,000 per month",
@@ -20901,7 +21185,7 @@
   "source": "smartrecruiters",
   "score": 18,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
@@ -20948,7 +21232,7 @@
   "source": "smartrecruiters",
   "score": 18,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -21150,7 +21434,7 @@
   "source": "smartrecruiters",
   "score": 17,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "sql"
   ],
@@ -21254,7 +21538,7 @@
   "source": "workday",
   "score": 17,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "machine learning",
@@ -21304,11 +21588,11 @@
   "company": "FootfallCam Cheras, Kuala Lumpur",
   "title": "Business Analyst (Graduate / Senior)",
   "location": "",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjRHdgDoipu-Z99XwqeLUgP3zwq_UHDU2gTW9TKpyLNE-53kQ8XN9rlkQi8zmNYXzdsycEWN3V2xC3MpXTJA7_1fWKXpIku9VjyOKXAor3ng2m2O8HgxfaOw4HeL1Kh0-l7TxYTKbiKhONOE04A_vCV/4w6/kgsMBgxxThS0Un1Ex03DBA/h77/h001.0FPqhE9qLJVc45rmQOW08XsnZaefJPSKp9b50DoIwTk",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjRHdgDoipu-Z99XwqeLUgP3zwq_UHDU2gTW9TKpyLNE-53kQ8XN9rlkQi8zmNYXzdsycEWN3V2xC3MpXTJA7_1fWKXpIku9VjyOKXAor3ng2m2O8HgxfaOw4HeL1Kh0-l7TxYTKbiKhONOE04A_vCV/4w7/wkJHx36jTOCyaQVJC66SBw/h88/h001.eTWSa-3d2Bx7ignlQTIu1M1BBBTYQq3edxcsXXHNjQA",
   "source": "jobstreet alert",
   "score": 16,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -21393,67 +21677,6 @@
    "cap": 45
   },
   "track": "Data analysis",
-  "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "wd:sanofi:R2875948",
-  "company": "Sanofi",
-  "title": "Senior Accountant - Reporting, Kuala Lumpur Hub (Mandarin Speaker)",
-  "location": "Kuala Lumpur",
-  "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Kuala-Lumpur/Senior-Accountant---Reporting--Kuala-Lumpur-Hub--Mandarin-Speaker-_R2875948",
-  "source": "workday",
-  "score": 16,
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-11-28",
-  "matched": [
-   "automation",
-   "erp",
-   "excel"
-  ],
-  "missing": [
-   "stakeholder management"
-  ],
-  "learning": [],
-  "projects": [
-   "Lift breakdown analytics",
-   "ERP automation (Exact Synergy REST)",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 59,
-   "Level": 30,
-   "Entry-friendly": 75,
-   "Full-time": 100,
-   "Language": 0,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 33,
-   "adjust": [
-    [
-     "Junior-friendly",
-     5
-    ],
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Senior title or 5+ years",
-     -35
-    ],
-    [
-     "Needs another language",
-     -25
-    ]
-   ],
-   "cap": 50
-  },
-  "track": "BI and reporting",
   "reach_out": false,
   "posts": 1
  },
@@ -21579,7 +21802,7 @@
   "source": "smartrecruiters",
   "score": 15,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "kpi"
   ],
@@ -21625,7 +21848,7 @@
   "source": "linkedin alert",
   "score": 15,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -21727,7 +21950,7 @@
   "source": "smartrecruiters",
   "score": 15,
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "kpi"
   ],
@@ -21964,7 +22187,7 @@
   "source": "smartrecruiters",
   "score": 15,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "dashboard"
   ],
@@ -22016,7 +22239,7 @@
   "source": "smartrecruiters",
   "score": 14,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "statistics"
   ],
@@ -22068,7 +22291,7 @@
   "source": "workday",
   "score": 14,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "erp",
    "kpi",
@@ -22114,6 +22337,51 @@
   "posts": 1
  },
  {
+  "id": "mail:jobstreet:data center site technical lead - sungai buloh, port dickson or kuala lumpur:google kuala lumpur",
+  "company": "Google",
+  "title": "Data Center Site Technical Lead - Sungai Buloh, Port Dickson or Kuala Lumpur",
+  "location": "Kuala Lumpur",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgG2ViZMfA22jusltoCs0er5_sOk8IDiTtk7KgdKJY6OhwjVleaZlebdvJnWirZ0XBBq2q5pKNigtuYdmU1Q8e7z1iRxX9aWpOVB3kROa8iSFoztfT17uuybnsBWnYHtBDx1oO3BjAOV7bUfsZkb5aL/4w7/ZXySwpchRqWpaO-f6wIdgQ/h74/h001.64Gipt6Y2EwC1ofITuX4NtSAq1Wo4YUVviKbq4epdZQ",
+  "source": "jobstreet alert",
+  "score": 13,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [
+   "data centre"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 50,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data centre",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
   "id": "mail:linkedin:sales and market analytics leader:mason & co · selangor, malaysia (on-site)",
   "company": "Mason & Co",
   "title": "Sales and Market Analytics leader",
@@ -22122,7 +22390,7 @@
   "source": "linkedin alert",
   "score": 13,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -22165,7 +22433,7 @@
   "source": "jobstreet alert",
   "score": 13,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -22208,7 +22476,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
@@ -22254,7 +22522,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
@@ -22300,7 +22568,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -22347,7 +22615,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -22435,7 +22703,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
@@ -22482,7 +22750,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "erp"
@@ -22535,7 +22803,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "data pipeline"
@@ -22635,7 +22903,7 @@
   "source": "smartrecruiters",
   "score": 12,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "statistics"
   ],
@@ -22680,7 +22948,7 @@
   "source": "jobstreet alert",
   "score": 12,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation"
   ],
@@ -22890,7 +23158,7 @@
   "source": "jobstreet alert",
   "score": 10,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -22985,11 +23253,11 @@
   "company": "Huawei Technologies (Malaysia) Sdn Bhd",
   "title": "Data Analyst (Fresh Graduate Opportunity/Internship placement)",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAi6gGLN9GxxbffMNO271j14i4n7X9wMlfoWdPLHvc76K6ZG6PTQSxW4amWli9p9l6A5y4Rcokb4_5jMbDzemElKJpnqvckv1I7o750v4RSF9NqxA6Lw_o8w4gSplnQwVMMTtp1PQN8hynDgriNLeds6/4w6/kgsMBgxxThS0Un1Ex03DBA/h65/h001.pQmn6OKi5wPmWMGVABvB7YrdeK5dm4q61-P3ek0Mn2s",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAi6gGLN9GxxbffMNO271j14i4n7X9wMlfoWdPLHvc76K6ZG6PTQSxW4amWli9p9l6A5y4Rcokb4_5jMbDzemElKJpnqvckv1I7o750v4RSF9NqxA6Lw_o8w4gSplnQwVMMTtp1PQN8hynDgriNLeds6/4w7/wkJHx36jTOCyaQVJC66SBw/h64/h001.VIb_A2x2vVrA2FX7_4692m2K94fSOVUA-0gEeE4AIOE",
   "source": "jobstreet alert",
   "score": 8,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -23032,11 +23300,11 @@
   "company": "Pos Malaysia Berhad",
   "title": "Manager, FP&A & Analytics",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAih8U9mzXOL541jJ92OCexZ-hnNQ97r7tzztFc1UIg1lbHV5xbXIMGlSybeGkNN_kkVllGQuDIjvL7mTnKzbvmraZDiWwo6Z78sM76DIrvNS8UeGyPqjioUfLDINwI6EO54xWW5pE1QEw7vKKxdWY0m/4w6/kgsMBgxxThS0Un1Ex03DBA/h71/h001.UKmPV6BW5NgVCcJuaX0qYwHtTg8X2R5WdXr-7jJO7mU",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAih8U9mzXOL541jJ92OCexZ-hnNQ97r7tzztFc1UIg1lbHV5xbXIMGlSybeGkNN_kkVllGQuDIjvL7mTnKzbvmraZDiWwo6Z78sM76DIrvNS8UeGyPqjioUfLDINwI6EO54xWW5pE1QEw7vKKxdWY0m/4w7/wkJHx36jTOCyaQVJC66SBw/h82/h001.rOM8-6kb0P7T0LXaIGrRD-P4898AMwiwWG5-X5UXT4s",
   "source": "jobstreet alert",
   "score": 8,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -23079,7 +23347,7 @@
   "source": "jobstreet alert",
   "score": 8,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -23208,7 +23476,7 @@
   "source": "lever",
   "score": 8,
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -23813,7 +24081,7 @@
   "source": "smartrecruiters",
   "score": 8,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -24170,7 +24438,7 @@
   "source": "smartrecruiters",
   "score": 6,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "python",
@@ -24230,7 +24498,7 @@
   "source": "lever",
   "score": 6,
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -24642,6 +24910,103 @@
   "posts": 1
  },
  {
+  "id": "sr:PulseConsultingSdnBhd:743999909930003",
+  "company": "Pulse Consulting Sdn Bhd",
+  "title": "Business Development Manager (Market Research/Data Science)",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/PulseConsultingSdnBhd/743999909930003-business-development-manager-market-research-data-science-",
+  "source": "smartrecruiters",
+  "score": 5,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [
+   "data pipeline"
+  ],
+  "missing": [
+   "salesforce",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 22,
+   "Level": 40,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 12,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -30
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "sr:turnertownsend:744000164744839",
+  "company": "Turner & Townsend",
+  "title": "QAQC Inspector (CSA) - Data Center",
+  "location": "Johor Bahru, Johor",
+  "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000164744839-qaqc-inspector-csa-data-center-",
+  "source": "smartrecruiters",
+  "score": 5,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [
+   "critical facilities",
+   "data centre"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 70,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "Outside KL and Selangor",
+     -10
+    ],
+    [
+     "Senior title or 5+ years",
+     -15
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data centre",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:jobstreet:data architect:ubm tech research malaysia sdn. bhd. george town, penang",
   "company": "Ubm Tech Research Malaysia Sdn Bhd",
   "title": "Data Architect",
@@ -24650,7 +25015,7 @@
   "source": "jobstreet alert",
   "score": 5,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -24689,7 +25054,7 @@
   "source": "linkedin alert",
   "score": 5,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -24728,7 +25093,7 @@
   "source": "jobstreet alert",
   "score": 5,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -24767,7 +25132,7 @@
   "source": "jobstreet alert",
   "score": 5,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -24806,7 +25171,7 @@
   "source": "smartrecruiters",
   "score": 5,
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "agile",
@@ -24849,7 +25214,7 @@
   "source": "linkedin alert",
   "score": 5,
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -24888,7 +25253,7 @@
   "source": "smartrecruiters",
   "score": 5,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -24933,7 +25298,7 @@
   "source": "smartrecruiters",
   "score": 4,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "automation",
    "statistics"
@@ -24985,7 +25350,7 @@
   "source": "jobstreet alert",
   "score": 3,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -25761,6 +26126,138 @@
   "posts": 2
  },
  {
+  "id": "mail:jobstreet:internship intake july 2027 - data science engineering:sandisk batu kawan, penang",
+  "company": "Sandisk",
+  "title": "Internship Intake July 2027 - Data Science Engineering",
+  "location": "Batu Kawan, Penang",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAj2zgc79fRdN23xOBDWctIfwUZsr6v1o9YgLuIqzlaZzh5u9JS2yzCvKGObufthsAfDrhDjbm4PG3cdyB1RKkATES9rCS9hNciaFCo1Pu5RPVj31UPlQkdEAAk1dOCxVa18Hs3th7ACpAjd0PaXYfK1/4w7/ZXySwpchRqWpaO-f6wIdgQ/h76/h001.Vs2cpLv7BtbK-j2fM8j_7sN6PlpDmgcuJygk4sjZSwo",
+  "source": "jobstreet alert",
+  "score": 0,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 0,
+   "Level": 20,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 15,
+   "skills": 0,
+   "adjust": [
+    [
+     "Outside KL and Selangor",
+     -10
+    ],
+    [
+     "Senior title or 5+ years",
+     -40
+    ]
+   ],
+   "cap": 45
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:linkedin:lead staff data analyst:penguin solutions · penang, malaysia",
+  "company": "Penguin Solutions",
+  "title": "Lead Staff Data Analyst",
+  "location": "Penang",
+  "url": "https://www.linkedin.com/comm/jobs/view/4496587384/?trackingId=qjspDx1Fc5i%2Fa3gZrFMf2g%3D%3D&refId=YXOWXDHZhj09va7K4kVypA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BmK6HU5arQeWLfrttWBupHA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=06Py7fq46iOYw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4496587384_ssid_16262187156_fmid_ju8vz3~mx5q8al1~ht_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_4_jobid_4496587384_ssid_16262187156_fmid_ju8vz3~mx5q8al1~ht_crv_6-null-ju8vz3~mx5q8al1~ht-null-null&eid=ju8vz3-mx5q8al1-ht&otpToken=MDRlM2I4YmFiZjJlZTcwNTIzNjdjYzY2MGI3NTU0MGMwNWU2ODE5ZGJjMWVjMzBiZWJlYWFjYmIxOGExNTNlODMwZTgyNDlhZGM4Yjc5MDIzYjg4NDcxMGQ3OTQ2ZmZiMTU4ZTBhYjJhOGUyMWJkZjRlNjA2NDAwNGQ2NGMwYjc1YWY3NjM2N2RjYTE2MDdhZTEsMiwx",
+  "source": "linkedin alert",
+  "score": 0,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 50,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "Outside KL and Selangor",
+     -10
+    ],
+    [
+     "Senior title or 5+ years",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
+  "id": "sr:turnertownsend:744000164693703",
+  "company": "Turner & Townsend",
+  "title": "Electrical Project Manager - Data Center",
+  "location": "Johor Bahru, Johor",
+  "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000164693703-electrical-project-manager-data-center",
+  "source": "smartrecruiters",
+  "score": 0,
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "matched": [],
+  "missing": [
+   "data centre",
+   "electrical systems"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 10,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "Outside KL and Selangor",
+     -10
+    ],
+    [
+     "Senior title or 5+ years",
+     -45
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data centre",
+  "reach_out": true,
+  "posts": 2
+ },
+ {
   "id": "mail:jobstreet:data analyst internship:everstudio sdn bhd ayer keroh, melaka",
   "company": "Everstudio Sdn Bhd",
   "title": "Data Analyst Internship",
@@ -25769,7 +26266,7 @@
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -25812,7 +26309,7 @@
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -25910,7 +26407,7 @@
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -25953,7 +26450,7 @@
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -25996,7 +26493,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "erp",
    "excel"
@@ -26051,7 +26548,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -26101,7 +26598,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -26147,7 +26644,7 @@
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -26190,7 +26687,7 @@
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -26235,7 +26732,7 @@
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "aws",
@@ -26283,7 +26780,7 @@
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -26372,7 +26869,7 @@
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -26415,7 +26912,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -26461,7 +26958,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -26507,7 +27004,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
@@ -26684,7 +27181,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre"
@@ -26729,7 +27226,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -26775,7 +27272,7 @@
   "source": "linkedin alert",
   "score": 0,
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -26878,7 +27375,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "data pipeline"
   ],
@@ -27298,7 +27795,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -27609,7 +28106,7 @@
   "source": "lever",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -27656,7 +28153,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -27706,7 +28203,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -27799,7 +28296,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -27845,7 +28342,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [
    "vendor management"
   ],
@@ -27893,57 +28390,11 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
    "stakeholder management"
-  ],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 10,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 0
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "Outside KL and Selangor",
-     -10
-    ],
-    [
-     "Senior title or 5+ years",
-     -45
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data centre",
-  "reach_out": true,
-  "posts": 1
- },
- {
-  "id": "sr:turnertownsend:744000155156145",
-  "company": "Turner & Townsend",
-  "title": "Electrical Project Manager - Data Center",
-  "location": "Johor Bahru, Johor",
-  "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000155156145-electrical-project-manager-data-center",
-  "source": "smartrecruiters",
-  "score": 0,
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
-  "matched": [],
-  "missing": [
-   "data centre",
-   "electrical systems"
   ],
   "learning": [],
   "projects": [],
@@ -27985,7 +28436,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
@@ -28032,7 +28483,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -28079,7 +28530,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
@@ -28125,7 +28576,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -28173,7 +28624,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "matched": [],
   "missing": [
    "data centre",
