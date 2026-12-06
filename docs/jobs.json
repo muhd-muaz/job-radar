@@ -1563,11 +1563,50 @@
   "posts": 1
  },
  {
+  "id": "mail:linkedin:technology consulting - data engineer, ai & data:ey · kuala lumpur",
+  "company": "EY",
+  "title": "Technology Consulting - Data Engineer, AI & Data",
+  "location": "Kuala Lumpur",
+  "url": "https://www.linkedin.com/comm/jobs/view/4416816380/?trackingId=IS1jEBt%2FhJ83dsAcfmWKog%3D%3D&refId=slwTLlQihDSPwOWEs%2FpdEA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B5pz8wy4rSumu9SEu3IG4xQ%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=1lp7A72ZAyUsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4416816380_ssid_16262187164_fmid_ju8vz3~mxb7f7z2~hv_crv_2&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4416816380_ssid_16262187164_fmid_ju8vz3~mxb7f7z2~hv_crv_2-null-ju8vz3~mxb7f7z2~hv-null-null&eid=ju8vz3-mxb7f7z2-hv&otpToken=ODI3OGI3NTU0ZjViOTNmZTk1ZDc5N2Q0NzlmNTkwNDQ0N2MzNjA1ZWQyZGE4NDhlYzg5MjQ5MjBhZjczMGQzZmEwNmM5YTQ3ZTFiZGFkODYzYjQ1YjM3MzM5NjBhOTkyN2Y5ZGNhZmI3Y2ZlYTIwYjE1MjUyMzhmOTc5MzAwMjQwZWQyMWM3MjNlNTJmOTQ1MWQsMiwx",
+  "source": "linkedin alert",
+  "score": 53,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:jobstreet:sales data engineer:on semiconductor malaysia sdn. bhd. petaling jaya, selangor",
   "company": "ON Semiconductor Malaysia Sdn Bhd",
   "title": "Sales Data Engineer",
   "location": "Petaling Jaya, Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgLEzA5c1loGH2xRTPEMEYOjp4gaVnyXuk1hGo7aFEFumxWTR3oxRXdu7885zjNLWWJe3VNpHzOaAsFsICkOPYvsff4JLWg_EzYidy-i_4LLCWJhCD8UKqueCLcFfviztq_GtlwuGYJsB1LuqFctFw8/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h56/h001.7vCA8ul_6vpOEczzZR7xkJA4-fz7EHDaEar7F6RrOOk",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgLEzA5c1loGH2xRTPEMEYOjp4gaVnyXuk1hGo7aFEFumxWTR3oxRXdu7885zjNLWWJe3VNpHzOaAsFsICkOPYvsff4JLWg_EzYidy-i_4LLCWJhCD8UKqueCLcFfviztq_GtlwuGYJsB1LuqFctFw8/4wb/epkIBWnaS_-LqpRVudwaog/h56/h001.ntNU0LUUnaPNlCwbGTzd7NmUHi3yyJ6uz2slKoLIQjQ",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-12-05",
@@ -1606,7 +1645,7 @@
   "company": "Analytx Sdn Bhd",
   "title": "Data Engineer (Oracle Exadata)",
   "location": "Petaling Jaya, Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhURXQ8WZaNj5gH3UkqdfrVYataG89XP504AZa0o4wwz_ha_lIGm8dKebZDsc9Bl3c_P6dcRfPaQ2YeyRGpL9UuGeaYh8umrkPVc3-G1wxpEjjW5HXxwzRMibryDoeBMPECjWarKarGE2JkNWP4nzA6/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h66/h001.MZ4P-vUnBbfl8mjGnszlEeaAY23CsbqcnpXZHzKlMKo",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhURXQ8WZaNj5gH3UkqdfrVYataG89XP504AZa0o4wwz_ha_lIGm8dKebZDsc9Bl3c_P6dcRfPaQ2YeyRGpL9UuGeaYh8umrkPVc3-G1wxpEjjW5HXxwzRMibryDoeBMPECjWarKarGE2JkNWP4nzA6/4wb/epkIBWnaS_-LqpRVudwaog/h70/h001.nCbSjn9mWOy-GVn5aonRxAnBiyV3fbVqCBREn3vQGbk",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-12-05",
@@ -1645,7 +1684,7 @@
   "company": "Yayasan Peneraju Pendidikan Bumiputera",
   "title": "Data Engineer",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhGD6Grr_HbHpI2emTgAapG_kkG2b1Rwgw76zJSZypGHUqvMDwKApn_IHSKggsuD2e-be1jOEw9ApdrjPDRGAPMfUP6N3AHMEPf5PWLtca50Irt2XItGlJ4PJxef1BmdTBBgv0w2JrrdIDpHk9-euC3/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h97/h001.LJMiFa1nG0khZzAXhN44dAPnrksuKwf8IctL6i67N8M",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhGD6Grr_HbHpI2emTgAapG_kkG2b1Rwgw76zJSZypGHUqvMDwKApn_IHSKggsuD2e-be1jOEw9ApdrjPDRGAPMfUP6N3AHMEPf5PWLtca50Irt2XItGlJ4PJxef1BmdTBBgv0w2JrrdIDpHk9-euC3/4wb/epkIBWnaS_-LqpRVudwaog/h97/h001.gfS9cLUyu8I--gWZj7Ye2JcXX4mFYipAHvbe7Vm_xHQ",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-12-05",
@@ -1684,7 +1723,7 @@
   "company": "Snsoft Sdn Bhd",
   "title": "Data Analytics Engineer ( Risk Analytics)",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgHP6-vmNi-k7A-rKu-mtcb0cOdigomtKbPbMJDCorW31hJ68vRNE_XSz14mTKfScYtSIxbb6x8-nxi-aN43fonHdgSZUTqsoMqcvFmGGEGTi2h0uRSC-6dPKrq7z9p5SZsB3-2WcScoewE-iepmWnz/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h101/h001.p3jok27u6nTGWTFmCAO6ZeKlcbaCFqbVTCbhdrQcni4",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgHP6-vmNi-k7A-rKu-mtcb0cOdigomtKbPbMJDCorW31hJ68vRNE_XSz14mTKfScYtSIxbb6x8-nxi-aN43fonHdgSZUTqsoMqcvFmGGEGTi2h0uRSC-6dPKrq7z9p5SZsB3-2WcScoewE-iepmWnz/4wb/epkIBWnaS_-LqpRVudwaog/h101/h001.1PQ1ZQ7GIy1XkNeZPKQSUkCQdqu9yR6BU0lcSFEaGPc",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-12-05",
@@ -1723,7 +1762,7 @@
   "company": "Experian Information Services Malaysia Sdn Bhd",
   "title": "Data Engineer",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhQUqNNehr2NVwrCgXhSB6A0IvDJlYluopwIu7UOMBBpqd7gLvuhij3agWM6XgdmogVXzDIPfgWchXtIb3iJFrPjMjC6f9e-U4PxMGupsHyqrWVxqE3_0wuWCvDuWs8WoA6_SE5m1QSyJo5xFQHioIG/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h99/h001.HgGkQktGcmxBTdGy2tW5Cs9CQntN0JapK1RXANyjsSw",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhQUqNNehr2NVwrCgXhSB6A0IvDJlYluopwIu7UOMBBpqd7gLvuhij3agWM6XgdmogVXzDIPfgWchXtIb3iJFrPjMjC6f9e-U4PxMGupsHyqrWVxqE3_0wuWCvDuWs8WoA6_SE5m1QSyJo5xFQHioIG/4wb/epkIBWnaS_-LqpRVudwaog/h99/h001.zGsRVL4eEqHRjVqc9Dq58wPs8AVafCkvAXV3N4OIvGI",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-12-04",
@@ -1881,7 +1920,7 @@
   "company": "Randstad Malaysia",
   "title": "Data Platform Engineer [up to RM 20k]",
   "location": "Kuala Lumpur",
-  "url": "https://www.linkedin.com/comm/jobs/view/4493899261/?trackingId=2QoHouGQ8G0XTUDaR0S%2FGg%3D%3D&refId=d%2BldhFP4fIkQGbzyD%2FWJLg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B258oYYuFQmC06HWL2Da5lw%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3nFWjlSDciJsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4493899261_ssid_16262187164_fmid_ju8vz3~mx00gwfp~3n_crv_3&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4493899261_ssid_16262187164_fmid_ju8vz3~mx00gwfp~3n_crv_3-null-ju8vz3~mx00gwfp~3n-null-null&eid=ju8vz3-mx00gwfp-3n&otpToken=NDIwMzYwYTNiOTMwOGUzYzgzZTFkMzU3ZTEwMmU1MjYyZDA1ODNkMmUxOWViZmUzNjU1NWM3ZDNmZTMyMzYyOTc0YTk5OTAyZGIwZmM2MDMxNjY2NzMxZGNmMjU1OTcwZTJjZWM2YzJiMDE4MzE1ODdjNDFkZmIyMzY3MjYyNGEzOThlNjNmMDFkMDBlZjYxOGMsMiwx",
+  "url": "https://www.linkedin.com/comm/jobs/view/4498562466/?trackingId=DK2p6PtK9AboUBLNO%2BJgxw%3D%3D&refId=slwTLlQihDSPwOWEs%2FpdEA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3B5pz8wy4rSumu9SEu3IG4xQ%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=1lp7A72ZAyUsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4498562466_ssid_16262187164_fmid_ju8vz3~mxb7f7z2~hv_crv_2&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4498562466_ssid_16262187164_fmid_ju8vz3~mxb7f7z2~hv_crv_2-null-ju8vz3~mxb7f7z2~hv-null-null&eid=ju8vz3-mxb7f7z2-hv&otpToken=ODI3OGI3NTU0ZjViOTNmZTk1ZDc5N2Q0NzlmNTkwNDQ0N2MzNjA1ZWQyZGE4NDhlYzg5MjQ5MjBhZjczMGQzZmEwNmM5YTQ3ZTFiZGFkODYzYjQ1YjM3MzM5NjBhOTkyN2Y5ZGNhZmI3Y2ZlYTIwYjE1MjUyMzhmOTc5MzAwMjQwZWQyMWM3MjNlNTJmOTQ1MWQsMiwx",
   "source": "linkedin alert",
   "score": 53,
   "first_seen": "2026-11-28",
@@ -1890,7 +1929,7 @@
   "missing": [],
   "learning": [],
   "projects": [],
-  "salary": "RM 15,000 – 20,000",
+  "salary": "",
   "parts": {
    "Job title": 100,
    "Skills": 0,
@@ -1998,7 +2037,7 @@
   "company": "Accenture",
   "title": "Data Engineer",
   "location": "Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgK3fI2kXFHP2nSJ-Ji8HYwh2ZPKrcBjZPWyM8c4fkd79UnBLKJ2OsLCz5TySLPWyCOQkFLvcwoxxBVak7FlhvJXZLvwZTg-Ps9Cixi4GzvaWFyurvDam9UHctey_oAkYtS_7RRU6gjUQUwdwq1OXX8/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h58/h001.Zn1360ysaGlVhcQDZAVn1477a011MQwSq78rom0y13Y",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgK3fI2kXFHP2nSJ-Ji8HYwh2ZPKrcBjZPWyM8c4fkd79UnBLKJ2OsLCz5TySLPWyCOQkFLvcwoxxBVak7FlhvJXZLvwZTg-Ps9Cixi4GzvaWFyurvDam9UHctey_oAkYtS_7RRU6gjUQUwdwq1OXX8/4wb/epkIBWnaS_-LqpRVudwaog/h58/h001.8TDBwh0n9pZPY08rcSVjz5X8J6VODgmnOgRe204zqgA",
   "source": "jobstreet alert",
   "score": 53,
   "first_seen": "2026-11-26",
@@ -3227,7 +3266,7 @@
   "company": "Core Fusion Sdn Bhd",
   "title": "Junior Data Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgM--3Dvv2iUofqPY0TqbY5R-B5v2ep7qOrDGgGUey8WqDXF6NZV_nnNdNfxH-kk-alKB3a30BxHEpZ-dfqQ5pUYidB0Qg255mq-pLhxAENd3cDUm-qtum_fCYpJDqon7psPWXDQNdEn1ojp3HHWLf2/4wb/In9ybzR3Q1iZJDzKALz1bw/h101/h001.ypqOocaCC6BWrYq95b-p2jCMJtrfQXBC8u1ZoYM0t-E",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgM--3Dvv2iUofqPY0TqbY5IugKxS4v8llnGa-FGnRb5zLzcR1DDQE7JqNTbGEy3MzrJzTZW01trXo3Fdsx6a-OmJHcI-qlq-A2Yh98eY-PyscBnYu4E6By5-JrYOv9-JRuhKD4xaKNiGnMwS24YqQ7/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h96/h001.z158mF6a_J5_BxIrGAsoJO9GvOX1MJGgqhigNhezNc4",
   "source": "jobstreet alert",
   "score": 46,
   "first_seen": "2026-12-04",
@@ -3516,7 +3555,7 @@
   "company": "Coherent Ipoh, Perak",
   "title": "Data Analytics Engineer",
   "location": "",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAh-OSjKoyqxIbHfMYo039OK16qzehQAq0Gx6eLsFGUtNEDenji0pvN2kczc-ed08jd5yz86Tn8wYcg3lOcWvGFMqN8Stdg-O_KMijUJnKAUuPz4LBCgU3iHeNZU0FaujiEwOIu2IWhJrW3weuqDmGX1/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h86/h001.nEq2NuA_Xzdpbc0DtI02-HKSX4Eq-QYBzPrg-F4OOXY",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAh-OSjKoyqxIbHfMYo039OK16qzehQAq0Gx6eLsFGUtNEDenji0pvN2kczc-ed08jd5yz86Tn8wYcg3lOcWvGFMqN8Stdg-O_KMijUJnKAUuPz4LBCgU3iHeNZU0FaujiEwOIu2IWhJrW3weuqDmGX1/4wb/epkIBWnaS_-LqpRVudwaog/h82/h001.Cqag_A7HN-OBefqBTXzDPzlJaJUwZDfWkjvKZLEsN6Y",
   "source": "jobstreet alert",
   "score": 45,
   "first_seen": "2026-12-05",
@@ -4304,7 +4343,7 @@
   "company": "RBC Shared Services Malaysia Sdn Bhd",
   "title": "Business Analyst, Regulatory Reporting",
   "location": "Putrajaya",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAivoT2r_QVqLd4FdTq_oKj7iwwstsA4oDHOLiWZajnjWXmhKNSKpi2zhElpbR_qYmV6w8I73t5SZI8GlwezR_hlWifBP28yjrGjesz1iSEyY1AADyFuHmrcySQI-VYNojPuS6chPDfWWyK0PXO3CngH/4wb/In9ybzR3Q1iZJDzKALz1bw/h68/h001.-EQByK1lj2qw22o4Q6G7m1UJYTV9j65U-bRSby0nKIs",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAivoT2r_QVqLd4FdTq_oKj7lKcJkZ8CufVDKIgwfPoXOrNrvEuQlbVe3Qm2fRC7a0gUXprcxV9bLR9pOAgglL0gCnxqgsLA_UhL4AImIiCy5I0vQaLem0stzvrAT3NUhakSxYrYuK7PZ1BRfCkAHUcQ/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h83/h001.gBf5R0ouomky8Ce4iH2-FGtVDjJNKZPzkeE5Uq8xvF0",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-12-05",
@@ -4343,7 +4382,7 @@
   "company": "Bursa Malaysia Berhad",
   "title": "IPO Analytics",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjXPSWppWB3cMdh0H7Fmmpd8A9bGrYISeOX0sqvP-Mtfsvpn8Vz16fL5u_xsRmGVm_QkE_JRKKk-2cT7_L0VKlhh5D3DltL1kqoA5U4HWY8GxkbP1msKEzvvFAfU4LMdBd4ZWz5r95UJKkdpUddagMj/4wb/In9ybzR3Q1iZJDzKALz1bw/h84/h001.mLsQ17EgK8Y5GHn8-to5glTx9X8n7pPqDjzGnesC43E",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjXPSWppWB3cMdh0H7FmmpdU1u3jUX7uSC4lcqFch7A1iUqkywClLQM_qcJFcyToOhFP-tr79rBEmxYRcm4lnyrDERyp2Z8J7yw_q9U2Js4lQfwcrSwbMHj3PIIlj_vim3NmU-25l4EY_z24gTyMmwX/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h63/h001.ivjwy5Ti_Bg4VwuZNjitSMBcwQbrkPqwhcFvR99vfP8",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-12-05",
@@ -4382,7 +4421,7 @@
   "company": "Public Bank Berhad",
   "title": "Business Analyst, Credit Operations Division",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgwv4kGJFNUceKwz_C6wcuAaUXyOAre6G-LyBC_sSOK2UxChsH2ewKjdFEhgxMubTM8SJjnx2yNSnkjhfrSkGcbWogyIbGjtE4HOAbIrpwd0VOabhFmN5XgO0VvzGv-A7tSo63jzw4As_iNq-ruNQMk/4wb/In9ybzR3Q1iZJDzKALz1bw/h70/h001.FlmOEXmcivG3GlFiQCTltk_H0Fx1W0O2JjrUU-6i1W4",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgwv4kGJFNUceKwz_C6wcuAPHSJncxjQ4DQ_Ca1KHTIt8OJlyPVMi5Mx9FvIWPNFi_wL4Co3tGli0DDDKM_GfdWVxhyMv1-QzCjNU_UbqueBZ_ZPNke4jeHJkkpI7YQFE39XB1aFRxjympH8na1gAFv/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h85/h001.w64accUBgkr3GA-6Tx0XfqtJT930jQ6KkPMC8NIe7Tc",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-12-05",
@@ -4460,7 +4499,7 @@
   "company": "Helicap Pte Ltd",
   "title": "Credit Data Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgOQ8zpEsi79HMXA90KIFrxGFLwfxT-GlWcIagLSEh4w_nhbu9v0t51xvJFBgP19LxNATEg_hFvCa4I_VyUsLaBNGjeO7fU6SYDq2-IIa0zN9PTfmWXOKkgUsDdNaQ729Vz1veQw8KfkESfjbi4aBuV/4wa/cECXARifTFKlO_XpmxApEA/h101/h001.DZbUJHtbdT_IcUCRV8_kU_Txn54bXU9XzjjS5-ZwU1g",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgOQ8zpEsi79HMXA90KIFrxGFLwfxT-GlWcIagLSEh4w_nhbu9v0t51xvJFBgP19LxNATEg_hFvCa4I_VyUsLaBNGjeO7fU6SYDq2-IIa0zN9PTfmWXOKkgUsDdNaQ729Vz1veQw8KfkESfjbi4aBuV/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h98/h001.2B3VG-Nnmi1pYpUctSC2g7ZMKgtjWsojM1-Oqi_MRAs",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-12-05",
@@ -4655,7 +4694,7 @@
   "company": "SGS (Malaysia) Sdn Bhd",
   "title": "Sales Executive / Sales Engineer (Infrastructure, Data Centre Inspection)",
   "location": "Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiB7n_4y2cDUxHXZXRwSsxH6dIVBP6JeJ3psGnQZbyUVf5dPnfvBxX5qxKUD14CacOIuoABD-WPbvhVfTReNIA3EyJZEBuiCCYV9euUZ3DICd7e5WgZrFIqaYnpxNpnkVyCFhvM6Aeu17E1lOMcQOgH/4w9/k3NIN_28RZSSi65NQzpspg/h92/h001.d5BRjgbRjgpswaRt111tQGJGXzydnfSU5Cgc1p4YBDM",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiB7n_4y2cDUxHXZXRwSsxH6dIVBP6JeJ3psGnQZbyUVf5dPnfvBxX5qxKUD14CacOIuoABD-WPbvhVfTReNIA3EyJZEBuiCCYV9euUZ3DICd7e5WgZrFIqaYnpxNpnkVyCFhvM6Aeu17E1lOMcQOgH/4wb/epkIBWnaS_-LqpRVudwaog/h94/h001.dk-eLCBGXWm7-bex1NFS6DMuSVa2IUtNVnxSzPQJLOE",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-12-04",
@@ -4735,7 +4774,7 @@
   "company": "foodpanda Malaysia Sdn Bhd",
   "title": "Data Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgblc6qM2ECOapIHOOCBO_mG7XD8snRapqhUs5B-4DMm5udeozvFzLyZaTezNw8xjaqbsRStKgNIqJ7gBv-pZ_JuWZkV5oPD7P-srXqIMKv20nTQOPZWld9Wzf8bBwrjjSUesvCaa8r-I1saBaMpQAX/4wa/cECXARifTFKlO_XpmxApEA/h92/h001.y-CV8ofot1oYAFpYEN0ODiqjhuyvfegqy7IEN2ZVbi0",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgblc6qM2ECOapIHOOCBO_mG7XD8snRapqhUs5B-4DMm5udeozvFzLyZaTezNw8xjaqbsRStKgNIqJ7gBv-pZ_JuWZkV5oPD7P-srXqIMKv20nTQOPZWld9Wzf8bBwrjjSUesvCaa8r-I1saBaMpQAX/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h81/h001.iyxVUoI9y2yLca0f3X_sLGPhfgzRk6tYU3sSR-M0mas",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-12-04",
@@ -6147,7 +6186,7 @@
   "company": "Hytech Consulting Management Sdn Bhd",
   "title": "Data Analyst",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAi05LcSSzkuheHrU_8nIlBjf2nPURqxV-c63J_daA13z9Jrg-GbDOO0rpuutaIn0aaWw6XRqVnMrWWmU4wduYJnmAXNODgvSachzUWhdtM8Sb0CLySkSIeeT997Msv9ml8G1jSXDm77tyuJFP_ZZ8TK/4wb/In9ybzR3Q1iZJDzKALz1bw/h66/h001.KREymcaykCfFfqFAZkyaU5HE3RoInRpB__8nZgYL5iQ",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAi05LcSSzkuheHrU_8nIlBjDyB-1xZ6B0BWNF8265wCHaxP-1DskZemtjPPmRX3lCmeu685B_Jjtn1ARD8HLP8kSnnNBSZk3jBJCAdpnbLmFOeN-h6-YGuKNVNTQ_Kp-jw63PF6EpNlRbVXXGTeHLKV/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h55/h001.DXWiQBUNCPxD-JTZJ8XyixSbUMjcJpajshRiNdJYHj8",
   "source": "jobstreet alert",
   "score": 38,
   "first_seen": "2026-11-24",
@@ -7976,11 +8015,54 @@
   "posts": 1
  },
  {
+  "id": "mail:jobstreet:junior executive – data & operations monitoring:mmb express holdings (m) sdn bhd semenyih, selangor rm 2,000 – rm 3,000 per month",
+  "company": "Mmb Express Holdings (M) Sdn Bhd",
+  "title": "Junior Executive – Data & Operations Monitoring",
+  "location": "Selangor",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjBecaVU-fggOsIjNvQhGxe4mzqUEqa4-GI1slHhbtCjg0mtmRuszxsdxsPOVNdoi71t_IcvQNaMBnzE38V_tgjEhPNOBJafxjdFmtf_iG77cupM5qzpK18s8R3Ot_nta5cz5eCoFHia6TF4piqbQpP/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h93/h001.Os_o76q9lLljFsrde63oeztPE-TBhfBeRzczYeuWqSY",
+  "source": "jobstreet alert",
+  "score": 31,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "RM 2,000 – 3,000",
+  "parts": {
+   "Job title": 33,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 90,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 0,
+   "adjust": [
+    [
+     "Junior-friendly",
+     8
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:jobstreet:(junior) data scientist:sunway fintech services subang jaya, selangor",
   "company": "Sunway Fintech Services",
   "title": "(Junior) Data Scientist",
   "location": "Subang Jaya, Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgZWx10Ey6q-5kYHdFFUlyn9RYFdzH4e2iI2talT_PiTGFI0GYQhFrDVp09wNCEYTY-W_nkFqmybYk_rNwCkKrWLEPRXtIkRkGXpiho8Ds8IJFW89Wkw0EMiP8ug-cLkT1nbnVz9ZG1LvLWGHqTEb5A/4wb/In9ybzR3Q1iZJDzKALz1bw/h98/h001.hT5h7_SxMyPyL7aYIHs-k1wzhmpPFoNxzNSwAaCf4Ns",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgZWx10Ey6q-5kYHdFFUlynmsRmfFIBZgG5DKVYgmNDgM9rRcAz4illty427KxSz1_pk-g6c5bDXrFumzS7XhYrKtCvlSjeNqaJJuXXP1_lviTfoSv3rSJaOb-tn8xt7LO34JF-lz-WNyiRb7s3YfYb/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h61/h001.9Vz_Waq_Gm4kaVfjSWgW9Nt5ZmKoD206_b8VNO09aYs",
   "source": "jobstreet alert",
   "score": 31,
   "first_seen": "2026-12-04",
@@ -8227,7 +8309,7 @@
   "company": "Motorola Solutions Malaysia Sdn Bhd",
   "title": "Junior Chemical Data Analyst",
   "location": "Bayan Lepas, Penang",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhELJpGqWoKwVzX-hBukSzol-0cIREylA5Pguc2ER0njzNm0Y8nENTmzHlkA34xei0YTvMFJ60H2CWsdUPzd4yFdm4NSgcT7sFFn_CzPo00tMBlNAACh4xX4nPp3cb9G7TeWPPWyQxMbI2ZTNRq34X8/4wb/In9ybzR3Q1iZJDzKALz1bw/h82/h001.aIARBMhodQTspZhqMZAbEptAOOytdo4l3gdV2wDgA-c",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhELJpGqWoKwVzX-hBukSzozQQrimXwLFuUrYRnRfkDW5Ma6CibgYZ3SYPbz1zPkzD4hOIVzml1tBAwkA-HfeTmMwqIBtbPQIv8oVm4l778uGxaKLEiBvb0yxfxBbERartE8anS_O-vnxwSN9z5skwR/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h59/h001.Gu_QJMXOdoPd46PGpgWixefJYapxHTMR52fdVjMc-0s",
   "source": "jobstreet alert",
   "score": 28,
   "first_seen": "2026-12-05",
@@ -8800,14 +8882,14 @@
   "posts": 1
  },
  {
-  "id": "mail:jobstreet:data science analyst:astrazeneca (malaysia) damansara, selangor",
+  "id": "mail:linkedin:data science analyst:astrazeneca · petaling jaya",
   "company": "AstraZeneca",
   "title": "Data Science Analyst",
-  "location": "Selangor",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAhiEDE1pdO9L7EI7p3SdR_VPjIR30V5Z2YQ0Dsn7fdVBoCTSrUYxSsXmJTm95osfl-jOiD0-9IT5KXBTHLmp0fL9_hYql9hlNM4Hpr0zfWSx08xQSiDnnU9gv_tK3QrSDZOXZMO-Oviicrab0QzOqSs/4wb/In9ybzR3Q1iZJDzKALz1bw/h92/h001.COr3kZnLuZ5hoI2hXUrm9m8ZUZlMLHRDgeTkk24d03s",
-  "source": "jobstreet alert",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://www.linkedin.com/comm/jobs/view/4497531780/?trackingId=AmfPzEiU%2BusmuPR7goHGBA%3D%3D&refId=C1MdvZlTz9Dq7dMBwf4zWg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BaZ3eGfjRSJiSaLTx8iwz2Q%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=1rUx9KG_8iUIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4497531780_ssid_16262187156_fmid_ju8vz3~mxbfzp4h~yc_crv_9&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4497531780_ssid_16262187156_fmid_ju8vz3~mxbfzp4h~yc_crv_9-null-ju8vz3~mxbfzp4h~yc-null-null&eid=ju8vz3-mxbfzp4h-yc&otpToken=YmMyZDE5YzJhNTA2Nzg0NzNiOTZmNGY5NjE1MTI5MjRkMjAxMzJjNTI1Y2ZlM2QxM2I2ZGU0ZTM3NzFiZDAwZDhiMDA2ZTA3OWI5NDY2MWYxOGI0N2MwMzI4MWY4MTRiNjYyMTFkODM3ODZkZmU5Yzg4NGJhN2JmZmRmYjNhZTQwYmRjNGU1OWI1Y2Y1NDc5YzUsMiwx",
+  "source": "linkedin alert",
   "score": 23,
-  "first_seen": "2026-12-05",
+  "first_seen": "2026-12-06",
   "last_seen": "2026-12-06",
   "matched": [],
   "missing": [],
@@ -8836,14 +8918,92 @@
   },
   "track": "Data analysis",
   "reach_out": false,
+  "posts": 2
+ },
+ {
+  "id": "mail:linkedin:kyc operations analyst:citi · kuala lumpur (hybrid)",
+  "company": "Citi",
+  "title": "KYC Operations Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://www.linkedin.com/comm/jobs/view/4497737491/?trackingId=%2BZWHQfOehZzomuEJg7tY2g%3D%3D&refId=6x1%2Fc7dFeWJQBVfCSKFxGg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3Bw8%2FZr9S2QHCkIrcWWcU4wQ%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3CRExwuWGqUsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4497737491_ssid_16262187148_fmid_ju8vz3~mxbbpe53~1z_crv_2&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_3_jobid_4497737491_ssid_16262187148_fmid_ju8vz3~mxbbpe53~1z_crv_2-null-ju8vz3~mxbbpe53~1z-null-null&eid=ju8vz3-mxbbpe53-1z&otpToken=ZTEyODdhZDZkZDFhNzM4YjAyOWUyNmQ2NGY4YmEyMDI1MDE2ZGE0YjgxMjk0OTExZjI4ODU0YzdlNzhkZWQ3ZjRiNTMxYWUwYjg5ODRjODBkYzRkNTAzMzAwZjlkNzJjYTVjYWEzZWUzNjFjZDBkZDYwMTg2NWM0ZDk1MTFmODcyN2Y1YjllZjdhOGNjYzFiNDcsMiwx",
+  "source": "linkedin alert",
+  "score": 23,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Business and systems",
+  "reach_out": false,
   "posts": 1
+ },
+ {
+  "id": "mail:linkedin:kyc operations analyst 2:citi · kuala lumpur (hybrid)",
+  "company": "Citi",
+  "title": "KYC Operations Analyst 2",
+  "location": "Kuala Lumpur",
+  "url": "https://www.linkedin.com/comm/jobs/view/4497535942/?trackingId=DkwHCzLWWjIfRh6Q6YJwqA%3D%3D&refId=6x1%2Fc7dFeWJQBVfCSKFxGg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3Bw8%2FZr9S2QHCkIrcWWcU4wQ%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=3CRExwuWGqUsw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4497535942_ssid_16262187148_fmid_ju8vz3~mxbbpe53~1z_crv_2&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_5_jobid_4497535942_ssid_16262187148_fmid_ju8vz3~mxbbpe53~1z_crv_2-null-ju8vz3~mxbbpe53~1z-null-null&eid=ju8vz3-mxbbpe53-1z&otpToken=ZTEyODdhZDZkZDFhNzM4YjAyOWUyNmQ2NGY4YmEyMDI1MDE2ZGE0YjgxMjk0OTExZjI4ODU0YzdlNzhkZWQ3ZjRiNTMxYWUwYjg5ODRjODBkYzRkNTAzMzAwZjlkNzJjYTVjYWEzZWUzNjFjZDBkZDYwMTg2NWM0ZDk1MTFmODcyN2Y1YjllZjdhOGNjYzFiNDcsMiwx",
+  "source": "linkedin alert",
+  "score": 23,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Business and systems",
+  "reach_out": false,
+  "posts": 3
  },
  {
   "id": "mail:jobstreet:data management assistant:private advertiser posted on 30 nov 2026 bangsar, kuala lumpur rm 3,500 – rm 4,500 per month",
   "company": "Private",
   "title": "Data Management Assistant",
   "location": "Bangsar, Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgiWb_xe0vTQsXajAy8-Ep50rHnMEFw4cX_DD85_-a5TQ3_Ha5MAXTYU3aRWNypZJmc6ASuq1337y-72AegzKoXSclElXHXq7h5GkI7TwqlIIVf8T3C5oIhUU44ErukMGz7OHv6oBymg_dN5_GzLqhI/4wa/cECXARifTFKlO_XpmxApEA/h103/h001.xOvSBt9SHjv7NkqC7ZQjHBQ9cBUOJQb-1oKxsZugMo0",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgiWb_xe0vTQsXajAy8-Ep50rHnMEFw4cX_DD85_-a5TQ3_Ha5MAXTYU3aRWNypZJmc6ASuq1337y-72AegzKoXSclElXHXq7h5GkI7TwqlIIVf8T3C5oIhUU44ErukMGz7OHv6oBymg_dN5_GzLqhI/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h100/h001.JrC1gNldxobHVCImhI3qn5BuYP27koyjkOb72NZrDx0",
   "source": "jobstreet alert",
   "score": 23,
   "first_seen": "2026-12-05",
@@ -9450,6 +9610,45 @@
   "track": "Data analysis",
   "reach_out": false,
   "posts": 3
+ },
+ {
+  "id": "mail:linkedin:data science, analyst:aia malaysia · kuala lumpur",
+  "company": "AIA Malaysia",
+  "title": "Data Science, Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://www.linkedin.com/comm/jobs/view/4456180841/?trackingId=bTyw4%2F2pMu1rpCzOvOwLig%3D%3D&refId=C1MdvZlTz9Dq7dMBwf4zWg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BaZ3eGfjRSJiSaLTx8iwz2Q%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=1rUx9KG_8iUIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4456180841_ssid_16262187156_fmid_ju8vz3~mxbfzp4h~yc_crv_9&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4456180841_ssid_16262187156_fmid_ju8vz3~mxbfzp4h~yc_crv_9-null-ju8vz3~mxbfzp4h~yc-null-null&eid=ju8vz3-mxbfzp4h-yc&otpToken=YmMyZDE5YzJhNTA2Nzg0NzNiOTZmNGY5NjE1MTI5MjRkMjAxMzJjNTI1Y2ZlM2QxM2I2ZGU0ZTM3NzFiZDAwZDhiMDA2ZTA3OWI5NDY2MWYxOGI0N2MwMzI4MWY4MTRiNjYyMTFkODM3ODZkZmU5Yzg4NGJhN2JmZmRmYjNhZTQwYmRjNGU1OWI1Y2Y1NDc5YzUsMiwx",
+  "source": "linkedin alert",
+  "score": 23,
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-12-06",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
  },
  {
   "id": "mail:linkedin:analyst, data operations:vf corporation · kuala lumpur (on-site)",
@@ -10387,7 +10586,7 @@
   "company": "Elitez Pte Ltd",
   "title": "Senior Engineer - Data Center",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAj9FSQhQ6mMg7blw1Pkoh1yo3TPTKBfdxqUaO6w4yr6mzTr5g6mzf1q4s3Qf9GpaHbw-CB3vxSEa0SSU_s6nGUF6OCh-AV8eGChwPQv1CLDQJ3_tDSoNmDpG-S5pTK0cWFxc4CYM6JqzqtTC59C9XjP/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h80/h001.JKxj7TzQrmQsl8sEgASI04zCAc-6tBKAkExH0HeVLtI",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAj9FSQhQ6mMg7blw1Pkoh1yo3TPTKBfdxqUaO6w4yr6mzTr5g6mzf1q4s3Qf9GpaHbw-CB3vxSEa0SSU_s6nGUF6OCh-AV8eGChwPQv1CLDQJ3_tDSoNmDpG-S5pTK0cWFxc4CYM6JqzqtTC59C9XjP/4wb/epkIBWnaS_-LqpRVudwaog/h74/h001.GGgD5u3jltV38q7bOtiHpI3IAtzd2RCvlDfF_bYzB6U",
   "source": "jobstreet alert",
   "score": 18,
   "first_seen": "2026-12-05",
@@ -11904,6 +12103,94 @@
   "posts": 1
  },
  {
+  "id": "mail:jobstreet:construction engineer | data center projects (12-month contract):cbre kuala lumpur city centre, kuala lumpur",
+  "company": "CBRE Kuala Lumpur",
+  "title": "Construction Engineer | Data Center Projects (12-month contract)",
+  "location": "Kuala Lumpur",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjxsMsHno40_6Eb0UfWz9OsgraZ_K0OLY4EO4AUa3Rn0jppbFOTSV_5iUd78jOyp29Aw5SZAkTxEj-wx35aAVCn5Vgyz8fMjd2Sd9ZMpaAmSCdUubYg_ZSaz__J2aE5W0BYAfOISII0WHGMDas0f5oO/4wb/epkIBWnaS_-LqpRVudwaog/h88/h001.zRv6E8Jf8jpBMC3DnoIpLC5rKcEaSecf4rmy7Bv7UbE",
+  "source": "jobstreet alert",
+  "score": 8,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "matched": [],
+  "missing": [
+   "data centre"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 10,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Not permanent full-time",
+     -30
+    ]
+   ],
+   "cap": 45
+  },
+  "track": "Data centre",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:linkedin:manager - risk management business analyst:aia shared services · putrajaya",
+  "company": "AIA Shared Services",
+  "title": "Manager - Risk Management Business Analyst",
+  "location": "Putrajaya",
+  "url": "https://www.linkedin.com/comm/jobs/view/4419112905/?trackingId=WPLImz8b0%2FiS8QeXYI0tBQ%3D%3D&refId=C1MdvZlTz9Dq7dMBwf4zWg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BaZ3eGfjRSJiSaLTx8iwz2Q%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=1rUx9KG_8iUIw1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4419112905_ssid_16262187156_fmid_ju8vz3~mxbfzp4h~yc_crv_9&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4419112905_ssid_16262187156_fmid_ju8vz3~mxbfzp4h~yc_crv_9-null-ju8vz3~mxbfzp4h~yc-null-null&eid=ju8vz3-mxbfzp4h-yc&otpToken=YmMyZDE5YzJhNTA2Nzg0NzNiOTZmNGY5NjE1MTI5MjRkMjAxMzJjNTI1Y2ZlM2QxM2I2ZGU0ZTM3NzFiZDAwZDhiMDA2ZTA3OWI5NDY2MWYxOGI0N2MwMzI4MWY4MTRiNjYyMTFkODM3ODZkZmU5Yzg4NGJhN2JmZmRmYjNhZTQwYmRjNGU1OWI1Y2Y1NDc5YzUsMiwx",
+  "source": "linkedin alert",
+  "score": 8,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 40,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -30
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Business and systems",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
   "id": "sr:turnertownsend:744000130143219",
   "company": "Turner & Townsend",
   "title": "(MEP/CSA) Assistant Cost Manager - Data Centre",
@@ -12237,7 +12524,7 @@
   "company": "Inforligent Sdn Bhd",
   "title": "Master Data Developer",
   "location": "Melaka",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgQ8Ywfy3n9MnQOVDNCJiVxYt2NCI0hQKHjVSQhVjKkiZ8ZRvh6Re6ufGDE1cKL4L6mLmSp_pBZTjERaJ99ZlMAPx641KzuiZiMYm-nLv6cS_dEdAYCmhwYsbp9mA0Q0q7wWfGBou_j_xMGiiLEqGHL/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h82/h001.5qBnNqbbe5JK7tCWdx5jbIJaaAvl5ijmU-sGYUpo1C4",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAgQ8Ywfy3n9MnQOVDNCJiVxYt2NCI0hQKHjVSQhVjKkiZ8ZRvh6Re6ufGDE1cKL4L6mLmSp_pBZTjERaJ99ZlMAPx641KzuiZiMYm-nLv6cS_dEdAYCmhwYsbp9mA0Q0q7wWfGBou_j_xMGiiLEqGHL/4wb/epkIBWnaS_-LqpRVudwaog/h76/h001.t0dFnLC3Z9Tdn89LRyPCcWZwLGh91njZIVq7mvKrG-A",
   "source": "jobstreet alert",
   "score": 5,
   "first_seen": "2026-12-05",
@@ -12276,7 +12563,7 @@
   "company": "StarHub Petaling Jaya, Selangor $13,000 – $16,000 per month (SGD)",
   "title": "Principal Data Platform Engineer",
   "location": "",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAimUOqYiZYHliYBcjwx8R_QSV0G1Wtw-psacwdwVBfrex3fOMoeXZ0GNzEe_AX5PQ2jiP19j0yBJZETDnWmK6MMh-c_q89_bZQCJmKd6USTMJsd55SnPriY_VRf7mdJVCO7r-02NUBkCMagpRqv5iom/4wa/ZlUf7fYRSDuoRlyTYgoAUQ/h62/h001.wN66N5ifpos_V5munpgwuVZ9ZrYDoljQFab1GOjqUxI",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAimUOqYiZYHliYBcjwx8R_QSV0G1Wtw-psacwdwVBfrex3fOMoeXZ0GNzEe_AX5PQ2jiP19j0yBJZETDnWmK6MMh-c_q89_bZQCJmKd6USTMJsd55SnPriY_VRf7mdJVCO7r-02NUBkCMagpRqv5iom/4wb/epkIBWnaS_-LqpRVudwaog/h62/h001.bS4n1uJyHo_EOEi255Xg5VeyaZ9NVMhMHuysJPS6bR0",
   "source": "jobstreet alert",
   "score": 5,
   "first_seen": "2026-12-04",
@@ -12708,11 +12995,97 @@
   "posts": 1
  },
  {
+  "id": "mail:jobstreet:data analyst intern:huntsman global business services sdn bhd bandar sunway, selangor",
+  "company": "Huntsman Global Business Services Sdn Bhd",
+  "title": "Data Analyst Intern",
+  "location": "Bandar Sunway, Selangor",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiUpEn7bla_K-KbwbQyYGiCXqrqLtReGCfyeNE281esP4rLuX0XaP92gwfNjN1mQk01yv31zENzRcj3olnkCUw_M1AV_FtJs0Qu6Fq9Db2SQsBqnB3PWgg-LPLJCmL8wzYEMc6qjo1bZmkdRdCy3vap/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h89/h001.k3Buu7OjUpt-TR6Nc2mmbYGbsR1phevlx2ZTjqmXp1Q",
+  "source": "jobstreet alert",
+  "score": 0,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 20,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -40
+    ]
+   ],
+   "cap": 45
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:jobstreet:business intelligence (bi) intern - 2027:dxc technology malaysia sdn bhd. petaling, selangor",
+  "company": "DXC Technology Malaysia Sdn Bhd",
+  "title": "Business Intelligence (BI) Intern - 2027",
+  "location": "Selangor",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAjQy5Gj4FffAt3_stOQ8ZdXKiFrZ08nOZKzqTcXCAYO1kaNBA3pVYnRLr2iqU0pGL_bl77ht32NOuN8psJSzsTBJ-yIS5IsqbY6w4CcrQwywKiO6B3bn9Xfnxr65XHW_f1yrdB5fd4d_ABpBKYOjNvq/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h91/h001.0wXzAti9QSaJxk64Te8wVv4sW9lqWmAuKYRp-uL9wmI",
+  "source": "jobstreet alert",
+  "score": 0,
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 20,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -40
+    ]
+   ],
+   "cap": 45
+  },
+  "track": "BI and reporting",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:jobstreet:marketing data executive (1 year contract):coway (malaysia) sdn bhd kuala lumpur",
   "company": "Coway (Malaysia) Sdn Bhd",
   "title": "Marketing Data Executive (1 Year Contract)",
   "location": "Kuala Lumpur",
-  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiZ1H4x-CLnJ8PFLwoWgMeEz92PlgHksTIOGWbbEr909CxqPuNxTYI7cERjNqgbAACrKZcC4edLSa3BHyO_m0UXm1Vwyd7pEF_QsVNT5ARiwr-E249LGEioLgztEiPZvARyeQT0B2AOrnVbo2SvZuCT/4wa/cECXARifTFKlO_XpmxApEA/h74/h001._D2ISOcrat8fCKsUrO9k-TcDZk0vycqvm4bP1UFoSNg",
+  "url": "https://url.jobstreet.com/uni/ss/c/u001.WSbQVsumGY0fqDbPQov6Im4oQ8-tdBXwE7nLWXh5lAiZ1H4x-CLnJ8PFLwoWgMeEz92PlgHksTIOGWbbEr909CxqPuNxTYI7cERjNqgbAACrKZcC4edLSa3BHyO_m0UXm1Vwyd7pEF_QsVNT5ARiwr-E249LGEioLgztEiPZvARyeQT0B2AOrnVbo2SvZuCT/4wb/4vUAgQm4RcqmUU6Nwtf7Eg/h69/h001.mov9acewWs8Lqmp7z-YunLqjYeBDrkGLsTS6n4Tm7_I",
   "source": "jobstreet alert",
   "score": 0,
   "first_seen": "2026-12-05",
