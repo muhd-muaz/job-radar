@@ -835,6 +835,70 @@
   "posts": 2
  },
  {
+  "id": "sr:Experian:744000167617802",
+  "company": "Experian",
+  "title": "Data Modeler",
+  "location": "Cyberjaya, Selangor",
+  "url": "https://jobs.smartrecruiters.com/Experian/744000167617802-data-modeler",
+  "source": "smartrecruiters",
+  "score": 67,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "matched": [
+   "automation",
+   "dashboard",
+   "data visualization",
+   "git",
+   "machine learning",
+   "pandas",
+   "power bi",
+   "python",
+   "scikit-learn",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "aws",
+   "databricks",
+   "numpy",
+   "spark"
+  ],
+  "learning": [
+   "aws",
+   "databricks",
+   "spark"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 81,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 44,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "mail:linkedin:data analytics & automation specialist:celcomdigi · petaling jaya",
   "company": "CelcomDigi",
   "title": "Data Analytics & Automation Specialist",
