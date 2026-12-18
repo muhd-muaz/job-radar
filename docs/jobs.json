@@ -3148,6 +3148,61 @@
   "posts": 1
  },
  {
+  "id": "sr:nielseniq:744000167819050",
+  "company": "NielsenIQ",
+  "title": "Senior Data Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167819050-senior-data-analyst",
+  "source": "smartrecruiters",
+  "score": 52,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "matched": [
+   "kpi",
+   "python",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "data quality",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 61,
+   "Level": 60,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 34,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -20
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
   "id": "mail:linkedin:consultant sap cloud data management:evonik · petaling jaya",
   "company": "Evonik",
   "title": "Consultant SAP Cloud Data Management",
@@ -3329,6 +3384,58 @@
   "track": "BI and reporting",
   "reach_out": true,
   "posts": 2
+ },
+ {
+  "id": "sr:grab:744000167822079",
+  "company": "Grab",
+  "title": "Data Scientist (Analytics), Financial Services",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://jobs.smartrecruiters.com/Grab/744000167822079-data-scientist-analytics-financial-services",
+  "source": "smartrecruiters",
+  "score": 50,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "matched": [
+   "automation",
+   "dashboard",
+   "data visualization",
+   "python",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "a/b testing"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 88,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 48,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 50
+  },
+  "track": "Data science",
+  "reach_out": false,
+  "posts": 1
  },
  {
   "id": "sr:grab:744000165572260",
@@ -3712,7 +3819,7 @@
   "company": "NXP Semiconductors",
   "title": "Entry Level Business Intelligence Engineer (AI-Enabled)",
   "location": "Kuala Lumpur",
-  "url": "https://www.linkedin.com/comm/jobs/view/4502341745/?trackingId=F5jbtTPjp0dX0qbVz4KFMw%3D%3D&refId=zLlClUmAKJX%2BEwggnJsztQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BoZzZK2RdQnudvWawgEg36Q%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2PtJQ_vMwq9sA1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4502341745_ssid_16262187156_fmid_ju8vz3~mxsgzmio~j_crv_6&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4502341745_ssid_16262187156_fmid_ju8vz3~mxsgzmio~j_crv_6-null-ju8vz3~mxsgzmio~j-null-null&eid=ju8vz3-mxsgzmio-j&otpToken=NTA5OWVlNTk2MjQ5NmE0OGVmOGQ5ODViYTQ2NzRhMjk2MThiZjViYzQzYjY1ZThmODNkMjExZDI4NGQwYTU1OWVhYTA1YzI1NjVmMjk3YTY0YTJmZTVkZmY5YjZhNmZhMzU4Y2FlMzBjZjIwMDg2ZTgxYzg4MDk1MjE5MThjM2NmNjE3MGZlZjU1OTg3NTUwYzgsMiwx",
+  "url": "https://www.linkedin.com/comm/jobs/view/4502341745/?trackingId=lFNxMvFHwdODuu7RBRtdiQ%3D%3D&refId=CTPnzcKMhvbd4jjo13A0tg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BjMJKo%2BLpSFCuKyEB38ey4Q%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2-67s84Wqi9sA1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4502341745_ssid_16262187164_fmid_ju8vz3~mxsl9xue~mk_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4502341745_ssid_16262187164_fmid_ju8vz3~mxsl9xue~mk_crv_8-null-ju8vz3~mxsl9xue~mk-null-null&eid=ju8vz3-mxsl9xue-mk&otpToken=MGE0YjhmM2FlNDgwYTQ2OTNkOGJhMDY1NDA5ZjJmZjgyYWRmNWZlNmY3ZDUzNjUzMjc5NjVlNzUyN2Q0ZTc3N2UzZDAzNjE0NWUzMWM2N2Y0NzQyODA5ZmFkZWRkOTVjZDg4NGVjNjJjMGUxYzAyNjc2MjI4MTQxYjQ0MDVhY2FkYzFjY2Y0ZmM3Y2JkY2RlYjMsMiwx",
   "source": "linkedin alert",
   "score": 48,
   "first_seen": "2026-12-18",
@@ -4532,6 +4639,55 @@
   },
   "track": "Data engineering",
   "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:linkedin:senior data & ai engineer:brooks automation · greater johor bahru (on-site)",
+  "company": "Brooks Automation",
+  "title": "Senior Data & AI Engineer",
+  "location": "Johor Bahru, Johor",
+  "url": "https://www.linkedin.com/comm/jobs/view/4468979596/?trackingId=tSNIeYMFJWww%2F42p1BOjGg%3D%3D&refId=CTPnzcKMhvbd4jjo13A0tg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BjMJKo%2BLpSFCuKyEB38ey4Q%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2-67s84Wqi9sA1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4468979596_ssid_16262187164_fmid_ju8vz3~mxsl9xue~mk_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_2_jobid_4468979596_ssid_16262187164_fmid_ju8vz3~mxsl9xue~mk_crv_8-null-ju8vz3~mxsl9xue~mk-null-null&eid=ju8vz3-mxsl9xue-mk&otpToken=MGE0YjhmM2FlNDgwYTQ2OTNkOGJhMDY1NDA5ZjJmZjgyYWRmNWZlNmY3ZDUzNjUzMjc5NjVlNzUyN2Q0ZTc3N2UzZDAzNjE0NWUzMWM2N2Y0NzQyODA5ZmFkZWRkOTVjZDg4NGVjNjJjMGUxYzAyNjc2MjI4MTQxYjQ0MDVhY2FkYzFjY2Y0ZmM3Y2JkY2RlYjMsMiwx",
+  "source": "linkedin alert",
+  "score": 44,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "matched": [
+   "automation"
+  ],
+  "missing": [],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 52,
+   "Level": 60,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 45,
+   "skills": 29,
+   "adjust": [
+    [
+     "Outside KL and Selangor",
+     -10
+    ],
+    [
+     "Senior title or 5+ years",
+     -20
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data science",
+  "reach_out": true,
   "posts": 1
  },
  {
@@ -9155,6 +9311,49 @@
   },
   "track": "Data centre",
   "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "mail:linkedin:capability lead – data engineering:horizontal talent · petaling jaya (hybrid)",
+  "company": "Horizontal Talent",
+  "title": "Capability Lead – Data Engineering",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://www.linkedin.com/comm/jobs/view/4479296573/?trackingId=FOPZvnGtaV6XneN7GknxDA%3D%3D&refId=CTPnzcKMhvbd4jjo13A0tg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BjMJKo%2BLpSFCuKyEB38ey4Q%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=2-67s84Wqi9sA1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4479296573_ssid_16262187164_fmid_ju8vz3~mxsl9xue~mk_crv_8&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4479296573_ssid_16262187164_fmid_ju8vz3~mxsl9xue~mk_crv_8-null-ju8vz3~mxsl9xue~mk-null-null&eid=ju8vz3-mxsl9xue-mk&otpToken=MGE0YjhmM2FlNDgwYTQ2OTNkOGJhMDY1NDA5ZjJmZjgyYWRmNWZlNmY3ZDUzNjUzMjc5NjVlNzUyN2Q0ZTc3N2UzZDAzNjE0NWUzMWM2N2Y0NzQyODA5ZmFkZWRkOTVjZDg4NGVjNjJjMGUxYzAyNjc2MjI4MTQxYjQ0MDVhY2FkYzFjY2Y0ZmM3Y2JkY2RlYjMsMiwx",
+  "source": "linkedin alert",
+  "score": 28,
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "matched": [],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 0,
+   "Level": 50,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data engineering",
+  "reach_out": true,
   "posts": 1
  },
  {
