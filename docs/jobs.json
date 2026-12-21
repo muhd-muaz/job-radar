@@ -1103,7 +1103,7 @@
   "source": "workday",
   "score": 65,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "matched": [
    "dashboard",
    "data visualization",
@@ -1623,6 +1623,60 @@
   },
   "track": "Data engineering",
   "reach_out": true,
+  "posts": 1
+ },
+ {
+  "id": "sr:nielseniq:744000168181882",
+  "company": "NielsenIQ",
+  "title": "Business Intelligence Associate (Chinese Speaker)",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168181882-business-intelligence-associate-chinese-speaker-",
+  "source": "smartrecruiters",
+  "score": 60,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "matched": [
+   "dashboard",
+   "data visualization",
+   "excel",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 85,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 0,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 47,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Needs another language",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "BI and reporting",
+  "reach_out": false,
   "posts": 1
  },
  {
@@ -3400,6 +3454,49 @@
   "title": "Business Analyst (Cards)",
   "location": "Malaysia",
   "url": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Malaysia-Menara-GE2/Business-Analyst--Cards-_JR00013401",
+  "source": "workday",
+  "score": 48,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "matched": [
+   "requirements gathering",
+   "rest api"
+  ],
+  "missing": [
+   "agile",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 32,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 50
+  },
+  "math": {
+   "title": 30,
+   "skills": 18,
+   "adjust": [],
+   "cap": 100
+  },
+  "track": "Business and systems",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "wd:ocbc:JR00013411",
+  "company": "OCBC",
+  "title": "Business Analyst - Loans, Origination, and Credit Processing",
+  "location": "Malaysia",
+  "url": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Malaysia-Menara-GE2/Business-Analyst---Loans--Origination--and-Credit-Processing_JR00013411",
   "source": "workday",
   "score": 48,
   "first_seen": "2026-12-21",
@@ -9637,7 +9734,7 @@
   },
   "track": "Data analysis",
   "reach_out": false,
-  "posts": 5
+  "posts": 6
  },
  {
   "id": "mail:linkedin:data migration consultant - core banking:accenture southeast asia · kuala lumpur (on-site)",
@@ -15916,6 +16013,52 @@
   "title": "(CSA) Assistant Cost Manager (Data Centre)",
   "location": "Kuala Lumpur",
   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000140150992--csa-assistant-cost-manager-data-centre-",
+  "source": "smartrecruiters",
+  "score": 0,
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-21",
+  "matched": [],
+  "missing": [
+   "data centre",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 10,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -45
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data centre",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
+  "id": "sr:turnertownsend:744000130332154",
+  "company": "Turner & Townsend",
+  "title": "(CSA) Cost Manager - Data Centre",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000130332154--csa-cost-manager-data-centre",
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
