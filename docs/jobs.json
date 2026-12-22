@@ -668,6 +668,72 @@
   "posts": 1
  },
  {
+  "id": "sr:grab:744000168459479",
+  "company": "Grab",
+  "title": "Senior Data Scientist (Analytics)",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://jobs.smartrecruiters.com/Grab/744000168459479-senior-data-scientist-analytics-",
+  "source": "smartrecruiters",
+  "score": 70,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "matched": [
+   "dashboard",
+   "data pipeline",
+   "erp",
+   "kpi",
+   "power bi",
+   "python",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "a/b testing",
+   "stakeholder management",
+   "tableau"
+  ],
+  "learning": [
+   "tableau"
+  ],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 80,
+   "Level": 60,
+   "Entry-friendly": 90,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 44,
+   "adjust": [
+    [
+     "Junior-friendly",
+     8
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -20
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data science",
+  "reach_out": true,
+  "posts": 3
+ },
+ {
   "id": "mail:jobstreet:azure data & cloud operations engineer (databricks / etl):zonberation group (malaysia) sdn. bhd. kuala lumpur rm 6,000 – rm 9,000 per month",
   "company": "Zonberation Group (Malaysia) Sdn Bhd",
   "title": "Azure Data & Cloud Operations Engineer (Databricks / ETL)",
@@ -1842,6 +1908,60 @@
   "track": "Business and systems",
   "reach_out": false,
   "posts": 1
+ },
+ {
+  "id": "sr:nielseniq:744000168468409",
+  "company": "NielsenIQ",
+  "title": "Data Operations Analyst",
+  "location": "Subang Jaya, Selangor",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168468409-data-operations-analyst",
+  "source": "smartrecruiters",
+  "score": 58,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "matched": [
+   "excel",
+   "python",
+   "statistics"
+  ],
+  "missing": [
+   "data quality",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 46,
+   "Level": 100,
+   "Entry-friendly": 100,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 25,
+   "adjust": [
+    [
+     "Junior-friendly",
+     10
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 2
  },
  {
   "id": "lv:Coda:5798ae46-1e46-427c-9691-f718ff22049d",
@@ -7105,6 +7225,55 @@
   "posts": 1
  },
  {
+  "id": "sr:nielseniq:744000168474079",
+  "company": "NielsenIQ",
+  "title": "Data Operations Analyst (Mandarin Speaker)",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168474079-data-operations-analyst-mandarin-speaker-",
+  "source": "smartrecruiters",
+  "score": 37,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "matched": [
+   "excel"
+  ],
+  "missing": [],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 33,
+   "Skills": 52,
+   "Level": 100,
+   "Entry-friendly": 100,
+   "Full-time": 100,
+   "Language": 0,
+   "Location": 100
+  },
+  "math": {
+   "title": 15,
+   "skills": 29,
+   "adjust": [
+    [
+     "Junior-friendly",
+     10
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Needs another language",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 2
+ },
+ {
   "id": "mail:jobstreet:senior manager / manager, dashboard & analytics:lbs bina holdings sdn bhd petaling jaya, selangor",
   "company": "LBS Bina Holdings Sdn Bhd",
   "title": "Senior Manager / Manager, Dashboard & Analytics",
@@ -10551,45 +10720,6 @@
   "title": "Analyst, Data Operations",
   "location": "Kuala Lumpur",
   "url": "https://www.linkedin.com/comm/jobs/view/4486985434/?trackingId=WaZXCyDgYAzH3KXMS%2FlWXQ%3D%3D&refId=YwzAjMYT3h6EHWKP3Cd56w%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BX6RPwrWmQGGfxjbowVvZlA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=273OgzBLficcA1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4486985434_ssid_16262187148_fmid_ju8vz3~mxvg5n86~9d_crv_2&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_0_jobid_4486985434_ssid_16262187148_fmid_ju8vz3~mxvg5n86~9d_crv_2-null-ju8vz3~mxvg5n86~9d-null-null&eid=ju8vz3-mxvg5n86-9d&otpToken=ODA4OTM3MWY1Y2VjYzFhZGQ3NjM5YmNmNzBhNzM4Zjk1NjJmMzg2YmM4ODIzOWI3NjQyZGM2ZDVjM2Y1NTlkNWIwNjk2ODQ3MGQwNTRmMmMxNjQ0ZTZlM2EwYzU3NzFjMzVlZDJmM2MyNWU3MWJmMTg0NmQwNzRiMGM2YWIwM2YxMGIyNjE4NjI5M2RjZWIwZGIsMiwx",
-  "source": "linkedin alert",
-  "score": 23,
-  "first_seen": "2026-11-07",
-  "last_seen": "2026-12-20",
-  "matched": [],
-  "missing": [],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 33,
-   "Skills": 0,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 15,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data analysis",
-  "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "mail:linkedin:data operations analyst:nielseniq · subang jaya (on-site)",
-  "company": "NielsenIQ",
-  "title": "Data Operations Analyst",
-  "location": "Subang Jaya, Selangor",
-  "url": "https://www.linkedin.com/comm/jobs/view/4460235086/?trackingId=Y3%2F2EnALAmEPbEleADGquQ%3D%3D&refId=YwzAjMYT3h6EHWKP3Cd56w%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_job_alert_digest_01%3BX6RPwrWmQGGfxjbowVvZlA%3D%3D&midToken=AQGUXEOTKFB7Bg&midSig=273OgzBLficcA1&trk=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4460235086_ssid_16262187148_fmid_ju8vz3~mxvg5n86~9d_crv_2&trkEmail=eml-email_job_alert_digest_01-primary_job_list-0-job_posting_1_jobid_4460235086_ssid_16262187148_fmid_ju8vz3~mxvg5n86~9d_crv_2-null-ju8vz3~mxvg5n86~9d-null-null&eid=ju8vz3-mxvg5n86-9d&otpToken=ODA4OTM3MWY1Y2VjYzFhZGQ3NjM5YmNmNzBhNzM4Zjk1NjJmMzg2YmM4ODIzOWI3NjQyZGM2ZDVjM2Y1NTlkNWIwNjk2ODQ3MGQwNTRmMmMxNjQ0ZTZlM2EwYzU3NzFjMzVlZDJmM2MyNWU3MWJmMTg0NmQwNzRiMGM2YWIwM2YxMGIyNjE4NjI5M2RjZWIwZGIsMiwx",
   "source": "linkedin alert",
   "score": 23,
   "first_seen": "2026-11-07",
