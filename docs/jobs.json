@@ -3441,6 +3441,48 @@
   "posts": 1
  },
  {
+  "id": "sr:HMGroup:744000168712365",
+  "company": "H&M Group",
+  "title": "Commercial Space Business Analyst",
+  "location": "Bukit Bintang, Malaysia",
+  "url": "https://jobs.smartrecruiters.com/HMGroup/744000168712365-commercial-space-business-analyst",
+  "source": "smartrecruiters",
+  "score": 48,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "matched": [
+   "power bi",
+   "statistics"
+  ],
+  "missing": [
+   "stakeholder management",
+   "tableau"
+  ],
+  "learning": [
+   "tableau"
+  ],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 32,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 50
+  },
+  "math": {
+   "title": 30,
+   "skills": 18,
+   "adjust": [],
+   "cap": 100
+  },
+  "track": "Business and systems",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "wd:ocbc:JR00013401",
   "company": "OCBC",
   "title": "Business Analyst (Cards)",
@@ -6905,6 +6947,70 @@
   },
   "track": "Data analysis",
   "reach_out": false,
+  "posts": 1
+ },
+ {
+  "id": "sr:DeliveryHero:744000168688881",
+  "company": "Delivery Hero / foodpanda",
+  "title": "Senior Data Analyst (Fraud)",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168688881-senior-data-analyst-fraud-",
+  "source": "smartrecruiters",
+  "score": 37,
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23",
+  "matched": [
+   "automation",
+   "kpi",
+   "python",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "a/b testing",
+   "bigquery",
+   "data modeling",
+   "gcp",
+   "mongodb",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 48,
+   "Level": 30,
+   "Entry-friendly": 90,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 26,
+   "adjust": [
+    [
+     "Junior-friendly",
+     8
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -35
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": true,
   "posts": 1
  },
  {
@@ -12843,6 +12949,52 @@
   "posts": 1
  },
  {
+  "id": "sr:turnertownsend:744000130143219",
+  "company": "Turner & Townsend",
+  "title": "(MEP/CSA) Assistant Cost Manager - Data Centre",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000130143219--mep-csa-assistant-cost-manager-data-centre",
+  "source": "smartrecruiters",
+  "score": 8,
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-23",
+  "matched": [],
+  "missing": [
+   "data centre",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 40,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -30
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data centre",
+  "reach_out": true,
+  "posts": 5
+ },
+ {
   "id": "mail:jobstreet:data analyst (fresh graduate opportunity/internship placement):huawei technologies (malaysia) sdn. bhd posted on 30 nov 2026 kuala lumpur",
   "company": "Huawei Technologies (Malaysia) Sdn Bhd",
   "title": "Data Analyst (Fresh Graduate Opportunity/Internship placement)",
@@ -13017,53 +13169,6 @@
   "track": "Data analysis",
   "reach_out": false,
   "posts": 2
- },
- {
-  "id": "sr:turnertownsend:744000153925817",
-  "company": "Turner & Townsend",
-  "title": "(MEP/CSA) Assistant Cost Manager - Data Centre",
-  "location": "Kuala Lumpur",
-  "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000153925817--mep-csa-assistant-cost-manager-data-centre",
-  "source": "smartrecruiters",
-  "score": 8,
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-23",
-  "matched": [],
-  "missing": [
-   "critical facilities",
-   "data centre",
-   "stakeholder management"
-  ],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 40,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Senior title or 5+ years",
-     -30
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data centre",
-  "reach_out": true,
-  "posts": 5
  },
  {
   "id": "sr:nielseniq:744000164529579",
