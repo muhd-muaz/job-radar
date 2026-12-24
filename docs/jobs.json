@@ -819,7 +819,7 @@
   "source": "workday",
   "score": 65,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-24",
   "matched": [
    "dashboard",
    "data visualization",
@@ -4682,14 +4682,14 @@
   "posts": 6
  },
  {
-  "id": "sr:aecom2:744000163343049",
+  "id": "sr:aecom2:744000168859104",
   "company": "AECOM",
   "title": "Senior BIM Manager, Global Data Centre Projects",
   "location": "Bukit Damansara, Malaysia",
-  "url": "https://jobs.smartrecruiters.com/AECOM2/744000163343049-senior-bim-manager-global-data-centre-projects",
+  "url": "https://jobs.smartrecruiters.com/AECOM2/744000168859104-senior-bim-manager-global-data-centre-projects",
   "source": "smartrecruiters",
   "score": 22,
-  "first_seen": "2026-11-24",
+  "first_seen": "2026-12-24",
   "last_seen": "2026-12-24",
   "matched": [
    "automation"
@@ -4730,7 +4730,7 @@
   },
   "track": "Data centre",
   "reach_out": true,
-  "posts": 1
+  "posts": 2
  },
  {
   "id": "sr:nielseniq:744000163135329",
@@ -5282,18 +5282,112 @@
   "posts": 1
  },
  {
-  "id": "sr:aecom2:744000163376519",
+  "id": "sr:aecom2:744000168859239",
+  "company": "AECOM",
+  "title": "Architectural Lead, Global Data Centre Projects",
+  "location": "Bukit Damansara, Malaysia",
+  "url": "https://jobs.smartrecruiters.com/AECOM2/744000168859239-architectural-lead-global-data-centre-projects",
+  "source": "smartrecruiters",
+  "score": 13,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "matched": [],
+  "missing": [
+   "critical facilities",
+   "data centre",
+   "electrical systems"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 50,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data centre",
+  "reach_out": true,
+  "posts": 2
+ },
+ {
+  "id": "sr:aecom2:744000168859039",
   "company": "AECOM",
   "title": "Fire Engineering Lead, Global Data Centre Projects",
   "location": "Bukit Damansara, Malaysia",
-  "url": "https://jobs.smartrecruiters.com/AECOM2/744000163376519-fire-engineering-lead-global-data-centre-projects",
+  "url": "https://jobs.smartrecruiters.com/AECOM2/744000168859039-fire-engineering-lead-global-data-centre-projects",
   "source": "smartrecruiters",
   "score": 13,
-  "first_seen": "2026-11-24",
+  "first_seen": "2026-12-24",
   "last_seen": "2026-12-24",
   "matched": [],
   "missing": [
    "data centre",
+   "ups"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 50,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data centre",
+  "reach_out": true,
+  "posts": 2
+ },
+ {
+  "id": "sr:aecom2:744000168858969",
+  "company": "AECOM",
+  "title": "Electrical Lead, Global Data Centre Projects",
+  "location": "Bukit Damansara, Malaysia",
+  "url": "https://jobs.smartrecruiters.com/AECOM2/744000168858969-electrical-lead-global-data-centre-projects",
+  "source": "smartrecruiters",
+  "score": 13,
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24",
+  "matched": [],
+  "missing": [
+   "data centre",
+   "electrical systems",
    "ups"
   ],
   "learning": [],
@@ -5371,53 +5465,6 @@
   },
   "track": "Data centre",
   "reach_out": false,
-  "posts": 1
- },
- {
-  "id": "sr:aecom2:744000163343139",
-  "company": "AECOM",
-  "title": "Architectural Lead, Global Data Centre Projects",
-  "location": "Bukit Damansara, Malaysia",
-  "url": "https://jobs.smartrecruiters.com/AECOM2/744000163343139-architectural-lead-global-data-centre-projects",
-  "source": "smartrecruiters",
-  "score": 13,
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-12-24",
-  "matched": [],
-  "missing": [
-   "critical facilities",
-   "data centre",
-   "electrical systems"
-  ],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 50,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Senior title or 5+ years",
-     -25
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data centre",
-  "reach_out": true,
   "posts": 1
  },
  {
