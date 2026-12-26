@@ -5601,6 +5601,68 @@
   "posts": 2
  },
  {
+  "id": "wd:3m:R01172679",
+  "company": "3M",
+  "title": "Asia Retail Analytics Manager, 3M Consumer Business Group",
+  "location": "Malaysia",
+  "url": "https://3m.wd1.myworkdayjobs.com/Search/job/TH-Bangkok/Asia-Retail-Analytics-Manager-3M-Consumer-Business-Group_R01172679",
+  "source": "workday",
+  "score": 7,
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-26",
+  "matched": [
+   "dashboard",
+   "data visualization",
+   "kpi",
+   "power bi",
+   "python",
+   "sql",
+   "statistics"
+  ],
+  "missing": [
+   "data quality",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 80,
+   "Level": 10,
+   "Entry-friendly": 65,
+   "Full-time": 100,
+   "Language": 0,
+   "Location": 50
+  },
+  "math": {
+   "title": 30,
+   "skills": 44,
+   "adjust": [
+    [
+     "Junior-friendly",
+     3
+    ],
+    [
+     "Senior title or 5+ years",
+     -45
+    ],
+    [
+     "Needs another language",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": true,
+  "posts": 1
+ },
+ {
   "id": "sr:nielseniq:744000164529579",
   "company": "NielsenIQ",
   "title": "Lead, Data Scientist",
