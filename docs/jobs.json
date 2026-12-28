@@ -8,7 +8,7 @@
   "source": "smartrecruiters",
   "score": 93,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "git",
    "machine learning",
@@ -58,7 +58,7 @@
   "source": "smartrecruiters",
   "score": 92,
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "data visualization",
@@ -112,7 +112,7 @@
   "source": "smartrecruiters",
   "score": 80,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "etl",
    "excel",
@@ -162,7 +162,7 @@
   "source": "smartrecruiters",
   "score": 79,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -225,7 +225,7 @@
   "source": "smartrecruiters",
   "score": 75,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -292,7 +292,7 @@
   "source": "smartrecruiters",
   "score": 73,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "erp",
    "incident management"
@@ -336,7 +336,7 @@
   "source": "lever",
   "score": 72,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "data pipeline",
@@ -412,7 +412,7 @@
   "source": "smartrecruiters",
   "score": 70,
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "data pipeline",
@@ -478,7 +478,7 @@
   "source": "smartrecruiters",
   "score": 69,
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -540,7 +540,7 @@
   "source": "smartrecruiters",
   "score": 67,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -604,7 +604,7 @@
   "source": "smartrecruiters",
   "score": 67,
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel"
   ],
@@ -645,7 +645,7 @@
   "source": "smartrecruiters",
   "score": 66,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "machine learning",
@@ -699,7 +699,7 @@
   "source": "lever",
   "score": 66,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data pipeline",
    "git",
@@ -767,7 +767,7 @@
   "source": "workday",
   "score": 65,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "data visualization",
@@ -822,7 +822,7 @@
   "source": "workday",
   "score": 65,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -876,7 +876,7 @@
   "source": "greenhouse",
   "score": 64,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "requirements gathering"
@@ -927,7 +927,7 @@
   "source": "greenhouse",
   "score": 64,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "requirements gathering"
@@ -978,7 +978,7 @@
   "source": "smartrecruiters",
   "score": 62,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "sql"
   ],
@@ -1029,7 +1029,7 @@
   "source": "smartrecruiters",
   "score": 62,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data pipeline",
    "etl",
@@ -1092,7 +1092,7 @@
   "source": "smartrecruiters",
   "score": 61,
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data pipeline",
    "erp",
@@ -1150,60 +1150,6 @@
   "posts": 1
  },
  {
-  "id": "sr:nielseniq:744000168181882",
-  "company": "NielsenIQ",
-  "title": "Business Intelligence Associate (Chinese Speaker)",
-  "location": "Kuala Lumpur",
-  "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000168181882-business-intelligence-associate-chinese-speaker-",
-  "source": "smartrecruiters",
-  "score": 60,
-  "first_seen": "2026-12-21",
-  "last_seen": "2026-12-24",
-  "matched": [
-   "dashboard",
-   "data visualization",
-   "excel",
-   "sql",
-   "statistics"
-  ],
-  "missing": [
-   "stakeholder management"
-  ],
-  "learning": [],
-  "projects": [
-   "Lift breakdown analytics",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 85,
-   "Level": 100,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 0,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 47,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Needs another language",
-     -25
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "BI and reporting",
-  "reach_out": false,
-  "posts": 1
- },
- {
   "id": "sr:BoschGroup:744000167774639",
   "company": "Bosch",
   "title": "Senior Data Engineer",
@@ -1212,7 +1158,7 @@
   "source": "smartrecruiters",
   "score": 60,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data pipeline",
    "data visualization",
@@ -1262,7 +1208,7 @@
   "source": "smartrecruiters",
   "score": 60,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "git",
    "python",
@@ -1324,7 +1270,7 @@
   "source": "greenhouse",
   "score": 60,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "requirements gathering"
@@ -1376,7 +1322,7 @@
   "source": "smartrecruiters",
   "score": 58,
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "python",
@@ -1430,7 +1376,7 @@
   "source": "lever",
   "score": 58,
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -1481,7 +1427,7 @@
   "source": "smartrecruiters",
   "score": 58,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation"
   ],
@@ -1530,7 +1476,7 @@
   "source": "smartrecruiters",
   "score": 56,
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -1587,71 +1533,6 @@
   "posts": 3
  },
  {
-  "id": "sr:Experian:744000156715650",
-  "company": "Experian",
-  "title": "[Expression of Interest] Data Engineer",
-  "location": "Malaysia",
-  "url": "https://jobs.smartrecruiters.com/Experian/744000156715650--expression-of-interest-data-engineer",
-  "source": "smartrecruiters",
-  "score": 56,
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-24",
-  "matched": [
-   "automation",
-   "data pipeline",
-   "etl",
-   "git",
-   "python",
-   "sql"
-  ],
-  "missing": [
-   "agile",
-   "airflow",
-   "aws",
-   "ci/cd",
-   "data modeling",
-   "data quality",
-   "jira",
-   "redshift",
-   "spark",
-   "stakeholder management"
-  ],
-  "learning": [
-   "airflow",
-   "aws",
-   "spark"
-  ],
-  "projects": [
-   "Lift breakdown analytics",
-   "ERP automation (Exact Synergy REST)",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 100,
-   "Skills": 47,
-   "Level": 70,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 50
-  },
-  "math": {
-   "title": 45,
-   "skills": 26,
-   "adjust": [
-    [
-     "Senior title or 5+ years",
-     -15
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data engineering",
-  "reach_out": false,
-  "posts": 1
- },
- {
   "id": "wd:ocbc:JR00005115",
   "company": "OCBC",
   "title": "Data Entry Processor (Penang)",
@@ -1660,7 +1541,7 @@
   "source": "workday",
   "score": 53,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "kpi",
    "requirements gathering",
@@ -1707,7 +1588,7 @@
   "source": "smartrecruiters",
   "score": 52,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "kpi",
    "python",
@@ -1762,7 +1643,7 @@
   "source": "smartrecruiters",
   "score": 52,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "requirements gathering"
   ],
@@ -1809,7 +1690,7 @@
   "source": "smartrecruiters",
   "score": 51,
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "erp",
    "excel",
@@ -1861,7 +1742,7 @@
   "source": "smartrecruiters",
   "score": 50,
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -1913,7 +1794,7 @@
   "source": "workday",
   "score": 50,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "data pipeline",
@@ -1964,6 +1845,51 @@
   "posts": 2
  },
  {
+  "id": "wd:ocbc:JR00010318",
+  "company": "OCBC",
+  "title": "Business Analyst, Technology Solutions (Trade Finance & Supply Chain)",
+  "location": "Malaysia",
+  "url": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Malaysia-Menara-GE2/Business-Analyst--Technology-Solutions--Trade-Finance---Supply-Chain-_JR00010318-1",
+  "source": "workday",
+  "score": 50,
+  "first_seen": "2026-11-23",
+  "last_seen": "2026-12-28",
+  "matched": [
+   "automation",
+   "requirements gathering",
+   "rest api"
+  ],
+  "missing": [
+   "agile",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 46,
+   "Level": 100,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 50
+  },
+  "math": {
+   "title": 30,
+   "skills": 25,
+   "adjust": [],
+   "cap": 50
+  },
+  "track": "Business and systems",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "wd:ocbc:JR00004985",
   "company": "OCBC",
   "title": "Finance Systems & Reporting Analyst",
@@ -1972,7 +1898,7 @@
   "source": "workday",
   "score": 50,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "power bi",
@@ -2020,7 +1946,7 @@
   "source": "smartrecruiters",
   "score": 50,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "erp"
   ],
@@ -2066,7 +1992,7 @@
   "source": "smartrecruiters",
   "score": 50,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -2135,7 +2061,7 @@
   "source": "smartrecruiters",
   "score": 50,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "etl",
@@ -2192,7 +2118,7 @@
   "source": "smartrecruiters",
   "score": 48,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "power bi",
    "statistics"
@@ -2234,7 +2160,7 @@
   "source": "workday",
   "score": 48,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "requirements gathering",
    "rest api"
@@ -2277,7 +2203,7 @@
   "source": "workday",
   "score": 48,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "requirements gathering",
    "rest api"
@@ -2320,7 +2246,7 @@
   "source": "smartrecruiters",
   "score": 48,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -2375,6 +2301,57 @@
   "posts": 1
  },
  {
+  "id": "gh:avepoint:8517008",
+  "company": "AvePoint",
+  "title": "Business Analyst (Johor Bahru)",
+  "location": "Johor Bahru, Johor",
+  "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8517008",
+  "source": "greenhouse",
+  "score": 46,
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "matched": [
+   "excel",
+   "requirements gathering"
+  ],
+  "missing": [
+   "process mapping",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "ERP automation (Exact Synergy REST)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 32,
+   "Level": 100,
+   "Entry-friendly": 90,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 0
+  },
+  "math": {
+   "title": 30,
+   "skills": 18,
+   "adjust": [
+    [
+     "Junior-friendly",
+     8
+    ],
+    [
+     "Outside KL and Selangor",
+     -10
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Business and systems",
+  "reach_out": false,
+  "posts": 2
+ },
+ {
   "id": "sr:nielseniq:744000166394081",
   "company": "NielsenIQ",
   "title": "Business Intelligence Consulting Lead - Malaysia & Singapore",
@@ -2383,7 +2360,7 @@
   "source": "smartrecruiters",
   "score": 46,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "erp",
@@ -2447,7 +2424,7 @@
   "source": "smartrecruiters",
   "score": 46,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data visualization",
    "excel",
@@ -2494,57 +2471,6 @@
   },
   "track": "Business and systems",
   "reach_out": true,
-  "posts": 1
- },
- {
-  "id": "gh:avepoint:8073917",
-  "company": "AvePoint",
-  "title": "Business Analyst (Johor Bahru)",
-  "location": "Johor Bahru, Johor",
-  "url": "https://www.avepoint.com/careers/job-detail?gh_jid=8073917",
-  "source": "greenhouse",
-  "score": 46,
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
-  "matched": [
-   "excel",
-   "requirements gathering"
-  ],
-  "missing": [
-   "process mapping",
-   "stakeholder management"
-  ],
-  "learning": [],
-  "projects": [
-   "ERP automation (Exact Synergy REST)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 32,
-   "Level": 100,
-   "Entry-friendly": 90,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 0
-  },
-  "math": {
-   "title": 30,
-   "skills": 18,
-   "adjust": [
-    [
-     "Junior-friendly",
-     8
-    ],
-    [
-     "Outside KL and Selangor",
-     -10
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Business and systems",
-  "reach_out": false,
   "posts": 1
  },
  {
@@ -2607,7 +2533,7 @@
   "source": "smartrecruiters",
   "score": 43,
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "excel",
@@ -2666,7 +2592,7 @@
   "source": "smartrecruiters",
   "score": 43,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "requirements gathering",
    "sql"
@@ -2719,7 +2645,7 @@
   "source": "smartrecruiters",
   "score": 43,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data pipeline",
    "git",
@@ -2783,7 +2709,7 @@
   "source": "workday",
   "score": 42,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -2842,7 +2768,7 @@
   "source": "smartrecruiters",
   "score": 41,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "erp",
    "requirements gathering",
@@ -2894,7 +2820,7 @@
   "source": "smartrecruiters",
   "score": 40,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "kpi",
    "requirements gathering"
@@ -2939,7 +2865,7 @@
   "source": "smartrecruiters",
   "score": 40,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data pipeline"
   ],
@@ -2982,7 +2908,7 @@
   "source": "smartrecruiters",
   "score": 39,
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "erp",
@@ -3043,7 +2969,7 @@
   "source": "smartrecruiters",
   "score": 39,
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "data pipeline",
@@ -3104,7 +3030,7 @@
   "source": "lever",
   "score": 38,
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "machine learning"
   ],
@@ -3153,7 +3079,7 @@
   "source": "lever",
   "score": 38,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "machine learning"
   ],
@@ -3202,7 +3128,7 @@
   "source": "smartrecruiters",
   "score": 37,
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "kpi",
@@ -3266,7 +3192,7 @@
   "source": "smartrecruiters",
   "score": 37,
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel"
   ],
@@ -3315,7 +3241,7 @@
   "source": "smartrecruiters",
   "score": 37,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -3374,7 +3300,7 @@
   "source": "smartrecruiters",
   "score": 36,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "sla",
@@ -3427,7 +3353,7 @@
   "source": "smartrecruiters",
   "score": 36,
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "kpi",
@@ -3485,7 +3411,7 @@
   "source": "workday",
   "score": 33,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "data visualization",
@@ -3543,7 +3469,7 @@
   "source": "smartrecruiters",
   "score": 33,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data pipeline",
    "requirements gathering"
@@ -3603,7 +3529,7 @@
   "source": "smartrecruiters",
   "score": 32,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard",
    "git",
@@ -3671,7 +3597,7 @@
   "source": "smartrecruiters",
   "score": 32,
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "excel",
@@ -3728,7 +3654,7 @@
   "source": "smartrecruiters",
   "score": 32,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "sql"
   ],
@@ -3779,7 +3705,7 @@
   "source": "smartrecruiters",
   "score": 31,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "sla",
@@ -3828,7 +3754,7 @@
   "source": "smartrecruiters",
   "score": 30,
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data visualization",
    "sql"
@@ -3881,7 +3807,7 @@
   "source": "smartrecruiters",
   "score": 29,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "dashboard",
@@ -3941,7 +3867,7 @@
   "source": "smartrecruiters",
   "score": 29,
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "kpi",
    "requirements gathering"
@@ -3990,7 +3916,7 @@
   "source": "smartrecruiters",
   "score": 28,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "erp"
@@ -4040,7 +3966,7 @@
   "source": "smartrecruiters",
   "score": 28,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data pipeline",
    "etl",
@@ -4102,7 +4028,7 @@
   "source": "smartrecruiters",
   "score": 27,
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "python",
@@ -4158,7 +4084,7 @@
   "source": "smartrecruiters",
   "score": 27,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "erp"
   ],
@@ -4209,7 +4135,7 @@
   "source": "smartrecruiters",
   "score": 27,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "statistics"
   ],
@@ -4254,7 +4180,7 @@
   "source": "workday",
   "score": 25,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "statistics"
@@ -4303,7 +4229,7 @@
   "source": "smartrecruiters",
   "score": 24,
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "requirements gathering"
   ],
@@ -4357,7 +4283,7 @@
   "source": "smartrecruiters",
   "score": 24,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "python",
@@ -4416,7 +4342,7 @@
   "source": "smartrecruiters",
   "score": 23,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "sql"
@@ -4467,7 +4393,7 @@
   "source": "smartrecruiters",
   "score": 22,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation"
   ],
@@ -4518,7 +4444,7 @@
   "source": "smartrecruiters",
   "score": 22,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel"
   ],
@@ -4569,7 +4495,7 @@
   "source": "smartrecruiters",
   "score": 21,
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "erp"
   ],
@@ -4618,7 +4544,7 @@
   "source": "smartrecruiters",
   "score": 19,
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel",
    "vendor management"
@@ -4666,7 +4592,7 @@
   "source": "smartrecruiters",
   "score": 18,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
@@ -4713,7 +4639,7 @@
   "source": "smartrecruiters",
   "score": 18,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre"
@@ -4758,7 +4684,7 @@
   "source": "smartrecruiters",
   "score": 17,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "sql"
   ],
@@ -4809,7 +4735,7 @@
   "source": "workday",
   "score": 17,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "machine learning",
@@ -4863,7 +4789,7 @@
   "source": "smartrecruiters",
   "score": 15,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "kpi"
   ],
@@ -4909,7 +4835,7 @@
   "source": "smartrecruiters",
   "score": 15,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "dashboard"
   ],
@@ -4961,7 +4887,7 @@
   "source": "smartrecruiters",
   "score": 14,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "statistics"
   ],
@@ -5013,7 +4939,7 @@
   "source": "workday",
   "score": 14,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "erp",
    "kpi",
@@ -5067,7 +4993,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -5114,7 +5040,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
@@ -5160,7 +5086,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
@@ -5207,7 +5133,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
@@ -5253,57 +5179,10 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre"
-  ],
-  "learning": [],
-  "projects": [],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 0,
-   "Level": 50,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 0,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Senior title or 5+ years",
-     -25
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "Data centre",
-  "reach_out": true,
-  "posts": 1
- },
- {
-  "id": "sr:aecom2:744000161695460",
-  "company": "AECOM",
-  "title": "Electrical Lead, Data Centres",
-  "location": "Bukit Damansara, Malaysia",
-  "url": "https://jobs.smartrecruiters.com/AECOM2/744000161695460-electrical-lead-data-centres",
-  "source": "smartrecruiters",
-  "score": 13,
-  "first_seen": "2026-11-16",
-  "last_seen": "2026-12-24",
-  "matched": [],
-  "missing": [
-   "data centre",
-   "electrical systems",
-   "ups"
   ],
   "learning": [],
   "projects": [],
@@ -5345,7 +5224,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "erp"
@@ -5398,7 +5277,7 @@
   "source": "smartrecruiters",
   "score": 13,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "data pipeline"
@@ -5448,7 +5327,7 @@
   "source": "smartrecruiters",
   "score": 8,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
@@ -5494,7 +5373,7 @@
   "source": "lever",
   "score": 8,
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -5599,7 +5478,7 @@
   "source": "smartrecruiters",
   "score": 6,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "python",
@@ -5659,7 +5538,7 @@
   "source": "lever",
   "score": 6,
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -5706,7 +5585,7 @@
   "source": "workday",
   "score": 5,
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "excel"
   ],
@@ -5754,7 +5633,7 @@
   "source": "workday",
   "score": 5,
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "git",
@@ -5810,7 +5689,7 @@
   "source": "smartrecruiters",
   "score": 5,
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
@@ -5856,7 +5735,7 @@
   "source": "smartrecruiters",
   "score": 5,
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "data pipeline"
   ],
@@ -5907,7 +5786,7 @@
   "source": "smartrecruiters",
   "score": 5,
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -5953,7 +5832,7 @@
   "source": "smartrecruiters",
   "score": 4,
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "automation",
    "statistics"
@@ -6005,7 +5884,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6053,7 +5932,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
@@ -6100,7 +5979,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "erp",
    "excel"
@@ -6155,7 +6034,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "requirements gathering"
   ],
@@ -6206,7 +6085,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6256,7 +6135,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6302,7 +6181,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6348,7 +6227,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6394,7 +6273,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
@@ -6440,7 +6319,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre"
@@ -6485,7 +6364,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6531,7 +6410,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -6578,7 +6457,7 @@
   "source": "lever",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [],
   "learning": [],
@@ -6625,7 +6504,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6675,7 +6554,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6723,7 +6602,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6769,7 +6648,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [
    "vendor management"
   ],
@@ -6817,7 +6696,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6864,7 +6743,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "critical facilities",
@@ -6912,7 +6791,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
@@ -6958,7 +6837,7 @@
   "source": "smartrecruiters",
   "score": 0,
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "matched": [],
   "missing": [
    "data centre",
