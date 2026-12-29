@@ -3908,64 +3908,14 @@
   "posts": 1
  },
  {
-  "id": "sr:grab:744000166613759",
-  "company": "Grab",
-  "title": "Reporting Manager, GrabInsure",
-  "location": "Petaling Jaya, Selangor",
-  "url": "https://jobs.smartrecruiters.com/Grab/744000166613759-reporting-manager-grabinsure",
-  "source": "smartrecruiters",
-  "score": 28,
-  "first_seen": "2026-12-12",
-  "last_seen": "2026-12-29",
-  "matched": [
-   "automation",
-   "erp"
-  ],
-  "missing": [],
-  "learning": [],
-  "projects": [
-   "Lift breakdown analytics",
-   "ERP automation (Exact Synergy REST)",
-   "Job radar (this project)"
-  ],
-  "salary": "",
-  "parts": {
-   "Job title": 67,
-   "Skills": 64,
-   "Level": 10,
-   "Entry-friendly": 50,
-   "Full-time": 100,
-   "Language": 100,
-   "Location": 100
-  },
-  "math": {
-   "title": 30,
-   "skills": 35,
-   "adjust": [
-    [
-     "In KL or Selangor",
-     8
-    ],
-    [
-     "Senior title or 5+ years",
-     -45
-    ]
-   ],
-   "cap": 100
-  },
-  "track": "BI and reporting",
-  "reach_out": true,
-  "posts": 3
- },
- {
-  "id": "sr:informagroupplc:744000164458599",
+  "id": "sr:informagroupplc:744000169205389",
   "company": "Informa Group Plc.",
   "title": "Data Architect",
   "location": "Malaysia",
-  "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000164458599-data-architect",
+  "url": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000169205389-data-architect",
   "source": "smartrecruiters",
   "score": 28,
-  "first_seen": "2026-12-01",
+  "first_seen": "2026-12-29",
   "last_seen": "2026-12-29",
   "matched": [
    "data pipeline",
@@ -4017,7 +3967,57 @@
   },
   "track": "Data engineering",
   "reach_out": false,
-  "posts": 1
+  "posts": 2
+ },
+ {
+  "id": "sr:grab:744000166613759",
+  "company": "Grab",
+  "title": "Reporting Manager, GrabInsure",
+  "location": "Petaling Jaya, Selangor",
+  "url": "https://jobs.smartrecruiters.com/Grab/744000166613759-reporting-manager-grabinsure",
+  "source": "smartrecruiters",
+  "score": 28,
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-29",
+  "matched": [
+   "automation",
+   "erp"
+  ],
+  "missing": [],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 64,
+   "Level": 10,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 35,
+   "adjust": [
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Senior title or 5+ years",
+     -45
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "BI and reporting",
+  "reach_out": true,
+  "posts": 3
  },
  {
   "id": "sr:renesaselectronics:744000166875715",
@@ -5873,6 +5873,47 @@
   },
   "track": "Data analysis",
   "reach_out": true,
+  "posts": 1
+ },
+ {
+  "id": "wd:ocbc:JR00013588",
+  "company": "OCBC",
+  "title": "VP, Finance & Regulatory Reporting Specialist",
+  "location": "Malaysia",
+  "url": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Malaysia-Menara-OCBC/VP--Finance---Regulatory-Reporting-Specialist_JR00013588",
+  "source": "workday",
+  "score": 0,
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "matched": [],
+  "missing": [
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 0,
+   "Level": 30,
+   "Entry-friendly": 50,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 50
+  },
+  "math": {
+   "title": 30,
+   "skills": 0,
+   "adjust": [
+    [
+     "Senior title or 5+ years",
+     -35
+    ]
+   ],
+   "cap": 50
+  },
+  "track": "BI and reporting",
+  "reach_out": false,
   "posts": 1
  },
  {
