@@ -104,6 +104,65 @@
   "posts": 1
  },
  {
+  "id": "lv:lalamove:8a2d5738-1fde-40bb-add4-9f09ecb817fc",
+  "company": "Lalamove",
+  "title": "Data Analyst",
+  "location": "Kuala Lumpur",
+  "url": "https://jobs.lever.co/lalamove/8a2d5738-1fde-40bb-add4-9f09ecb817fc",
+  "source": "lever",
+  "score": 85,
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "matched": [
+   "automation",
+   "dashboard",
+   "data pipeline",
+   "data visualization",
+   "excel",
+   "kpi",
+   "statistics"
+  ],
+  "missing": [
+   "data quality",
+   "process mapping",
+   "stakeholder management"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 67,
+   "Skills": 71,
+   "Level": 100,
+   "Entry-friendly": 90,
+   "Full-time": 100,
+   "Language": 100,
+   "Location": 100
+  },
+  "math": {
+   "title": 30,
+   "skills": 39,
+   "adjust": [
+    [
+     "Junior-friendly",
+     8
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "Data analysis",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "sr:accionlabs2:743999652287788",
   "company": "AccionLabs",
   "title": "Data Engineer",
