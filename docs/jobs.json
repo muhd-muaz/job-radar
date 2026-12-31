@@ -343,6 +343,72 @@
   "posts": 2
  },
  {
+  "id": "sr:sgs:744000169504219",
+  "company": "SGS",
+  "title": "Digital & Innovation Executive / Power Bi Champion",
+  "location": "Shah Alam, Selangor",
+  "url": "https://jobs.smartrecruiters.com/SGS/744000169504219-digital-innovation-executive-power-bi-champion",
+  "source": "smartrecruiters",
+  "score": 74,
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "matched": [
+   "automation",
+   "dashboard",
+   "excel",
+   "power bi",
+   "python",
+   "requirements gathering",
+   "rest api",
+   "sql"
+  ],
+  "missing": [
+   "data modeling",
+   "process mapping",
+   "project coordination",
+   "stakeholder management",
+   "uat"
+  ],
+  "learning": [],
+  "projects": [
+   "Lift breakdown analytics",
+   "ERP automation (Exact Synergy REST)",
+   "Job radar (this project)"
+  ],
+  "salary": "",
+  "parts": {
+   "Job title": 100,
+   "Skills": 66,
+   "Level": 100,
+   "Entry-friendly": 100,
+   "Full-time": 100,
+   "Language": 0,
+   "Location": 100
+  },
+  "math": {
+   "title": 45,
+   "skills": 36,
+   "adjust": [
+    [
+     "Junior-friendly",
+     10
+    ],
+    [
+     "In KL or Selangor",
+     8
+    ],
+    [
+     "Needs another language",
+     -25
+    ]
+   ],
+   "cap": 100
+  },
+  "track": "BI and reporting",
+  "reach_out": false,
+  "posts": 1
+ },
+ {
   "id": "sr:continental:744000159995549",
   "company": "Continental",
   "title": "SAP Central Key User/Business Analyst Controlling Systems_ APAC",
@@ -826,7 +892,7 @@
   "source": "workday",
   "score": 65,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "matched": [
    "dashboard",
    "data visualization",
