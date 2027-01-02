@@ -2,23 +2,9 @@
  "_note": "Written by `python -m jobradar.discover` (monthly). Companies from github.com/kalil0321/ats-scrapers with Malaysian postings.",
  "companies": [
   {
-   "name": "3M",
-   "ats": "workday",
-   "host": "3m.wd1.myworkdayjobs.com",
-   "tenant": "3m",
-   "site": "search"
-  },
-  {
-   "name": "5CA",
-   "ats": "greenhouse",
-   "slug": "5ca"
-  },
-  {
-   "name": "Abb",
-   "ats": "workday",
-   "host": "abb.wd3.myworkdayjobs.com",
-   "tenant": "abb",
-   "site": "External_Career_Page"
+   "name": "A Job Thing",
+   "ats": "smartrecruiters",
+   "slug": "AJobThing1"
   },
   {
    "name": "AbbVie",
@@ -29,13 +15,6 @@
    "name": "Abhidi IT Solution",
    "ats": "smartrecruiters",
    "slug": "AbhidiITSolution"
-  },
-  {
-   "name": "Ac (Ec)",
-   "ats": "workday",
-   "host": "arrow.wd1.myworkdayjobs.com",
-   "tenant": "arrow",
-   "site": "ec"
   },
   {
    "name": "Accion Labs",
@@ -51,6 +30,11 @@
    "name": "Accor",
    "ats": "smartrecruiters",
    "slug": "Accor"
+  },
+  {
+   "name": "AccorCorpo",
+   "ats": "smartrecruiters",
+   "slug": "AccorCorpo"
   },
   {
    "name": "AccorHotel",
@@ -73,21 +57,6 @@
    "slug": "afry"
   },
   {
-   "name": "AIFT",
-   "ats": "greenhouse",
-   "slug": "aift"
-  },
-  {
-   "name": "Airspace",
-   "ats": "greenhouse",
-   "slug": "airspace"
-  },
-  {
-   "name": "AirTrunk",
-   "ats": "greenhouse",
-   "slug": "airtrunk"
-  },
-  {
    "name": "Ajax Systems",
    "ats": "lever",
    "slug": "ajax"
@@ -96,6 +65,11 @@
    "name": "Aleph",
    "ats": "lever",
    "slug": "aleph"
+  },
+  {
+   "name": "Allegis Global Solutions",
+   "ats": "smartrecruiters",
+   "slug": "allegisglobalsolutions"
   },
   {
    "name": "Anton Paar",
@@ -118,6 +92,11 @@
    "slug": "AudemarsPiguet"
   },
   {
+   "name": "Audinate",
+   "ats": "lever",
+   "slug": "audinate"
+  },
+  {
    "name": "Aumovio",
    "ats": "smartrecruiters",
    "slug": "aumovio"
@@ -133,14 +112,16 @@
    "slug": "averydennison"
   },
   {
-   "name": "Axi",
-   "ats": "greenhouse",
-   "slug": "axicorpfinancialservicesptyltd"
-  },
-  {
    "name": "Beckers Group",
    "ats": "smartrecruiters",
    "slug": "beckersgroup"
+  },
+  {
+   "name": "BeOne Medicines",
+   "ats": "workday",
+   "host": "beigene.wd5.myworkdayjobs.com",
+   "tenant": "beigene",
+   "site": "beigene"
   },
   {
    "name": "Bertelsmann",
@@ -163,6 +144,13 @@
    "slug": "BTSE"
   },
   {
+   "name": "C&W",
+   "ats": "workday",
+   "host": "cw.wd1.myworkdayjobs.com",
+   "tenant": "cw",
+   "site": "external"
+  },
+  {
    "name": "CAI",
    "ats": "lever",
    "slug": "cagents"
@@ -176,6 +164,11 @@
    "name": "CBRE HV",
    "ats": "smartrecruiters",
    "slug": "CBRE-HV"
+  },
+  {
+   "name": "CDR",
+   "ats": "greenhouse",
+   "slug": "citigatedewerogerson"
   },
   {
    "name": "CFGI",
@@ -195,14 +188,16 @@
    "slug": "ChecksernYoungBuildersSdnBhd"
   },
   {
-   "name": "Cielo",
-   "ats": "smartrecruiters",
-   "slug": "cielo2"
+   "name": "CI&T",
+   "ats": "lever",
+   "slug": "ciandt"
   },
   {
-   "name": "Cielo Projects",
-   "ats": "smartrecruiters",
-   "slug": "cieloprojects"
+   "name": "Cisive",
+   "ats": "workday",
+   "host": "cisive.wd108.myworkdayjobs.com",
+   "tenant": "cisive",
+   "site": "Cisive"
   },
   {
    "name": "Coda",
@@ -245,14 +240,16 @@
    "slug": "CoralFuture"
   },
   {
+   "name": "Core Laboratories",
+   "ats": "workday",
+   "host": "corelab.wd12.myworkdayjobs.com",
+   "tenant": "corelab",
+   "site": "CLB"
+  },
+  {
    "name": "Cricut",
    "ats": "smartrecruiters",
    "slug": "cricut"
-  },
-  {
-   "name": "CrossCountry Consulting",
-   "ats": "lever",
-   "slug": "crosscountry-consulting"
   },
   {
    "name": "CRP Subsea Ltd",
@@ -296,16 +293,23 @@
    "slug": "EProInc"
   },
   {
+   "name": "Edelman",
+   "ats": "workday",
+   "host": "djeholdings.wd5.myworkdayjobs.com",
+   "tenant": "djeholdings",
+   "site": "edelman-careers-e200"
+  },
+  {
    "name": "Endava",
    "ats": "smartrecruiters",
    "slug": "endava"
   },
   {
-   "name": "Eppendorf Polymere GmbH",
+   "name": "Enovix",
    "ats": "workday",
-   "host": "eppendorf.wd502.myworkdayjobs.com",
-   "tenant": "eppendorf",
-   "site": "Eppendorf"
+   "host": "enovix.wd12.myworkdayjobs.com",
+   "tenant": "enovix",
+   "site": "External"
   },
   {
    "name": "Etihad Airways",
@@ -330,14 +334,16 @@
    "slug": "exinity"
   },
   {
+   "name": "Expedia",
+   "ats": "workday",
+   "host": "expedia.wd108.myworkdayjobs.com",
+   "tenant": "expedia",
+   "site": "search"
+  },
+  {
    "name": "Expeditors",
    "ats": "smartrecruiters",
    "slug": "expeditors"
-  },
-  {
-   "name": "Flexport",
-   "ats": "greenhouse",
-   "slug": "flexport"
   },
   {
    "name": "Frasers Group",
@@ -358,6 +364,13 @@
    "name": "Fusion Consulting",
    "ats": "smartrecruiters",
    "slug": "fusionconsulting"
+  },
+  {
+   "name": "Genpact",
+   "ats": "workday",
+   "host": "genpact.wd108.myworkdayjobs.com",
+   "tenant": "genpact",
+   "site": "External_Careers"
   },
   {
    "name": "Giftee Malaysia Sdn Bhd",
@@ -383,13 +396,6 @@
    "name": "Happy Water",
    "ats": "smartrecruiters",
    "slug": "HappyWater"
-  },
-  {
-   "name": "Hempel",
-   "ats": "workday",
-   "host": "hempel.wd3.myworkdayjobs.com",
-   "tenant": "hempel",
-   "site": "hempelcareers"
   },
   {
    "name": "Hungry Bird Resources",
@@ -422,19 +428,9 @@
    "slug": "insiderone"
   },
   {
-   "name": "Inter IKEA Group",
-   "ats": "smartrecruiters",
-   "slug": "InterIKEAGroup"
-  },
-  {
    "name": "Intuitive",
    "ats": "smartrecruiters",
    "slug": "intuitive"
-  },
-  {
-   "name": "Invisible Agency",
-   "ats": "greenhouse",
-   "slug": "agency"
   },
   {
    "name": "IOTA GROUP",
@@ -462,14 +458,26 @@
    "slug": "jobsforhumanity"
   },
   {
-   "name": "Keyloop",
-   "ats": "lever",
-   "slug": "keyloop"
+   "name": "Jobs for Lebanon",
+   "ats": "smartrecruiters",
+   "slug": "jobsforlebanon"
+  },
+  {
+   "name": "Kenvue",
+   "ats": "workday",
+   "host": "kenvue.wd5.myworkdayjobs.com",
+   "tenant": "kenvue",
+   "site": "kenvue"
   },
   {
    "name": "Konecranes",
    "ats": "smartrecruiters",
    "slug": "Konecranes"
+  },
+  {
+   "name": "Larian Studios",
+   "ats": "lever",
+   "slug": "larian"
   },
   {
    "name": "Lesaffre",
@@ -549,16 +557,25 @@
    "slug": "nielseniq"
   },
   {
-   "name": "Ocbc",
+   "name": "Nordson",
+   "ats": "workday",
+   "host": "nordsonhcm.wd501.myworkdayjobs.com",
+   "tenant": "nordsonhcm",
+   "site": "nordsoncareers"
+  },
+  {
+   "name": "NXP Semiconductors",
+   "ats": "workday",
+   "host": "nxp.wd116.myworkdayjobs.com",
+   "tenant": "nxp",
+   "site": "careers"
+  },
+  {
+   "name": "OCBC",
    "ats": "workday",
    "host": "ocbc.wd102.myworkdayjobs.com",
    "tenant": "ocbc",
    "site": "external"
-  },
-  {
-   "name": "Parallel Wireless",
-   "ats": "lever",
-   "slug": "parallelwireless"
   },
   {
    "name": "Payd",
@@ -581,6 +598,13 @@
    "slug": "portcast"
   },
   {
+   "name": "Power the World",
+   "ats": "workday",
+   "host": "monolithicpower.wd12.myworkdayjobs.com",
+   "tenant": "monolithicpower",
+   "site": "mps_careers"
+  },
+  {
    "name": "Proforest",
    "ats": "smartrecruiters",
    "slug": "Proforest"
@@ -591,16 +615,11 @@
    "slug": "progressionrecruitmentllp"
   },
   {
-   "name": "Propertyguru",
+   "name": "PropertyGuru",
    "ats": "workday",
    "host": "propertyguru.wd105.myworkdayjobs.com",
    "tenant": "propertyguru",
    "site": "propertyguru"
-  },
-  {
-   "name": "PSI CRO",
-   "ats": "smartrecruiters",
-   "slug": "psicro"
   },
   {
    "name": "Pulse Consulting Sdn Bhd",
@@ -633,6 +652,13 @@
    "slug": "ramboll3"
   },
   {
+   "name": "RBC",
+   "ats": "workday",
+   "host": "rbc.wd3.myworkdayjobs.com",
+   "tenant": "rbc",
+   "site": "rbcglobal1"
+  },
+  {
    "name": "Relais & Châteaux",
    "ats": "smartrecruiters",
    "slug": "relaischateaux"
@@ -641,6 +667,13 @@
    "name": "Renesas Electronics",
    "ats": "smartrecruiters",
    "slug": "renesaselectronics"
+  },
+  {
+   "name": "Resmed",
+   "ats": "workday",
+   "host": "resmed.wd3.myworkdayjobs.com",
+   "tenant": "resmed",
+   "site": "resmed_external_careers"
   },
   {
    "name": "Roland Berger",
@@ -661,6 +694,13 @@
    "name": "SaltyCustoms",
    "ats": "smartrecruiters",
    "slug": "SaltyCustoms"
+  },
+  {
+   "name": "Sandoz",
+   "ats": "workday",
+   "host": "sandoz.wd103.myworkdayjobs.com",
+   "tenant": "sandoz",
+   "site": "sandoz_careers"
   },
   {
    "name": "Santen",
@@ -698,6 +738,13 @@
    "slug": "sgs"
   },
   {
+   "name": "Shift4 Payments, LLC",
+   "ats": "workday",
+   "host": "shift4payments.wd108.myworkdayjobs.com",
+   "tenant": "shift4payments",
+   "site": "shift4_external_careersite"
+  },
+  {
    "name": "ShopBack",
    "ats": "lever",
    "slug": "shopback-2"
@@ -713,6 +760,11 @@
    "slug": "Sites"
   },
   {
+   "name": "SiTime",
+   "ats": "greenhouse",
+   "slug": "sitimecorporation"
+  },
+  {
    "name": "Slasify",
    "ats": "smartrecruiters",
    "slug": "slasify"
@@ -723,9 +775,28 @@
    "slug": "smithsgroup2"
   },
   {
+   "name": "Smithweb",
+   "ats": "workday",
+   "host": "smithweb.wd108.myworkdayjobs.com",
+   "tenant": "smithweb",
+   "site": "SMITH2"
+  },
+  {
    "name": "Steelcase Inc.",
    "ats": "smartrecruiters",
    "slug": "SteelcaseInc"
+  },
+  {
+   "name": "Strada",
+   "ats": "workday",
+   "host": "strada.wd12.myworkdayjobs.com",
+   "tenant": "strada",
+   "site": "careers"
+  },
+  {
+   "name": "Stäubli",
+   "ats": "smartrecruiters",
+   "slug": "staubligroup"
   },
   {
    "name": "Sutherland",
@@ -743,6 +814,20 @@
    "slug": "SyngentaGroup"
   },
   {
+   "name": "Takeda",
+   "ats": "workday",
+   "host": "takeda.wd502.myworkdayjobs.com",
+   "tenant": "takeda",
+   "site": "external"
+  },
+  {
+   "name": "Tapestry",
+   "ats": "workday",
+   "host": "tapestry.wd108.myworkdayjobs.com",
+   "tenant": "tapestry",
+   "site": "Tapestry_Careers"
+  },
+  {
    "name": "TAPiO Management Advisory Sdn. Bhd.",
    "ats": "smartrecruiters",
    "slug": "TAPiOManagementAdvisorySdnBhd"
@@ -758,14 +843,26 @@
    "slug": "thenielsencompany"
   },
   {
+   "name": "The Wonderful Company",
+   "ats": "smartrecruiters",
+   "slug": "thewonderfulcompany"
+  },
+  {
    "name": "TowardJobs",
    "ats": "lever",
    "slug": "usasurveyjob"
   },
   {
-   "name": "TRAINOR CONSULTING",
-   "ats": "smartrecruiters",
-   "slug": "TRAINORCONSULTING"
+   "name": "Trane Technologies",
+   "ats": "workday",
+   "host": "tranetechnologies.wd12.myworkdayjobs.com",
+   "tenant": "tranetechnologies",
+   "site": "trane_technologies_careers"
+  },
+  {
+   "name": "TSMG",
+   "ats": "lever",
+   "slug": "tsmg"
   },
   {
    "name": "Turner & Townsend",
@@ -788,9 +885,16 @@
    "slug": "vams"
   },
   {
-   "name": "Veolia Environnement SA",
+   "name": "Vantive",
+   "ats": "workday",
+   "host": "vantive.wd108.myworkdayjobs.com",
+   "tenant": "vantive",
+   "site": "Vantive"
+  },
+  {
+   "name": "Veolia",
    "ats": "smartrecruiters",
-   "slug": "VeoliaEnvironnementSA"
+   "slug": "Veolia"
   },
   {
    "name": "Vernoin Technology Solutions",
@@ -838,6 +942,13 @@
    "slug": "wnsglobalservices144"
   },
   {
+   "name": "Wolfspeed",
+   "ats": "workday",
+   "host": "cree.wd108.myworkdayjobs.com",
+   "tenant": "cree",
+   "site": "ext"
+  },
+  {
    "name": "XP Power",
    "ats": "smartrecruiters",
    "slug": "xppower2"
@@ -851,6 +962,11 @@
    "name": "Ziel Global",
    "ats": "smartrecruiters",
    "slug": "ZielGlobal"
+  },
+  {
+   "name": "Zimperium",
+   "ats": "lever",
+   "slug": "zimperium"
   }
  ]
 }
